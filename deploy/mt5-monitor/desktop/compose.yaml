@@ -1,0 +1,42 @@
+# Optional desktop. Separate Dokploy Compose project, private network, no domain.
+services:
+  terminal:
+    image: ${MT5_DESKTOP_IMAGE:?Set the off-host image reference}
+    platform: linux/amd64
+    init: true
+    user: "10001:10001"
+    read_only: true
+    restart: unless-stopped
+    stop_grace_period: 40s
+    environment:
+      DESKTOP_PIN: ${DESKTOP_PIN:?Set a dedicated random eight character VNC password}
+    volumes:
+      - terminal-home:/home/desk
+    tmpfs:
+      - /tmp:size=268435456,mode=1777
+    shm_size: 128m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    labels:
+      traefik.enable: "false"
+      org.goldlogic.demo.desktop: "1"
+    logging:
+      driver: local
+      options:
+        max-size: "5m"
+        max-file: "2"
+    networks:
+      - terminal-only
+    cpus: "0.80"
+    mem_limit: 2G
+    memswap_limit: 2G
+    pids_limit: 256
+    deploy:
+      replicas: 1
+
+networks:
+  terminal-only:
+    driver: bridge
+volumes:
+  terminal-home:

@@ -1,0 +1,441 @@
+source,profile,setting,market,branch,accounts,active,profitable,mean_net,median_net,trades,mean_trades
+results,P20,base,All,drive,768,763,352,9.773394,-2.1238,10577,13.772135
+results,P20,base,All,swing,768,755,296,-2.005569,-2.8177,9990,13.007812
+results,P20,base,All,shock,768,640,352,4.658965,0.0,1704,2.21875
+results,P20,base,All,mixed,768,758,403,3.301716,0.7542,6789,8.839844
+results,P20,base,Mixed blocks,drive,64,64,38,27.197478,11.56625,969,15.140625
+results,P20,base,Mixed blocks,swing,64,64,32,-0.21125,-0.10115,1019,15.921875
+results,P20,base,Mixed blocks,shock,64,56,33,3.84037,0.9894,146,2.28125
+results,P20,base,Mixed blocks,mixed,64,64,41,8.277762,4.97655,610,9.53125
+results,P35,base,All,drive,768,763,357,9.955445,-1.9311,10090,13.138021
+results,P35,base,All,swing,768,755,298,-2.806911,-3.10755,9750,12.695312
+results,P35,base,All,shock,768,638,367,6.409792,0.0,1663,2.165365
+results,P35,base,All,mixed,768,757,402,4.452179,0.8173,6758,8.799479
+results,P35,base,Mixed blocks,drive,64,64,37,28.323756,14.03625,896,14.0
+results,P35,base,Mixed blocks,swing,64,64,29,-2.636445,-2.24525,977,15.265625
+results,P35,base,Mixed blocks,shock,64,56,34,7.25398,1.2732,143,2.234375
+results,P35,base,Mixed blocks,mixed,64,64,41,11.279198,6.40725,611,9.546875
+results,P40,base,All,drive,768,763,357,9.797445,-2.0625,10070,13.111979
+results,P40,base,All,swing,768,755,298,-2.874762,-3.1931,9720,12.65625
+results,P40,base,All,shock,768,638,367,6.669081,0.0,1663,2.165365
+results,P40,base,All,mixed,768,757,399,4.555862,0.76555,6742,8.778646
+results,P40,base,Mixed blocks,drive,64,64,37,28.4303,13.4484,894,13.96875
+results,P40,base,Mixed blocks,swing,64,64,30,-2.487439,-2.24525,961,15.015625
+results,P40,base,Mixed blocks,shock,64,56,35,7.625047,1.5615,143,2.234375
+results,P40,base,Mixed blocks,mixed,64,64,41,12.11413,6.45085,607,9.484375
+results,P20,stress,All,drive,768,739,344,9.357155,-1.03055,6745,8.782552
+results,P20,stress,All,swing,768,646,234,-1.721459,-1.42885,2806,3.653646
+results,P20,stress,All,shock,768,605,314,3.883635,0.0,1504,1.958333
+results,P20,stress,All,mixed,768,711,392,3.614544,0.2661,3102,4.039062
+results,P20,stress,Mixed blocks,drive,64,64,38,22.302755,4.4673,783,12.234375
+results,P20,stress,Mixed blocks,swing,64,64,10,-8.03665,-8.61355,295,4.609375
+results,P20,stress,Mixed blocks,shock,64,56,29,3.072189,0.0,138,2.15625
+results,P20,stress,Mixed blocks,mixed,64,64,40,8.89553,4.2375,351,5.484375
+results,P35,stress,All,drive,768,739,353,9.804626,-0.0389,6295,8.196615
+results,P35,stress,All,swing,768,640,235,-2.57407,-1.4335,2647,3.446615
+results,P35,stress,All,shock,768,604,332,5.664813,0.0,1458,1.898438
+results,P35,stress,All,mixed,768,711,381,4.196369,0.0,3022,3.934896
+results,P35,stress,Mixed blocks,drive,64,64,38,23.007714,8.8324,712,11.125
+results,P35,stress,Mixed blocks,swing,64,64,11,-10.654786,-10.54995,265,4.140625
+results,P35,stress,Mixed blocks,shock,64,56,31,5.331942,0.0,135,2.109375
+results,P35,stress,Mixed blocks,mixed,64,64,37,9.785923,3.83735,348,5.4375
+results,P40,stress,All,drive,768,739,353,9.60705,-0.0389,6237,8.121094
+results,P40,stress,All,swing,768,637,234,-2.68376,-1.0114,2631,3.425781
+results,P40,stress,All,shock,768,604,332,5.86612,0.0,1456,1.895833
+results,P40,stress,All,mixed,768,711,381,4.301007,0.0,3014,3.924479
+results,P40,stress,Mixed blocks,drive,64,64,38,22.073978,13.8859,712,11.125
+results,P40,stress,Mixed blocks,swing,64,63,11,-10.845005,-10.52795,263,4.109375
+results,P40,stress,Mixed blocks,shock,64,56,31,5.455127,0.0,136,2.125
+results,P40,stress,Mixed blocks,mixed,64,64,37,10.389469,3.9637,348,5.4375
+results,P20,base,Upward pressure,drive,64,64,35,17.952706,9.5339,766,11.96875
+results,P20,base,Upward pressure,swing,64,64,19,-5.348792,-6.7506,752,11.75
+results,P20,base,Upward pressure,shock,64,60,38,5.75223,2.4386,160,2.5
+results,P20,base,Upward pressure,mixed,64,64,33,-0.290164,0.2238,534,8.34375
+results,P35,base,Upward pressure,drive,64,64,36,17.034442,10.67985,739,11.546875
+results,P35,base,Upward pressure,swing,64,64,19,-5.775269,-6.7593,731,11.421875
+results,P35,base,Upward pressure,shock,64,58,39,7.672672,2.70635,154,2.40625
+results,P35,base,Upward pressure,mixed,64,64,32,0.006044,-0.22435,534,8.34375
+results,P40,base,Upward pressure,drive,64,64,36,16.860709,10.67985,737,11.515625
+results,P40,base,Upward pressure,swing,64,64,19,-5.742564,-6.7593,733,11.453125
+results,P40,base,Upward pressure,shock,64,58,39,7.827131,2.70635,154,2.40625
+results,P40,base,Upward pressure,mixed,64,64,32,-0.062858,-0.179,534,8.34375
+results,P20,stress,Upward pressure,drive,64,64,34,11.301625,3.4852,475,7.421875
+results,P20,stress,Upward pressure,swing,64,54,26,0.288898,0.0,154,2.40625
+results,P20,stress,Upward pressure,shock,64,54,26,4.068666,0.0,138,2.15625
+results,P20,stress,Upward pressure,mixed,64,59,28,0.443667,0.0,172,2.6875
+results,P35,stress,Upward pressure,drive,64,64,35,8.69717,4.03705,466,7.28125
+results,P35,stress,Upward pressure,swing,64,54,25,-0.108552,0.0,151,2.359375
+results,P35,stress,Upward pressure,shock,64,53,27,5.57883,0.0,135,2.109375
+results,P35,stress,Upward pressure,mixed,64,59,27,0.921873,-0.2828,170,2.65625
+results,P40,stress,Upward pressure,drive,64,64,35,8.528852,4.03705,461,7.203125
+results,P40,stress,Upward pressure,swing,64,54,25,-0.124406,0.0,151,2.359375
+results,P40,stress,Upward pressure,shock,64,53,27,5.69622,0.0,135,2.109375
+results,P40,stress,Upward pressure,mixed,64,59,27,0.903706,-0.3208,169,2.640625
+results,P20,base,Downward pressure,drive,64,64,35,7.450287,4.20175,1194,18.65625
+results,P20,base,Downward pressure,swing,64,64,24,-5.486541,-6.34625,705,11.015625
+results,P20,base,Downward pressure,shock,64,61,40,11.47952,2.96725,211,3.296875
+results,P20,base,Downward pressure,mixed,64,64,39,7.655469,5.40105,933,14.578125
+results,P35,base,Downward pressure,drive,64,64,37,7.443464,10.23765,1148,17.9375
+results,P35,base,Downward pressure,swing,64,64,20,-7.507788,-7.43015,697,10.890625
+results,P35,base,Downward pressure,shock,64,62,39,12.262333,2.96725,207,3.234375
+results,P35,base,Downward pressure,mixed,64,64,44,9.688748,5.9826,931,14.546875
+results,P40,base,Downward pressure,drive,64,64,36,6.711077,7.48615,1150,17.96875
+results,P40,base,Downward pressure,swing,64,64,20,-7.927116,-7.41345,695,10.859375
+results,P40,base,Downward pressure,shock,64,62,39,12.196664,3.0837,206,3.21875
+results,P40,base,Downward pressure,mixed,64,64,44,9.461092,5.47565,930,14.53125
+results,P20,stress,Downward pressure,drive,64,64,38,11.380245,7.6483,593,9.265625
+results,P20,stress,Downward pressure,swing,64,44,16,-1.238762,0.0,99,1.546875
+results,P20,stress,Downward pressure,shock,64,60,31,8.240825,0.0,175,2.734375
+results,P20,stress,Downward pressure,mixed,64,62,36,4.86593,1.8488,218,3.40625
+results,P35,stress,Downward pressure,drive,64,64,40,10.447112,7.13485,553,8.640625
+results,P35,stress,Downward pressure,swing,64,44,17,-2.458675,0.0,92,1.4375
+results,P35,stress,Downward pressure,shock,64,60,31,10.897775,0.0,166,2.59375
+results,P35,stress,Downward pressure,mixed,64,62,35,5.445255,2.30325,201,3.140625
+results,P40,stress,Downward pressure,drive,64,64,40,10.614472,7.32655,535,8.359375
+results,P40,stress,Downward pressure,swing,64,44,17,-2.835366,0.0,91,1.421875
+results,P40,stress,Downward pressure,shock,64,60,31,10.80465,0.0,166,2.59375
+results,P40,stress,Downward pressure,mixed,64,62,35,5.204634,2.27335,203,3.171875
+results,P20,base,Rally then decline,drive,64,64,33,11.714691,2.13895,1214,18.96875
+results,P20,base,Rally then decline,swing,64,64,21,-4.069634,-5.17505,834,13.03125
+results,P20,base,Rally then decline,shock,64,58,38,8.635578,1.37815,192,3.0
+results,P20,base,Rally then decline,mixed,64,64,28,-0.844811,-1.7036,869,13.578125
+results,P35,base,Rally then decline,drive,64,64,33,9.92362,1.51255,1172,18.3125
+results,P35,base,Rally then decline,swing,64,64,22,-4.815352,-5.90135,825,12.890625
+results,P35,base,Rally then decline,shock,64,58,40,10.025758,3.0254,188,2.9375
+results,P35,base,Rally then decline,mixed,64,64,30,0.55725,-1.2605,871,13.609375
+results,P40,base,Rally then decline,drive,64,64,32,10.165175,1.194,1174,18.34375
+results,P40,base,Rally then decline,swing,64,64,22,-4.977469,-6.03215,824,12.875
+results,P40,base,Rally then decline,shock,64,58,40,10.118562,3.11105,188,2.9375
+results,P40,base,Rally then decline,mixed,64,64,29,0.386092,-1.3887,869,13.578125
+results,P20,stress,Rally then decline,drive,64,64,34,7.712978,5.85245,662,10.34375
+results,P20,stress,Rally then decline,swing,64,56,21,-0.702178,-0.62675,169,2.640625
+results,P20,stress,Rally then decline,shock,64,57,33,7.134767,0.3855,184,2.875
+results,P20,stress,Rally then decline,mixed,64,61,33,2.27742,0.2441,278,4.34375
+results,P35,stress,Rally then decline,drive,64,64,33,7.189352,1.99285,640,10.0
+results,P35,stress,Rally then decline,swing,64,56,20,-1.662252,-1.7392,166,2.59375
+results,P35,stress,Rally then decline,shock,64,57,40,9.700236,1.4465,174,2.71875
+results,P35,stress,Rally then decline,mixed,64,61,33,3.507544,0.20035,271,4.234375
+results,P40,stress,Rally then decline,drive,64,64,32,7.030063,-0.7506,629,9.828125
+results,P40,stress,Rally then decline,swing,64,56,20,-1.792886,-0.54965,164,2.5625
+results,P40,stress,Rally then decline,shock,64,57,40,9.786617,1.4465,171,2.671875
+results,P40,stress,Rally then decline,mixed,64,61,32,3.261238,0.06395,268,4.1875
+results,P20,base,Decline then rally,drive,64,64,33,7.827292,4.2335,1149,17.953125
+results,P20,base,Decline then rally,swing,64,64,15,-5.743472,-8.389,697,10.890625
+results,P20,base,Decline then rally,shock,64,62,37,7.106361,2.0178,226,3.53125
+results,P20,base,Decline then rally,mixed,64,64,36,0.253009,1.7344,756,11.8125
+results,P35,base,Decline then rally,drive,64,64,33,7.853253,3.9707,1115,17.421875
+results,P35,base,Decline then rally,swing,64,64,15,-7.094744,-9.5869,683,10.671875
+results,P35,base,Decline then rally,shock,64,62,38,8.52047,3.1851,219,3.421875
+results,P35,base,Decline then rally,mixed,64,64,36,2.151392,2.0278,749,11.703125
+results,P40,base,Decline then rally,drive,64,64,33,7.870416,4.9533,1111,17.359375
+results,P40,base,Decline then rally,swing,64,64,15,-7.184164,-9.786,682,10.65625
+results,P40,base,Decline then rally,shock,64,62,39,8.702333,2.9115,219,3.421875
+results,P40,base,Decline then rally,mixed,64,64,36,2.183691,2.0278,748,11.6875
+results,P20,stress,Decline then rally,drive,64,64,35,8.502605,1.5891,543,8.484375
+results,P20,stress,Decline then rally,swing,64,41,19,0.675381,0.0,77,1.203125
+results,P20,stress,Decline then rally,shock,64,59,40,7.079589,2.9301,172,2.6875
+results,P20,stress,Decline then rally,mixed,64,59,38,4.209167,2.41665,193,3.015625
+results,P35,stress,Decline then rally,drive,64,64,36,7.588791,2.74145,515,8.046875
+results,P35,stress,Decline then rally,swing,64,41,19,-0.170239,0.0,72,1.125
+results,P35,stress,Decline then rally,shock,64,59,40,8.831525,3.29435,161,2.515625
+results,P35,stress,Decline then rally,mixed,64,59,37,5.693487,2.4498,182,2.84375
+results,P40,stress,Decline then rally,drive,64,64,35,7.989162,2.1213,504,7.875
+results,P40,stress,Decline then rally,swing,64,39,19,0.052995,0.0,69,1.078125
+results,P40,stress,Decline then rally,shock,64,59,40,9.159116,3.175,162,2.53125
+results,P40,stress,Decline then rally,mixed,64,59,37,5.495511,2.4498,180,2.8125
+results,P20,base,Quiet range,drive,64,61,11,-5.194975,-4.91975,168,2.625
+results,P20,base,Quiet range,swing,64,51,23,0.400938,0.0,106,1.65625
+results,P20,base,Quiet range,shock,64,32,5,-0.866602,0.0,55,0.859375
+results,P20,base,Quiet range,mixed,64,60,24,1.130998,-1.4295,187,2.921875
+results,P35,base,Quiet range,drive,64,61,10,-5.072352,-4.91975,164,2.5625
+results,P35,base,Quiet range,swing,64,51,24,0.413497,0.0,100,1.5625
+results,P35,base,Quiet range,shock,64,32,5,-1.410617,0.0,53,0.828125
+results,P35,base,Quiet range,mixed,64,60,25,1.252714,-0.99275,187,2.921875
+results,P40,base,Quiet range,drive,64,61,10,-5.071789,-4.91975,163,2.546875
+results,P40,base,Quiet range,swing,64,51,24,0.413497,0.0,100,1.5625
+results,P40,base,Quiet range,shock,64,32,5,-1.563706,0.0,53,0.828125
+results,P40,base,Quiet range,mixed,64,60,25,1.253184,-0.99275,187,2.921875
+results,P20,stress,Quiet range,drive,64,47,7,-2.423169,-2.63175,78,1.21875
+results,P20,stress,Quiet range,swing,64,5,5,0.7377,0.0,5,0.078125
+results,P20,stress,Quiet range,shock,64,21,5,-0.642625,0.0,34,0.53125
+results,P20,stress,Quiet range,mixed,64,30,18,1.419547,0.0,45,0.703125
+results,P35,stress,Quiet range,drive,64,47,7,-2.514177,-2.63175,72,1.125
+results,P35,stress,Quiet range,swing,64,5,5,0.7377,0.0,5,0.078125
+results,P35,stress,Quiet range,shock,64,21,5,-1.160338,0.0,34,0.53125
+results,P35,stress,Quiet range,mixed,64,30,18,1.567533,0.0,42,0.65625
+results,P40,stress,Quiet range,drive,64,47,7,-2.514177,-2.63175,72,1.125
+results,P40,stress,Quiet range,swing,64,5,5,0.7377,0.0,5,0.078125
+results,P40,stress,Quiet range,shock,64,21,5,-1.306077,0.0,34,0.53125
+results,P40,stress,Quiet range,mixed,64,30,18,1.585033,0.0,42,0.65625
+results,P20,base,Fast whipsaw,drive,64,62,11,-7.739648,-6.90405,214,3.34375
+results,P20,base,Fast whipsaw,swing,64,64,39,3.99257,4.2256,1021,15.953125
+results,P20,base,Fast whipsaw,shock,64,29,9,-0.667581,0.0,43,0.671875
+results,P20,base,Fast whipsaw,mixed,64,58,21,-1.897042,-1.61805,219,3.421875
+results,P35,base,Fast whipsaw,drive,64,62,12,-9.30777,-8.6949,216,3.375
+results,P35,base,Fast whipsaw,swing,64,64,43,6.062981,4.8674,1000,15.625
+results,P35,base,Fast whipsaw,shock,64,29,9,-0.688183,0.0,43,0.671875
+results,P35,base,Fast whipsaw,mixed,64,57,22,-0.69018,-1.6443,208,3.25
+results,P40,base,Fast whipsaw,drive,64,62,12,-9.534759,-8.6949,216,3.375
+results,P40,base,Fast whipsaw,swing,64,64,43,6.715823,6.03605,1000,15.625
+results,P40,base,Fast whipsaw,shock,64,29,9,-0.629587,0.0,43,0.671875
+results,P40,base,Fast whipsaw,mixed,64,57,22,-0.663556,-1.6744,208,3.25
+results,P20,stress,Fast whipsaw,drive,64,52,8,-5.471203,-3.74385,147,2.296875
+results,P20,stress,Fast whipsaw,swing,64,64,45,7.778972,6.0434,469,7.328125
+results,P20,stress,Fast whipsaw,shock,64,29,9,-0.721741,0.0,44,0.6875
+results,P20,stress,Fast whipsaw,mixed,64,62,20,-3.412,-3.76705,199,3.109375
+results,P35,stress,Fast whipsaw,drive,64,52,9,-6.660934,-3.98145,147,2.296875
+results,P35,stress,Fast whipsaw,swing,64,64,48,11.076473,10.4185,452,7.0625
+results,P35,stress,Fast whipsaw,shock,64,29,9,-0.795972,0.0,44,0.6875
+results,P35,stress,Fast whipsaw,mixed,64,62,20,-2.431181,-3.4217,194,3.03125
+results,P40,stress,Fast whipsaw,drive,64,52,9,-6.86973,-3.98145,147,2.296875
+results,P40,stress,Fast whipsaw,swing,64,64,50,11.829387,11.7744,445,6.953125
+results,P40,stress,Fast whipsaw,shock,64,29,9,-0.741459,0.0,44,0.6875
+results,P40,stress,Fast whipsaw,mixed,64,62,20,-2.382431,-3.2311,194,3.03125
+results,P20,base,Alternating volatility,drive,64,64,34,13.435378,5.56025,788,12.3125
+results,P20,base,Alternating volatility,swing,64,64,29,2.664145,-0.62995,812,12.6875
+results,P20,base,Alternating volatility,shock,64,58,34,6.146681,0.7471,140,2.1875
+results,P20,base,Alternating volatility,mixed,64,64,40,7.49787,3.3208,383,5.984375
+results,P35,base,Alternating volatility,drive,64,64,35,18.935119,8.6095,751,11.734375
+results,P35,base,Alternating volatility,swing,64,64,30,1.123619,-1.8013,789,12.328125
+results,P35,base,Alternating volatility,shock,64,58,37,9.783764,2.6844,134,2.09375
+results,P35,base,Alternating volatility,mixed,64,64,36,7.426695,3.6261,380,5.9375
+results,P40,base,Alternating volatility,drive,64,64,35,19.095,7.26425,751,11.734375
+results,P40,base,Alternating volatility,swing,64,64,30,0.467828,-1.4667,792,12.375
+results,P40,base,Alternating volatility,shock,64,58,37,10.890922,2.6844,134,2.09375
+results,P40,base,Alternating volatility,mixed,64,64,36,6.984345,3.10075,379,5.921875
+results,P20,stress,Alternating volatility,drive,64,64,34,17.5582,2.71035,578,9.03125
+results,P20,stress,Alternating volatility,swing,64,64,24,0.282417,-3.2857,373,5.828125
+results,P20,stress,Alternating volatility,shock,64,55,35,5.497453,1.23435,116,1.8125
+results,P20,stress,Alternating volatility,mixed,64,62,36,5.606006,2.41585,270,4.21875
+results,P35,stress,Alternating volatility,drive,64,64,37,22.403466,6.7761,531,8.296875
+results,P35,stress,Alternating volatility,swing,64,64,27,-2.29035,-4.0641,351,5.484375
+results,P35,stress,Alternating volatility,shock,64,55,37,9.554705,2.23495,114,1.78125
+results,P35,stress,Alternating volatility,mixed,64,62,36,6.60538,3.8768,260,4.0625
+results,P40,stress,Alternating volatility,drive,64,64,37,21.360359,7.562,526,8.21875
+results,P40,stress,Alternating volatility,swing,64,64,26,-2.957089,-3.9657,351,5.484375
+results,P40,stress,Alternating volatility,shock,64,55,37,10.728639,2.25475,114,1.78125
+results,P40,stress,Alternating volatility,mixed,64,62,36,6.68198,3.8768,259,4.046875
+results,P20,base,Jump and recoil,drive,64,64,36,23.696827,7.5417,953,14.890625
+results,P20,base,Jump and recoil,swing,64,64,31,0.6925,-0.7794,1033,16.140625
+results,P20,base,Jump and recoil,shock,64,56,31,3.231575,0.0,140,2.1875
+results,P20,base,Jump and recoil,mixed,64,64,43,7.703739,6.97375,630,9.84375
+results,P35,base,Jump and recoil,drive,64,64,32,22.081637,0.65175,892,13.9375
+results,P35,base,Jump and recoil,swing,64,64,27,-1.395727,-2.61455,1000,15.625
+results,P35,base,Jump and recoil,shock,64,56,34,6.270227,0.22025,137,2.140625
+results,P35,base,Jump and recoil,mixed,64,64,43,9.283469,6.4017,626,9.78125
+results,P40,base,Jump and recoil,drive,64,64,33,22.941827,2.17315,890,13.90625
+results,P40,base,Jump and recoil,swing,64,64,27,-1.783317,-3.3555,991,15.484375
+results,P40,base,Jump and recoil,shock,64,56,34,6.632353,0.7353,137,2.140625
+results,P40,base,Jump and recoil,mixed,64,64,42,9.992603,6.80605,621,9.703125
+results,P20,stress,Jump and recoil,drive,64,64,36,21.743589,6.58535,757,11.828125
+results,P20,stress,Jump and recoil,swing,64,64,10,-8.061611,-8.755,293,4.578125
+results,P20,stress,Jump and recoil,shock,64,54,28,3.102584,0.0,132,2.0625
+results,P20,stress,Jump and recoil,mixed,64,63,42,8.342194,4.61945,354,5.53125
+results,P35,stress,Jump and recoil,drive,64,64,34,23.031277,6.7937,683,10.671875
+results,P35,stress,Jump and recoil,swing,64,63,8,-10.397267,-10.64705,267,4.171875
+results,P35,stress,Jump and recoil,shock,64,54,29,5.11855,0.0,131,2.046875
+results,P35,stress,Jump and recoil,mixed,64,63,37,8.362917,4.04765,349,5.453125
+results,P40,stress,Jump and recoil,drive,64,64,34,22.660556,5.6951,686,10.71875
+results,P40,stress,Jump and recoil,swing,64,63,9,-10.625691,-10.62625,268,4.1875
+results,P40,stress,Jump and recoil,shock,64,54,29,5.144745,0.0,132,2.0625
+results,P40,stress,Jump and recoil,mixed,64,63,38,8.805702,4.174,348,5.4375
+results,P20,base,Jump and continuation,drive,64,64,32,19.858687,-0.1075,992,15.5
+results,P20,base,Jump and continuation,swing,64,64,25,-1.884895,-2.69085,1069,16.703125
+results,P20,base,Jump and continuation,shock,64,56,33,4.5768,0.25415,141,2.203125
+results,P20,base,Jump and continuation,mixed,64,64,38,4.977361,2.9873,646,10.09375
+results,P35,base,Jump and continuation,drive,64,64,35,20.486422,5.96615,929,14.515625
+results,P35,base,Jump and continuation,swing,64,64,24,-3.884334,-2.8469,1031,16.109375
+results,P35,base,Jump and continuation,shock,64,56,35,7.593637,0.7253,140,2.1875
+results,P35,base,Jump and continuation,mixed,64,64,38,6.845889,4.9742,643,10.046875
+results,P40,base,Jump and continuation,drive,64,64,35,18.714495,5.7101,929,14.515625
+results,P40,base,Jump and continuation,swing,64,64,24,-4.302092,-3.28415,1025,16.015625
+results,P40,base,Jump and continuation,shock,64,56,34,7.974784,0.8549,140,2.1875
+results,P40,base,Jump and continuation,mixed,64,64,37,7.149508,4.1625,640,10.0
+results,P20,stress,Jump and continuation,drive,64,64,32,16.881888,1.1102,776,12.125
+results,P20,stress,Jump and continuation,swing,64,64,10,-7.9621,-8.11395,297,4.640625
+results,P20,stress,Jump and continuation,shock,64,55,27,3.995091,0.0,130,2.03125
+results,P20,stress,Jump and continuation,mixed,64,64,40,6.772159,2.90305,342,5.34375
+results,P35,stress,Jump and continuation,drive,64,64,33,20.681495,2.67505,705,11.015625
+results,P35,stress,Jump and continuation,swing,64,61,9,-10.282817,-10.1941,277,4.328125
+results,P35,stress,Jump and continuation,shock,64,55,29,6.021723,0.0,129,2.015625
+results,P35,stress,Jump and continuation,mixed,64,64,36,6.633073,2.2656,336,5.25
+results,P40,stress,Jump and continuation,drive,64,64,34,20.258461,5.31175,698,10.90625
+results,P40,stress,Jump and continuation,swing,64,61,8,-10.512789,-10.4687,273,4.265625
+results,P40,stress,Jump and continuation,shock,64,55,29,6.478573,0.0,129,2.015625
+results,P40,stress,Jump and continuation,mixed,64,64,35,7.304097,2.324,334,5.21875
+results,P20,base,Quiet then breakout,drive,64,64,37,12.059642,7.6215,881,13.765625
+results,P20,base,Quiet then breakout,swing,64,64,19,-4.165242,-4.94365,891,13.921875
+results,P20,base,Quiet then breakout,shock,64,59,32,7.053155,0.2117,144,2.25
+results,P20,base,Quiet then breakout,mixed,64,64,37,5.508506,3.04055,459,7.171875
+results,P35,base,Quiet then breakout,drive,64,64,39,14.045347,9.26085,826,12.90625
+results,P35,base,Quiet then breakout,swing,64,64,22,-4.559108,-4.9158,867,13.546875
+results,P35,base,Quiet then breakout,shock,64,58,35,9.966842,0.71135,142,2.21875
+results,P35,base,Quiet then breakout,mixed,64,64,35,5.560562,3.8782,454,7.09375
+results,P40,base,Quiet then breakout,drive,64,64,40,13.783259,9.23355,822,12.84375
+results,P40,base,Quiet then breakout,swing,64,64,22,-4.743675,-4.7601,868,13.5625
+results,P40,base,Quiet then breakout,shock,64,58,35,10.630336,1.05225,143,2.234375
+results,P40,base,Quiet then breakout,mixed,64,64,35,5.799506,3.85765,454,7.09375
+results,P20,stress,Quiet then breakout,drive,64,64,30,12.093206,-0.9623,575,8.984375
+results,P20,stress,Quiet then breakout,swing,64,62,17,-4.454383,-4.09525,288,4.5
+results,P20,stress,Quiet then breakout,shock,64,55,35,6.836861,1.5311,135,2.109375
+results,P20,stress,Quiet then breakout,mixed,64,61,37,4.564803,1.7824,310,4.84375
+results,P35,stress,Quiet then breakout,drive,64,64,34,14.495942,4.91725,542,8.46875
+results,P35,stress,Quiet then breakout,swing,64,60,18,-5.606823,-4.63895,267,4.171875
+results,P35,stress,Quiet then breakout,shock,64,55,37,9.748678,1.14905,132,2.0625
+results,P35,stress,Quiet then breakout,mixed,64,61,39,4.899597,2.5856,303,4.734375
+results,P40,stress,Quiet then breakout,drive,64,64,35,15.230273,4.38055,538,8.40625
+results,P40,stress,Quiet then breakout,swing,64,60,17,-6.276152,-4.6645,270,4.21875
+results,P40,stress,Quiet then breakout,shock,64,55,36,9.978834,1.14905,131,2.046875
+results,P40,stress,Quiet then breakout,mixed,64,61,39,4.83817,2.6747,303,4.734375
+results,P20,base,Random direction,drive,64,64,17,-10.977641,-16.8253,1289,20.140625
+results,P20,base,Random direction,swing,64,64,19,-4.907153,-4.89895,1051,16.421875
+results,P20,base,Random direction,shock,64,53,22,-0.380511,0.0,106,1.65625
+results,P20,base,Random direction,mixed,64,64,23,-0.352111,-4.3493,563,8.796875
+results,P35,base,Random direction,drive,64,64,18,-12.281605,-15.37945,1242,19.40625
+results,P35,base,Random direction,swing,64,64,23,-3.614267,-5.17245,1050,16.40625
+results,P35,base,Random direction,shock,64,53,22,-0.33338,0.0,103,1.609375
+results,P35,base,Random direction,mixed,64,64,20,0.06437,-4.10205,564,8.8125
+results,P40,base,Random direction,drive,64,64,18,-12.39637,-13.9372,1233,19.265625
+results,P40,base,Random direction,swing,64,64,22,-2.946462,-5.10675,1049,16.390625
+results,P40,base,Random direction,shock,64,53,21,-0.375872,-0.0108,103,1.609375
+results,P40,base,Random direction,mixed,64,64,20,0.072608,-4.12,565,8.828125
+results,P20,stress,Random direction,drive,64,64,18,-9.296864,-9.2894,778,12.15625
+results,P20,stress,Random direction,swing,64,64,31,0.034812,-0.5972,287,4.484375
+results,P20,stress,Random direction,shock,64,50,16,-1.060045,-0.14985,106,1.65625
+results,P20,stress,Random direction,mixed,64,64,24,-0.609898,-2.55105,370,5.78125
+results,P35,stress,Random direction,drive,64,64,17,-10.711697,-10.0018,729,11.390625
+results,P35,stress,Random direction,swing,64,64,28,0.928745,-1.69285,282,4.40625
+results,P35,stress,Random direction,shock,64,50,17,-0.8499,-0.10665,103,1.609375
+results,P35,stress,Random direction,mixed,64,64,26,-0.634975,-2.32485,366,5.71875
+results,P40,stress,Random direction,drive,64,64,17,-11.077666,-10.0556,729,11.390625
+results,P40,stress,Random direction,swing,64,64,27,1.144177,-1.12735,281,4.390625
+results,P40,stress,Random direction,shock,64,50,18,-0.791541,-0.06825,102,1.59375
+results,P40,stress,Random direction,mixed,64,64,27,-0.475025,-2.0843,366,5.71875
+long-results,P35,base,All,drive,384,384,128,-8.538688,-7.3239,5708,14.864583
+long-results,P35,base,All,swing,384,382,233,4.932693,3.97125,4913,12.794271
+long-results,P35,base,All,shock,384,296,175,2.186661,0.0,821,2.138021
+long-results,P35,base,All,mixed,384,382,206,2.477673,1.60915,3780,9.84375
+long-results,P35,base,Mixed blocks,drive,32,32,5,-20.39065,-21.3967,489,15.28125
+long-results,P35,base,Mixed blocks,swing,32,32,26,11.963344,8.98705,500,15.625
+long-results,P35,base,Mixed blocks,shock,32,31,19,3.417791,2.14285,92,2.875
+long-results,P35,base,Mixed blocks,mixed,32,32,29,11.222709,11.4877,355,11.09375
+long-results,P35,stress,All,drive,384,372,149,-6.000238,-3.84355,3260,8.489583
+long-results,P35,stress,All,swing,384,329,168,1.407712,0.0,1242,3.234375
+long-results,P35,stress,All,shock,384,291,148,1.43179,0.0,774,2.015625
+long-results,P35,stress,All,mixed,384,377,222,3.82247,2.83325,1837,4.783854
+long-results,P35,stress,Mixed blocks,drive,32,32,9,-13.708434,-11.5576,356,11.125
+long-results,P35,stress,Mixed blocks,swing,32,32,15,0.062831,-1.5639,110,3.4375
+long-results,P35,stress,Mixed blocks,shock,32,31,20,4.312072,2.4289,93,2.90625
+long-results,P35,stress,Mixed blocks,mixed,32,32,24,8.043703,10.41855,213,6.65625
+long-results,P35,base,Upward pressure,drive,32,32,14,-1.336656,-1.11845,442,13.8125
+long-results,P35,base,Upward pressure,swing,32,32,29,9.978938,9.32385,423,13.21875
+long-results,P35,base,Upward pressure,shock,32,26,26,6.169381,3.776,47,1.46875
+long-results,P35,base,Upward pressure,mixed,32,32,17,1.885459,0.8092,267,8.34375
+long-results,P35,stress,Upward pressure,drive,32,32,18,3.008163,4.0435,238,7.4375
+long-results,P35,stress,Upward pressure,swing,32,29,13,0.405584,-0.8569,77,2.40625
+long-results,P35,stress,Upward pressure,shock,32,26,8,-1.375166,-1.4876,53,1.65625
+long-results,P35,stress,Upward pressure,mixed,32,30,17,1.903725,0.3167,110,3.4375
+long-results,P35,base,Downward pressure,drive,32,32,14,-5.566253,-7.72805,655,20.46875
+long-results,P35,base,Downward pressure,swing,32,32,10,-4.616197,-4.54055,267,8.34375
+long-results,P35,base,Downward pressure,shock,32,31,16,-0.053853,0.10265,96,3.0
+long-results,P35,base,Downward pressure,mixed,32,32,18,2.926966,3.2442,575,17.96875
+long-results,P35,stress,Downward pressure,drive,32,32,13,-2.367578,-1.3683,255,7.96875
+long-results,P35,stress,Downward pressure,swing,32,27,16,0.027812,0.09205,45,1.40625
+long-results,P35,stress,Downward pressure,shock,32,30,8,-1.89515,-2.55005,93,2.90625
+long-results,P35,stress,Downward pressure,mixed,32,31,17,2.424587,1.79255,127,3.96875
+long-results,P35,base,Rally then decline,drive,32,32,12,-8.860109,-4.9234,720,22.5
+long-results,P35,base,Rally then decline,swing,32,32,19,6.981962,6.37815,506,15.8125
+long-results,P35,base,Rally then decline,shock,32,32,13,2.134234,-0.7466,102,3.1875
+long-results,P35,base,Rally then decline,mixed,32,32,8,-4.952506,-6.31515,444,13.875
+long-results,P35,stress,Rally then decline,drive,32,32,13,-1.9759,-5.2385,327,10.21875
+long-results,P35,stress,Rally then decline,swing,32,28,12,-1.370713,-1.1381,70,2.1875
+long-results,P35,stress,Rally then decline,shock,32,31,13,2.007347,-0.87195,94,2.9375
+long-results,P35,stress,Rally then decline,mixed,32,32,23,7.9581,7.81605,169,5.28125
+long-results,P35,base,Decline then rally,drive,32,32,10,-5.131288,-7.1637,663,20.71875
+long-results,P35,base,Decline then rally,swing,32,32,13,-1.369806,-2.2711,339,10.59375
+long-results,P35,base,Decline then rally,shock,32,31,16,3.29925,0.1418,101,3.15625
+long-results,P35,base,Decline then rally,mixed,32,32,9,-4.634584,-6.419,412,12.875
+long-results,P35,stress,Decline then rally,drive,32,32,15,-0.183978,-1.2778,261,8.15625
+long-results,P35,stress,Decline then rally,swing,32,21,10,-0.696741,0.0,43,1.34375
+long-results,P35,stress,Decline then rally,shock,32,30,17,2.382703,0.10545,90,2.8125
+long-results,P35,stress,Decline then rally,mixed,32,31,20,4.264941,3.0364,112,3.5
+long-results,P35,base,Quiet range,drive,32,32,15,-0.512553,-0.5738,144,4.5
+long-results,P35,base,Quiet range,swing,32,30,12,-2.126103,-0.55285,104,3.25
+long-results,P35,base,Quiet range,shock,32,1,0,-0.123419,0.0,1,0.03125
+long-results,P35,base,Quiet range,mixed,32,31,7,-1.322056,-1.73705,76,2.375
+long-results,P35,stress,Quiet range,drive,32,20,16,2.15305,1.30675,28,0.875
+long-results,P35,stress,Quiet range,swing,32,0,0,0.0,0.0,0,0.0
+long-results,P35,stress,Quiet range,shock,32,1,0,-0.130156,0.0,1,0.03125
+long-results,P35,stress,Quiet range,mixed,32,29,6,-0.316903,-2.0923,40,1.25
+long-results,P35,base,Fast whipsaw,drive,32,32,8,-12.051844,-13.7667,110,3.4375
+long-results,P35,base,Fast whipsaw,swing,32,32,19,1.542284,2.31625,400,12.5
+long-results,P35,base,Fast whipsaw,shock,32,3,0,-0.401113,0.0,3,0.09375
+long-results,P35,base,Fast whipsaw,mixed,32,32,14,-2.613825,-2.2807,180,5.625
+long-results,P35,stress,Fast whipsaw,drive,32,32,4,-17.452059,-17.5089,108,3.375
+long-results,P35,stress,Fast whipsaw,swing,32,32,21,9.007766,9.4108,204,6.375
+long-results,P35,stress,Fast whipsaw,shock,32,3,0,-0.589884,0.0,3,0.09375
+long-results,P35,stress,Fast whipsaw,mixed,32,32,13,-4.358684,-2.45395,129,4.03125
+long-results,P35,base,Alternating volatility,drive,32,32,9,-12.544538,-13.51395,386,12.0625
+long-results,P35,base,Alternating volatility,swing,32,32,23,8.829484,9.4609,360,11.25
+long-results,P35,base,Alternating volatility,shock,32,31,21,4.115031,2.4377,93,2.90625
+long-results,P35,base,Alternating volatility,mixed,32,32,21,5.927384,6.65505,231,7.21875
+long-results,P35,stress,Alternating volatility,drive,32,32,12,-7.650066,-7.52455,265,8.28125
+long-results,P35,stress,Alternating volatility,swing,32,32,20,6.847619,5.94155,164,5.125
+long-results,P35,stress,Alternating volatility,shock,32,31,18,4.147894,1.295,72,2.25
+long-results,P35,stress,Alternating volatility,mixed,32,32,25,11.8287,11.43915,158,4.9375
+long-results,P35,base,Jump and recoil,drive,32,32,5,-16.864994,-20.49795,474,14.8125
+long-results,P35,base,Jump and recoil,swing,32,32,25,10.247291,11.68455,503,15.71875
+long-results,P35,base,Jump and recoil,shock,32,30,19,3.219362,1.6,87,2.71875
+long-results,P35,base,Jump and recoil,mixed,32,32,29,10.04955,9.7938,342,10.6875
+long-results,P35,stress,Jump and recoil,drive,32,32,7,-15.826909,-18.10635,353,11.03125
+long-results,P35,stress,Jump and recoil,swing,32,32,17,1.601831,0.70245,119,3.71875
+long-results,P35,stress,Jump and recoil,shock,32,30,19,3.574712,2.0977,87,2.71875
+long-results,P35,stress,Jump and recoil,mixed,32,32,22,5.721,8.15055,198,6.1875
+long-results,P35,base,Jump and continuation,drive,32,32,11,-7.517009,-8.76255,476,14.875
+long-results,P35,base,Jump and continuation,swing,32,32,23,8.068859,10.35395,503,15.71875
+long-results,P35,base,Jump and continuation,shock,32,29,19,1.912525,1.99915,78,2.4375
+long-results,P35,base,Jump and continuation,mixed,32,32,25,8.751516,9.6422,328,10.25
+long-results,P35,stress,Jump and continuation,drive,32,32,10,-5.261513,-11.2332,347,10.84375
+long-results,P35,stress,Jump and continuation,swing,32,32,11,-2.265891,-2.918,127,3.96875
+long-results,P35,stress,Jump and continuation,shock,32,29,18,2.172019,2.0261,78,2.4375
+long-results,P35,stress,Jump and continuation,mixed,32,32,20,4.78575,2.9349,196,6.125
+long-results,P35,base,Quiet then breakout,drive,32,32,11,-7.651781,-4.86635,474,14.8125
+long-results,P35,base,Quiet then breakout,swing,32,32,19,8.835609,7.54735,444,13.875
+long-results,P35,base,Quiet then breakout,shock,32,30,19,2.936675,0.93855,79,2.46875
+long-results,P35,base,Quiet then breakout,mixed,32,31,20,5.392656,3.60665,237,7.40625
+long-results,P35,stress,Quiet then breakout,drive,32,32,17,-6.443597,2.4391,306,9.5625
+long-results,P35,stress,Quiet then breakout,swing,32,32,18,4.249731,1.82575,138,4.3125
+long-results,P35,stress,Quiet then breakout,shock,32,27,20,3.628984,1.765,65,2.03125
+long-results,P35,stress,Quiet then breakout,mixed,32,32,24,5.724737,6.2886,192,6.0
+long-results,P35,base,Random direction,drive,32,32,14,-4.036578,-5.58845,675,21.09375
+long-results,P35,base,Random direction,swing,32,32,15,0.856647,-2.33465,564,17.625
+long-results,P35,base,Random direction,shock,32,21,7,-0.385928,0.0,42,1.3125
+long-results,P35,base,Random direction,mixed,32,32,9,-2.901194,-5.6333,333,10.40625
+long-results,P35,stress,Random direction,drive,32,32,15,-6.294034,-2.2413,416,13.0
+long-results,P35,stress,Random direction,swing,32,32,15,-0.977284,-0.98755,145,4.53125
+long-results,P35,stress,Random direction,shock,32,22,7,-1.0539,0.0,45,1.40625
+long-results,P35,stress,Random direction,mixed,32,32,11,-2.110016,-4.6243,193,6.03125
+quotes/paths,P20,main,All,drive,48,48,0,-34.792304,-36.0527,924,19.25
+quotes/paths,P20,main,All,swing,48,48,1,-9.383498,-8.97815,263,5.479167
+quotes/paths,P20,main,All,shock,48,48,6,-2.662156,-2.6064,209,4.354167
+quotes/paths,P20,main,All,mixed,48,48,2,-19.108342,-20.21265,470,9.791667
+quotes/paths,P35,main,All,drive,48,48,0,-43.573858,-43.01585,924,19.25
+quotes/paths,P35,main,All,swing,48,48,0,-8.967281,-8.4128,263,5.479167
+quotes/paths,P35,main,All,shock,48,48,13,-2.462277,-2.968,209,4.354167
+quotes/paths,P35,main,All,mixed,48,48,2,-18.87559,-19.9129,470,9.791667
+quotes/paths,P40,main,All,drive,48,48,0,-43.635165,-43.01585,924,19.25
+quotes/paths,P40,main,All,swing,48,48,0,-8.967281,-8.4128,263,5.479167
+quotes/paths,P40,main,All,shock,48,48,14,-2.238446,-2.7684,209,4.354167
+quotes/paths,P40,main,All,mixed,48,48,2,-18.878194,-19.9129,470,9.791667
+quotes/paths,P20,jitter,All,drive,48,48,0,-37.674092,-37.5847,886,18.458333
+quotes/paths,P20,jitter,All,swing,48,48,1,-10.102527,-9.6666,281,5.854167
+quotes/paths,P20,jitter,All,shock,48,48,5,-3.304096,-3.3819,250,5.208333
+quotes/paths,P20,jitter,All,mixed,48,48,2,-17.77156,-18.9488,495,10.3125
+quotes/paths,P35,jitter,All,drive,48,48,0,-43.765479,-43.76605,928,19.333333
+quotes/paths,P35,jitter,All,swing,48,48,0,-9.892958,-9.30165,281,5.854167
+quotes/paths,P35,jitter,All,shock,48,48,12,-2.489435,-2.997,207,4.3125
+quotes/paths,P35,jitter,All,mixed,48,48,2,-17.976762,-18.54805,495,10.3125
+quotes/paths,P40,jitter,All,drive,48,48,0,-43.769467,-43.76605,928,19.333333
+quotes/paths,P40,jitter,All,swing,48,48,0,-9.893985,-9.30165,281,5.854167
+quotes/paths,P40,jitter,All,shock,48,48,13,-2.314179,-2.7679,207,4.3125
+quotes/paths,P40,jitter,All,mixed,48,48,2,-17.976762,-18.54805,495,10.3125

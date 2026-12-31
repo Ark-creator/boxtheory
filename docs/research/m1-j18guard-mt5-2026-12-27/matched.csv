@@ -1,0 +1,13 @@
+phase,cost,group,trades,ref,guard,change
+base,base,both,209,518.4547,557.0687,38.614
+base,base,j18_only,116,103.4886,0,-103.4886
+base,base,guard_only,28,0,-6.9761,-6.9761
+base,stress,both,178,373.8263,415.3041,41.4778
+base,stress,j18_only,135,26.6595,0,-26.6595
+base,stress,guard_only,34,0,-45.3126,-45.3126
+late,base,both,130,37.2902,41.4851,4.1949
+late,base,j18_only,54,152.4831,0,-152.4831
+late,base,guard_only,17,0,-20.9711,-20.9711
+late,stress,both,108,-33.8181,-19.9581,13.86
+late,stress,j18_only,59,100.9752,0,-100.9752
+late,stress,guard_only,21,0,-13.1538,-13.1538

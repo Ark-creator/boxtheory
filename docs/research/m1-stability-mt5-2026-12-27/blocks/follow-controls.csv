@@ -1,0 +1,2 @@
+code,sessions,trades,buys,sells,balance,net,dd_pct,peak_closed,peak_flat,partials,filtered,first_hit_day,peak_risk,worst_trade_pct,peak_open,reduced,refresh_rejects,resized,pullbacks,parent,min_lots,max_lots,touched_4x,flat_4x,finished_4x
+F2,15,13,8,5,1009.4225,9.4225,0.97714,1019.3833,1019.3833,0,2,0,0.61493694,-0.388228,1,0,4,13,0,J12,0.36,1.67,False,False,False

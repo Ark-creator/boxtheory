@@ -1,0 +1,19 @@
+# Predefined test of gold M1 entries
+
+Use the saved XAUUSD-STDc archive only. Compare seven accounts with $1,000 each, modeled 1:500 leverage, the P35 risk budget (3.5% per ticket, 4% combined, 4% per day) and the G15D4 4× gross cap and size reductions. Keep entry proposals, timing, cost and volatility guards, targets, stops and position limits fixed. A new filter can cancel a proposal. It cannot create an order or postpone one until a later price is known.
+
+## Five tests and two benchmarks
+
+Use only completed minute bars. Signed efficiency over N moves is the change in closing price divided by the sum of absolute changes over those moves, or zero if the denominator is zero. Compare the intended direction with the market, treating a buy as +1 and a sell as −1. Apply the existing ATR and volatility guards first. Then apply the following filters in order, before the other order checks. On a veto, use the first applicable reason.
+
+1. **E01, opposing trend.** Reject a buy when 60-minute efficiency is at most −0.20 and the last completed M15 and M30 candles are both bearish. Mirror this for a sell in a rising trend. The test is symmetric.
+2. **E02, sideways market.** If absolute 30-minute efficiency is at most 0.20 and the last 30 moves include at least ten adjacent sign changes, examine the high and low of the 30 candles preceding the latest completed M1 candle. Block a buy closing above the midpoint but still at or below the high. Block a sell below the midpoint but still at or above the low. Permit a break beyond the far edge. Permit the midpoint.
+3. **E03, rapid reversal.** If efficiencies of the latest ten moves and the twenty immediately before them have opposite signs and both magnitudes reach 0.20, require the ten-move direction to match the intended side. Also require the latest completed M1 candle to have a strictly favorable body and to close beyond the preceding candle's high for a buy or low for a sell.
+4. **E04** applies all three filters with G15D4 exits. E01, E02 and E03 each apply just one with G15D4 exits.
+5. **E05** applies all three filters with GJ4 exits. These keep the original stop on sustained directional entries except shocks. The other exits allow trailing after 1.75 initial risk distances with two ATRs of space. G15D4 and GJ4 are unchanged controls. Use G15D4 as the reference for promotion and compare E05 directly with GJ4 as well.
+
+## Evidence and decision
+
+Replay 80 earlier sessions in 2025, 106 through June 2026, all 231 sessions of February–December 2026 and a separate 125-session July restart. Measure 84 overlapping 42-session restarts. Simulate 32 new five-session block samples and 16 new pairs of nonoverlapping 21-session blocks from July onward, each transformed into 12 market conditions. Use identical prices in each comparison. Test two cost levels per path, with candle spread / adverse adjustment per fill / fee per ounce of $0.22 / $0.10 / $0.07 and $0.32 / $0.20 / $0.14. Replay 15 sessions of saved bid and ask quotes at observed spreads with fixed and 64 variable timing schedules, at both cost levels. Test isolated adverse jumps up to 2%.
+
+Keep the previous eight checks. Require greater full-period profit than G15D4 at both costs, full-period drawdown at most 10% at both costs, positive July profit above G15D4 at both costs, positive rolling median at both costs, positive fixed and variable-median quote results at both costs, at most 10% loss on a 2% jump, positive median in all twelve conditions in both designs at both costs, and more paths profitable at both costs than G15D4 in each design. A candidate needs all eight. Report the extra check of profitable halves at both costs and the three targeted markets separately. Keep all settings fixed. No deployment, new demo enrollment or change to the locked comparison.

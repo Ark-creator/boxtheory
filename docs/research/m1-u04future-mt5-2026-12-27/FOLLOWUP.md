@@ -1,0 +1,3 @@
+# Follow-up on the fast whipsaw result
+
+We chose this comparison after viewing the first 768 paths. Hold each of 64 new draws (271064 through 271127) constant and vary two features. Use 55% or 145% of the sampled log price movement. At each scale, subtract no lagged return, a 240-minute lagged mean return or a 35-minute lagged mean return from each minute close. The correction removes the prior window's average minute log return from the current minute. This deliberately changes the frequency of reversals. Compare all three risk ceilings and both cost settings. Keep the results separate from the original scenarios. This is a sensitivity test, using the same source archive. No rule is optimized or deployed.

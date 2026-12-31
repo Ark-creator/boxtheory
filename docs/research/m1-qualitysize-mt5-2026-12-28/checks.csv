@@ -1,0 +1,10 @@
+code,full_net,drawdown,july,rolling,quotes,jump,every_condition,paired,hits,passed
+G15D4U-P35,False,True,False,False,False,True,False,False,2,False
+G15D4Q-P35,False,True,False,True,False,True,False,True,4,False
+G15D4R-P35,False,True,False,True,False,True,False,False,3,False
+E02U-P35,False,True,False,False,False,True,False,False,2,False
+E02Q-P35,False,True,False,True,False,True,False,False,3,False
+E02R-P35,False,True,False,True,False,True,False,False,3,False
+E03U-P35,False,True,False,False,False,True,False,False,2,False
+E03Q-P35,False,True,False,True,False,True,False,False,3,False
+E03R-P35,False,True,False,True,False,True,False,False,3,False

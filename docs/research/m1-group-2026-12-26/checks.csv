@@ -1,0 +1,14 @@
+test,mode,group_r,beats_covered,drawdown_ok,early,later,wide,stress,twelve22,twelve37,passed
+Independent,independent,0.0,False,False,False,True,True,True,False,False,False
+Covered,covered,0.0,False,True,False,True,True,True,False,False,False
+SwingOverlap,swing,0.0,False,False,False,True,False,False,False,False,False
+01,covered,0.25,False,True,False,True,True,True,False,False,False
+02,swing,0.25,False,False,False,True,False,False,False,False,False
+03,single,0.0,False,True,False,True,False,False,False,False,False
+04,drawdown,0.0,False,True,False,True,False,True,False,False,False
+05,drawdown,0.25,False,True,False,True,False,True,False,False,False
+06,selective,0.0,False,False,False,True,True,False,False,False,False
+07,selective,0.25,False,False,False,True,True,False,False,False,False
+08,selective,0.5,False,False,False,True,True,False,False,False,False
+09,selective,1.0,False,False,False,True,True,False,False,False,False
+10,strong,0.25,False,False,False,True,True,False,False,False,False

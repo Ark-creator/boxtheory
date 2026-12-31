@@ -1,0 +1,12 @@
+InpModel=0
+InpPolicy=2
+InpTargetR=3.0
+InpMaxTickets=10
+InpRiskPercent=0.50
+InpFeeUSDPerOz=0.07
+InpDeviationPoints=10
+InpGroupR=0.0
+InpEntryFilter=0
+InpMinutes=30
+InpMomentum=0
+InpAddR=0.0

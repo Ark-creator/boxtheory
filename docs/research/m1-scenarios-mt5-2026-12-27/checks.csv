@@ -1,0 +1,5 @@
+test,code,cost,sessions,balance,peak_flat,peak_closed,dd_pct,trades,net,hit_flat,first_hit_day,finished,buys,sells,worst_day,worst_trade_pct,max_planned_pct,max_open,over_budget
+original,S06,base,231,2038.4503,2180.1757,2180.1757,13.551712,264,1038.4503,False,0,False,82,182,-61.0491,-1.999385,1.99962272,4,1
+original,P12,base,231,2086.4583,2225.2268,2225.2268,11.360191,260,1086.4583,False,0,False,79,181,-56.3898,-1.99982,1.99981966,4,1
+flat,S06,base,42,1000.0,1000.0,1000.0,0.0,0,0.0,False,0,False,0,0,0.0,0,0.0,0,0
+flat,P12,base,42,1000.0,1000.0,1000.0,0.0,0,0.0,False,0,False,0,0,0.0,0,0.0,0,0

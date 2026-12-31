@@ -1,0 +1,7 @@
+scenario,prior_day,sessions,trades,source_minutes,net_sum
+main,boundary,125,0,0,0
+main,original,1037,18,2,97.3345
+main,changed,854,443,11,1618.457
+jitter,boundary,125,0,0,0
+jitter,original,1037,51,3,-150.7344
+jitter,changed,854,458,16,1413.9417

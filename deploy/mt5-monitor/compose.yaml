@@ -1,0 +1,26 @@
+services:
+  monitor:
+    build: .
+    environment:
+      VIEW_PASSWORD: ${VIEW_PASSWORD:?Set VIEW_PASSWORD}
+      INGEST_TOKEN: ${INGEST_TOKEN:?Set INGEST_TOKEN}
+    restart: unless-stopped
+    labels:
+      org.goldlogic.demo.monitor: "1"
+    expose:
+      - "8080"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: local
+      options:
+        max-size: "5m"
+        max-file: "2"
+    cpus: "0.25"
+    mem_limit: 256M
+    memswap_limit: 256M
+    pids_limit: 64
+    deploy:
+      replicas: 1

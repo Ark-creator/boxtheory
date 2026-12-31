@@ -1,0 +1,7 @@
+model,parent,full_profit,july_profit,older_nonnegative,historical_dd,both_costs,both_medians,simulated_dd,recorded_quotes,adverse_gap,passed,total,passed_all
+LE01,E03Q,False,False,False,True,False,False,True,False,True,3,9,False
+LE02,E03Q,False,False,False,True,True,True,True,False,True,5,9,False
+LE03,E03Q,False,False,False,True,False,False,True,False,True,3,9,False
+LE04,E03Q,False,False,False,False,False,True,True,False,True,3,9,False
+LE05,E03Q,False,False,False,False,False,True,False,False,True,2,9,False
+LE06,UE48,False,False,False,False,False,True,True,False,True,3,9,False

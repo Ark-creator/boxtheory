@@ -1,0 +1,25 @@
+source,cost,metric,top_n,available,dates,total,removed,remaining
+history,base,rejected_effect,1,1,2026-04-01,-2.8398,4.2072,-7.0470
+history,base,rejected_effect,3,3,2026-04-01 2026-02-09 2026-05-06,-2.8398,11.6472,-14.4870
+history,base,rejected_effect,5,5,2026-04-01 2026-02-09 2026-05-06 2026-07-13 2026-03-25,-2.8398,17.8465,-20.6863
+history,base,net_delta,1,1,2026-08-05,42.9001,18.6468,24.2533
+history,base,net_delta,3,3,2026-08-05 2026-04-01 2026-11-12,42.9001,44.8883,-1.9882
+history,base,net_delta,5,5,2026-08-05 2026-04-01 2026-11-12 2026-02-09 2026-05-06,42.9001,52.3283,-9.4282
+history,stress,rejected_effect,1,1,2026-02-09,17.6161,4.3620,13.2541
+history,stress,rejected_effect,3,3,2026-02-09 2026-04-01 2026-05-06,17.6161,12.0092,5.6069
+history,stress,rejected_effect,5,5,2026-02-09 2026-04-01 2026-05-06 2026-03-25 2026-07-21,17.6161,18.0897,-0.4736
+history,stress,net_delta,1,1,2026-08-05,51.4531,17.2626,34.1905
+history,stress,net_delta,3,3,2026-08-05 2026-04-01 2026-02-09,51.4531,36.4862,14.9669
+history,stress,net_delta,5,5,2026-08-05 2026-04-01 2026-02-09 2026-05-06 2026-03-25,51.4531,42.9024,8.5507
+quotes,base,rejected_effect,1,1,2026-12-21,-0.4971,0.3588,-0.8559
+quotes,base,rejected_effect,3,1,2026-12-21,-0.4971,0.3588,-0.8559
+quotes,base,rejected_effect,5,1,2026-12-21,-0.4971,0.3588,-0.8559
+quotes,base,net_delta,1,1,2026-12-23,-1.0942,0.0320,-1.1262
+quotes,base,net_delta,3,1,2026-12-23,-1.0942,0.0320,-1.1262
+quotes,base,net_delta,5,1,2026-12-23,-1.0942,0.0320,-1.1262
+quotes,stress,rejected_effect,1,0,,-0.3770,0.0000,-0.3770
+quotes,stress,rejected_effect,3,0,,-0.3770,0.0000,-0.3770
+quotes,stress,rejected_effect,5,0,,-0.3770,0.0000,-0.3770
+quotes,stress,net_delta,1,0,,-0.3770,0.0000,-0.3770
+quotes,stress,net_delta,3,0,,-0.3770,0.0000,-0.3770
+quotes,stress,net_delta,5,0,,-0.3770,0.0000,-0.3770

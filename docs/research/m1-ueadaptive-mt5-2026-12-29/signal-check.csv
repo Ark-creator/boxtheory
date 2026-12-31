@@ -1,0 +1,17 @@
+phase,cost,flagged,trades,wins,mean_profit_per_dollar_at_risk,median_profit_per_dollar_at_risk
+older,base,True,14,3,-0.526796,-1.0
+older,base,False,81,35,0.250975,-1.0
+older,stress,True,3,1,-0.230648,-1.0
+older,stress,False,73,27,0.043164,-1.0
+early,base,True,27,15,0.340658,0.226551
+early,base,False,95,36,0.285361,-1.0
+early,stress,True,8,5,0.66586,0.885075
+early,stress,False,111,44,0.176825,-1.0
+late,base,True,26,10,-0.095946,-1.0
+late,base,False,93,48,0.656757,0.848214
+late,stress,True,3,1,-0.361887,-1.0
+late,stress,False,116,56,0.358349,-0.899317
+base,base,True,53,25,0.126475,-1.0
+base,base,False,188,84,0.469083,-1.0
+base,stress,True,11,6,0.385566,0.029613
+base,stress,False,227,100,0.269586,-1.0

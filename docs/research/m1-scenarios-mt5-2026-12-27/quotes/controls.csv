@@ -1,0 +1,9 @@
+path,code,policy,cost,sessions,trades,buys,sells,end_usd,net_usd,max_dd_pct,peak_closed_usd,touched_4x,finished_4x,cost_usd
+archive,S06,E0,1,15,17,8,9,953.1777,-46.8223,8.474999,1000.0,False,False,18.6547
+archive,P12,E0,1,15,17,8,9,962.1889,-37.8111,8.221703,1000.0,False,False,19.4861
+archive,S06,E3,1,15,14,8,6,971.8502,-28.1498,5.489381,1000.0,False,False,17.6831
+archive,P12,E3,1,15,14,8,6,981.0929,-18.9071,4.670897,1003.6213,False,False,18.5
+archive,S06,E0,2,15,17,8,9,946.514,-53.486,8.364501,1000.0,False,False,26.8395
+archive,P12,E0,2,15,17,8,9,954.6312,-45.3688,8.152663,1000.0,False,False,28.0329
+archive,S06,E3,2,15,14,8,6,964.9271,-35.0729,5.77149,1000.0,False,False,25.3864
+archive,P12,E3,2,15,14,8,6,973.2574,-26.7426,4.96463,1000.0,False,False,26.5648

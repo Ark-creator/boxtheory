@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!server.mjs
+!public/
+public/*
+!public/index.html
+!public/app.js
+!public/style.css

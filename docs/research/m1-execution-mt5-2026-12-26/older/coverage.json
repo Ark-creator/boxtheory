@@ -1,0 +1,85 @@
+{
+  "symbol": "XAUUSD-STDc",
+  "source": "Local 2025.hcc MT5 bid candles, broker calendar labels",
+  "source_sha256": "e694724005067bd54b449b2cab79660328a7f96767f4f4a9c12e19defde6fff6",
+  "m1_payload_sha256": "773a9a5de5cd4678095ade2f6b06f7a1b31ee4ef29cce2ff3efc5ace4d9873b2",
+  "archive_start": "2025-07-23 01:00",
+  "archive_last": "2025-12-31 23:57",
+  "minutes": 157638,
+  "embedded_daily_summaries_matched_at_import": 115,
+  "start": "2025-08-25",
+  "end_exclusive": "2026-01-01",
+  "warmup_sessions": 23,
+  "sessions_before_exclusions": 92,
+  "absent_weekdays": [
+    "2025-12-25"
+  ],
+  "gaps": [
+    {
+      "first": "2025-09-26 11:01",
+      "last": "2025-09-26 11:01",
+      "missing_minutes": 1
+    },
+    {
+      "first": "2025-10-02 12:08",
+      "last": "2025-10-02 12:08",
+      "missing_minutes": 1
+    },
+    {
+      "first": "2025-11-28 10:22",
+      "last": "2025-11-28 13:09",
+      "missing_minutes": 168
+    },
+    {
+      "first": "2025-12-26 01:03",
+      "last": "2025-12-26 01:03",
+      "missing_minutes": 1
+    }
+  ],
+  "exclusion_rule": "Each day with an intraday gap and its next two broker sessions",
+  "excluded": [
+    "2025-09-26",
+    "2025-09-29",
+    "2025-09-30",
+    "2025-10-02",
+    "2025-10-03",
+    "2025-10-06",
+    "2025-11-28",
+    "2025-12-01",
+    "2025-12-02",
+    "2025-12-26",
+    "2025-12-29",
+    "2025-12-30"
+  ],
+  "sessions": 80,
+  "decisions": 48000,
+  "higher_timeframes": "M1 to H4 and D1 match H1 aggregation. H4 also matches D1. No incomplete H1 or D1 bars in the relevant lookbacks.",
+  "uncertain_h4_open": "2025-11-28 08:00",
+  "affected_decisions": 1020,
+  "h4_close_bounds": [
+    4156.25,
+    4226.74
+  ],
+  "sensitivity": "Trend and all selected plans unchanged at both recorded daily bounds",
+  "zero_spread_fields": 26,
+  "zero_spread_days": [
+    "2025-12-02"
+  ],
+  "assumptions": {
+    "initial_usd": 1000,
+    "leverage": 500,
+    "risk_pct_per_trade": 0.5,
+    "base_spread": 0.22,
+    "wide_spread": 0.32,
+    "base_slippage_per_fill": 0.1,
+    "base_round_trip_fee_per_lot": 0.07,
+    "stress": "Double slippage and fees with base spread"
+  },
+  "caveats": [
+    "No 2025 bid/ask ticks or independent higher timeframe export.",
+    "Fixed spread and assumed fees and slippage. Minute candles cannot show intrabar sequencing.",
+    "Equity drawdown is a modeled intrabar estimate. Gaps can exceed the planned stop budget.",
+    "The H4 test assumes the embedded daily range bounds the missing close.",
+    "Retrospective history check only. Exclusions use whole-session data quality."
+  ]
+}

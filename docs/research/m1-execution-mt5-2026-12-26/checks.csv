@@ -1,0 +1,13 @@
+test,full_net,full_dd_pct,median_two_month_end,positive_tick_splits_of_8,worst_tick_split_net,qualified,reason
+Trial07,228.2854,13.981938,992.1279,1,-17.4598,False,full_net drawdown median_two_months early tick_splits
+Momentum09,188.471,9.581917,1020.1673,1,-31.9228,False,full_net tick_splits
+E01,156.0844,11.290736,1004.6567,1,-22.6915,False,full_net drawdown early tick_splits
+E02,,,,1,-32.1933,False,insufficient_tick_history tick_splits
+E03,,,,3,-27.1507,False,insufficient_tick_history tick_splits
+E04,,,,1,-18.2467,False,insufficient_tick_history tick_splits
+E05,,,,1,-36.9545,False,insufficient_tick_history tick_splits
+E06,251.9997,9.768708,1015.3248,4,-32.3606,False,tick_splits
+E07,20.5056,17.318245,977.5021,1,-24.4038,False,full_net drawdown median_two_months wide stress early tick_splits
+E08,-39.3927,7.761287,990.4356,0,-29.8711,False,full_net median_two_months wide stress early later tick_splits
+E09,230.774,14.573542,983.8627,4,-16.7756,False,drawdown median_two_months tick_splits
+E10,,,,2,-22.3762,False,insufficient_tick_history tick_splits

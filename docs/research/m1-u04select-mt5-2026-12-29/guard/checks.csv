@@ -1,0 +1,4 @@
+model,reference,full_profit,july_profit,older_nonnegative,history_dd,both_costs,path_medians,simulated_dd,quotes,gap,passed,total,passed_all
+ESwitch,E03Q,True,True,True,False,False,True,False,False,True,5,9,False
+EGuard,E03Q,True,True,False,False,False,True,False,False,True,4,9,False
+EHalf,E03Q,True,False,False,False,False,True,False,False,True,3,9,False

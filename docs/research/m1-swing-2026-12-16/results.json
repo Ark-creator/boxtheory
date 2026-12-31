@@ -1,0 +1,2109 @@
+{
+  "plan_sha256": "293e3f96e41381d897cc6a823dc7e53c18d4ffae07543082eb301e5c9ff08a37",
+  "audit": {
+    "symbol": "XAUUSD-STDc",
+    "input_sha256": "361b4ae94c8109a43cd9bf4ecde8fcb1e487be3a5be21622bdd000f84c1ee512",
+    "clock": "MT5 broker calendar labels, bar seconds and tick milliseconds, no UTC shift",
+    "bar_counts": {
+      "M1": 98774,
+      "H1": 1880,
+      "H4": 492,
+      "D1": 82
+    },
+    "matched_ohlc_and_tick_volume_from_m1": {
+      "H1": 1650,
+      "H4": 432,
+      "D1": 72
+    },
+    "weekdays": 72,
+    "entry_minutes": 43200,
+    "intraday_missing_minutes": 0,
+    "interday_gaps": 71,
+    "shortened_days": [
+      "2026-09-07",
+      "2026-11-26",
+      "2026-11-27"
+    ],
+    "tick_start": "2026-12-04",
+    "tick_end_exclusive": "2026-12-16",
+    "ticks": 3710032,
+    "matched_m1_from_ticks": 11022,
+    "tick_max_intraday_gap_ms": 10498
+  },
+  "training_days": {
+    "2026-09": 18,
+    "2026-10": 22
+  },
+  "training": [
+    {
+      "slow": false,
+      "reward": 1.5,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 156,
+      "wins": 71,
+      "net_r": -12.398729,
+      "closed_drawdown_r": 19.553765,
+      "profit_factor": 0.85304,
+      "buy": {
+        "n": 48,
+        "net_r": 0.257584
+      },
+      "sell": {
+        "n": 108,
+        "net_r": -12.656313
+      },
+      "adds": {
+        "n": 17,
+        "net_r": 2.534214
+      },
+      "skipped": {
+        "obstacle": 113,
+        "no_add": 46,
+        "daily": 658,
+        "distance": 32,
+        "full": 4,
+        "spacing": 41,
+        "spread": 44
+      },
+      "month_r": {
+        "2026-09": 3.628598,
+        "2026-10": -16.027328
+      },
+      "exits": {
+        "stop": 77,
+        "target": 49,
+        "time": 30
+      }
+    },
+    {
+      "slow": false,
+      "reward": 1.5,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 155,
+      "wins": 70,
+      "net_r": -12.140825,
+      "closed_drawdown_r": 17.392622,
+      "profit_factor": 0.85612,
+      "buy": {
+        "n": 48,
+        "net_r": 0.804302
+      },
+      "sell": {
+        "n": 107,
+        "net_r": -12.945127
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "obstacle": 114,
+        "full": 89,
+        "daily": 619,
+        "distance": 31,
+        "spacing": 40,
+        "spread": 46
+      },
+      "month_r": {
+        "2026-09": -1.416829,
+        "2026-10": -10.723995
+      },
+      "exits": {
+        "stop": 77,
+        "target": 50,
+        "time": 28
+      }
+    },
+    {
+      "slow": false,
+      "reward": 1.5,
+      "minutes": 30,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 150,
+      "wins": 65,
+      "net_r": -11.879762,
+      "closed_drawdown_r": 19.404398,
+      "profit_factor": 0.86556,
+      "buy": {
+        "n": 46,
+        "net_r": 1.300378
+      },
+      "sell": {
+        "n": 104,
+        "net_r": -13.18014
+      },
+      "adds": {
+        "n": 20,
+        "net_r": -0.458976
+      },
+      "skipped": {
+        "obstacle": 109,
+        "no_add": 53,
+        "daily": 670,
+        "distance": 32,
+        "full": 6,
+        "spacing": 35,
+        "spread": 39
+      },
+      "month_r": {
+        "2026-09": 4.410275,
+        "2026-10": -16.290037
+      },
+      "exits": {
+        "stop": 83,
+        "target": 59,
+        "time": 8
+      }
+    },
+    {
+      "slow": false,
+      "reward": 1.5,
+      "minutes": 30,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 153,
+      "wins": 68,
+      "net_r": -9.672973,
+      "closed_drawdown_r": 17.144618,
+      "profit_factor": 0.89058,
+      "buy": {
+        "n": 46,
+        "net_r": 1.234193
+      },
+      "sell": {
+        "n": 107,
+        "net_r": -10.907166
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "obstacle": 116,
+        "full": 118,
+        "daily": 600,
+        "distance": 28,
+        "spacing": 37,
+        "spread": 42
+      },
+      "month_r": {
+        "2026-09": 1.009341,
+        "2026-10": -10.682313
+      },
+      "exits": {
+        "stop": 83,
+        "target": 60,
+        "time": 10
+      }
+    },
+    {
+      "slow": false,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 158,
+      "wins": 71,
+      "net_r": -8.761093,
+      "closed_drawdown_r": 19.147677,
+      "profit_factor": 0.8987,
+      "buy": {
+        "n": 50,
+        "net_r": 3.92341
+      },
+      "sell": {
+        "n": 108,
+        "net_r": -12.684503
+      },
+      "adds": {
+        "n": 22,
+        "net_r": 2.313022
+      },
+      "skipped": {
+        "obstacle": 114,
+        "no_add": 45,
+        "daily": 651,
+        "distance": 32,
+        "full": 7,
+        "spacing": 43,
+        "spread": 44
+      },
+      "month_r": {
+        "2026-09": 4.627469,
+        "2026-10": -13.388562
+      },
+      "exits": {
+        "stop": 79,
+        "target": 38,
+        "time": 41
+      }
+    },
+    {
+      "slow": false,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 151,
+      "wins": 66,
+      "net_r": -7.382869,
+      "closed_drawdown_r": 20.554721,
+      "profit_factor": 0.91247,
+      "buy": {
+        "n": 46,
+        "net_r": 0.585463
+      },
+      "sell": {
+        "n": 105,
+        "net_r": -7.968332
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "obstacle": 110,
+        "full": 92,
+        "daily": 627,
+        "distance": 30,
+        "spacing": 40,
+        "spread": 44
+      },
+      "month_r": {
+        "2026-09": 5.473753,
+        "2026-10": -12.856622
+      },
+      "exits": {
+        "stop": 77,
+        "target": 41,
+        "time": 33
+      }
+    },
+    {
+      "slow": false,
+      "reward": 2.0,
+      "minutes": 30,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 152,
+      "wins": 63,
+      "net_r": -5.838585,
+      "closed_drawdown_r": 16.325972,
+      "profit_factor": 0.93633,
+      "buy": {
+        "n": 48,
+        "net_r": 5.976965
+      },
+      "sell": {
+        "n": 104,
+        "net_r": -11.81555
+      },
+      "adds": {
+        "n": 26,
+        "net_r": -3.460527
+      },
+      "skipped": {
+        "obstacle": 109,
+        "no_add": 54,
+        "daily": 661,
+        "distance": 32,
+        "full": 11,
+        "spacing": 37,
+        "spread": 38
+      },
+      "month_r": {
+        "2026-09": 5.401681,
+        "2026-10": -11.240266
+      },
+      "exits": {
+        "stop": 86,
+        "target": 54,
+        "time": 12
+      }
+    },
+    {
+      "slow": false,
+      "reward": 2.0,
+      "minutes": 30,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 148,
+      "wins": 60,
+      "net_r": -8.27367,
+      "closed_drawdown_r": 19.206115,
+      "profit_factor": 0.90869,
+      "buy": {
+        "n": 44,
+        "net_r": 0.18871
+      },
+      "sell": {
+        "n": 104,
+        "net_r": -8.46238
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "obstacle": 113,
+        "full": 130,
+        "daily": 599,
+        "distance": 29,
+        "spacing": 34,
+        "spread": 41
+      },
+      "month_r": {
+        "2026-09": 6.094339,
+        "2026-10": -14.368009
+      },
+      "exits": {
+        "stop": 85,
+        "target": 50,
+        "time": 13
+      }
+    },
+    {
+      "slow": true,
+      "reward": 1.5,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 145,
+      "wins": 69,
+      "net_r": -2.589497,
+      "closed_drawdown_r": 14.861564,
+      "profit_factor": 0.96539,
+      "buy": {
+        "n": 47,
+        "net_r": 1.036276
+      },
+      "sell": {
+        "n": 98,
+        "net_r": -3.625773
+      },
+      "adds": {
+        "n": 8,
+        "net_r": 4.762184
+      },
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 32,
+        "obstacle": 45,
+        "daily": 275,
+        "distance": 18,
+        "spacing": 21,
+        "full": 2,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": -0.782687,
+        "2026-10": -1.80681
+      },
+      "exits": {
+        "target": 50,
+        "stop": 68,
+        "time": 27
+      }
+    },
+    {
+      "slow": true,
+      "reward": 1.5,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 139,
+      "wins": 63,
+      "net_r": -7.076561,
+      "closed_drawdown_r": 16.675602,
+      "profit_factor": 0.90544,
+      "buy": {
+        "n": 46,
+        "net_r": 0.477964
+      },
+      "sell": {
+        "n": 93,
+        "net_r": -7.554525
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 47,
+        "obstacle": 41,
+        "daily": 273,
+        "distance": 17,
+        "spacing": 21,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": -4.903699,
+        "2026-10": -2.172862
+      },
+      "exits": {
+        "target": 48,
+        "stop": 68,
+        "time": 23
+      }
+    },
+    {
+      "slow": true,
+      "reward": 1.5,
+      "minutes": 30,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 140,
+      "wins": 62,
+      "net_r": -6.938714,
+      "closed_drawdown_r": 15.34298,
+      "profit_factor": 0.91356,
+      "buy": {
+        "n": 45,
+        "net_r": 1.14323
+      },
+      "sell": {
+        "n": 95,
+        "net_r": -8.081944
+      },
+      "adds": {
+        "n": 8,
+        "net_r": 2.256281
+      },
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 37,
+        "obstacle": 45,
+        "daily": 278,
+        "distance": 18,
+        "spacing": 19,
+        "full": 3,
+        "spread": 33
+      },
+      "month_r": {
+        "2026-09": -1.426221,
+        "2026-10": -5.512493
+      },
+      "exits": {
+        "target": 55,
+        "stop": 75,
+        "time": 10
+      }
+    },
+    {
+      "slow": true,
+      "reward": 1.5,
+      "minutes": 30,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 135,
+      "wins": 57,
+      "net_r": -12.372818,
+      "closed_drawdown_r": 18.006791,
+      "profit_factor": 0.8459,
+      "buy": {
+        "n": 44,
+        "net_r": -0.027986
+      },
+      "sell": {
+        "n": 91,
+        "net_r": -12.344832
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 53,
+        "obstacle": 41,
+        "daily": 275,
+        "distance": 17,
+        "spacing": 19,
+        "spread": 33
+      },
+      "month_r": {
+        "2026-09": -5.689109,
+        "2026-10": -6.683709
+      },
+      "exits": {
+        "target": 51,
+        "stop": 75,
+        "time": 9
+      }
+    },
+    {
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 142,
+      "wins": 66,
+      "net_r": 5.359018,
+      "closed_drawdown_r": 12.325591,
+      "profit_factor": 1.07163,
+      "buy": {
+        "n": 47,
+        "net_r": 3.658723
+      },
+      "sell": {
+        "n": 95,
+        "net_r": 1.700295
+      },
+      "adds": {
+        "n": 9,
+        "net_r": 4.268356
+      },
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 31,
+        "daily": 280,
+        "distance": 18,
+        "spacing": 21,
+        "obstacle": 43,
+        "full": 3,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": 3.18472,
+        "2026-10": 2.174298
+      },
+      "exits": {
+        "target": 40,
+        "stop": 68,
+        "time": 34
+      }
+    },
+    {
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 137,
+      "wins": 61,
+      "net_r": 1.708123,
+      "closed_drawdown_r": 14.56023,
+      "profit_factor": 1.02282,
+      "buy": {
+        "n": 45,
+        "net_r": 1.252791
+      },
+      "sell": {
+        "n": 92,
+        "net_r": 0.455331
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 49,
+        "obstacle": 41,
+        "daily": 273,
+        "distance": 17,
+        "spacing": 21,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": 1.269426,
+        "2026-10": 0.438696
+      },
+      "exits": {
+        "target": 39,
+        "stop": 68,
+        "time": 30
+      }
+    },
+    {
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 30,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 136,
+      "wins": 56,
+      "net_r": 2.161036,
+      "closed_drawdown_r": 10.956741,
+      "profit_factor": 1.02677,
+      "buy": {
+        "n": 45,
+        "net_r": 5.57801
+      },
+      "sell": {
+        "n": 91,
+        "net_r": -3.416974
+      },
+      "adds": {
+        "n": 8,
+        "net_r": 1.151197
+      },
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 36,
+        "daily": 285,
+        "distance": 18,
+        "spacing": 19,
+        "obstacle": 42,
+        "full": 5,
+        "spread": 32
+      },
+      "month_r": {
+        "2026-09": 1.364657,
+        "2026-10": 0.796379
+      },
+      "exits": {
+        "target": 47,
+        "stop": 75,
+        "time": 14
+      }
+    },
+    {
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 30,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 134,
+      "wins": 55,
+      "net_r": 2.377309,
+      "closed_drawdown_r": 12.560596,
+      "profit_factor": 1.02955,
+      "buy": {
+        "n": 43,
+        "net_r": 2.556
+      },
+      "sell": {
+        "n": 91,
+        "net_r": -0.178692
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 57,
+        "obstacle": 38,
+        "daily": 276,
+        "distance": 17,
+        "spacing": 19,
+        "spread": 32
+      },
+      "month_r": {
+        "2026-09": 4.602939,
+        "2026-10": -2.225631
+      },
+      "exits": {
+        "target": 47,
+        "stop": 75,
+        "time": 12
+      }
+    }
+  ],
+  "selected": {
+    "slow": true,
+    "reward": 2.0,
+    "minutes": 15
+  },
+  "checks": [
+    {
+      "period": "development",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 142,
+      "wins": 66,
+      "net_r": 5.359018,
+      "closed_drawdown_r": 12.325591,
+      "profit_factor": 1.07163,
+      "buy": {
+        "n": 47,
+        "net_r": 3.658723
+      },
+      "sell": {
+        "n": 95,
+        "net_r": 1.700295
+      },
+      "adds": {
+        "n": 9,
+        "net_r": 4.268356
+      },
+      "levels": {
+        "SMA100": {
+          "n": 30,
+          "net_r": -3.403375
+        },
+        "SMA100+horizontal": {
+          "n": 1,
+          "net_r": -1.065891
+        },
+        "SMA200": {
+          "n": 32,
+          "net_r": -2.22228
+        },
+        "SMA200+horizontal": {
+          "n": 7,
+          "net_r": 3.948171
+        },
+        "SMA25+horizontal": {
+          "n": 1,
+          "net_r": -1.04038
+        },
+        "SMA50+horizontal": {
+          "n": 1,
+          "net_r": -1.056667
+        },
+        "horizontal": {
+          "n": 70,
+          "net_r": 10.199439
+        }
+      },
+      "median_atr": 1.9982,
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 31,
+        "daily": 280,
+        "distance": 18,
+        "spacing": 21,
+        "obstacle": 43,
+        "full": 3,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": 3.18472,
+        "2026-10": 2.174298
+      },
+      "exits": {
+        "target": 40,
+        "stop": 68,
+        "time": 34
+      }
+    },
+    {
+      "period": "development",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 2,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 140,
+      "wins": 64,
+      "net_r": -8.700102,
+      "closed_drawdown_r": 18.884668,
+      "profit_factor": 0.88927,
+      "buy": {
+        "n": 47,
+        "net_r": -0.550029
+      },
+      "sell": {
+        "n": 93,
+        "net_r": -8.150073
+      },
+      "adds": {
+        "n": 9,
+        "net_r": 3.394057
+      },
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 33,
+        "daily": 282,
+        "distance": 18,
+        "spacing": 21,
+        "obstacle": 43,
+        "spread": 35,
+        "full": 1
+      },
+      "month_r": {
+        "2026-09": -4.397411,
+        "2026-10": -4.302691
+      },
+      "exits": {
+        "target": 40,
+        "stop": 68,
+        "time": 32
+      }
+    },
+    {
+      "period": "development",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 0,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 139,
+      "wins": 63,
+      "net_r": 14.700519,
+      "closed_drawdown_r": 8.068676,
+      "profit_factor": 1.20884,
+      "buy": {
+        "n": 44,
+        "net_r": 4.013754
+      },
+      "sell": {
+        "n": 95,
+        "net_r": 10.686765
+      },
+      "adds": {
+        "n": 10,
+        "net_r": 4.0708
+      },
+      "skipped": {
+        "fast_only": 521,
+        "no_add": 30,
+        "daily": 289,
+        "distance": 15,
+        "spacing": 20,
+        "obstacle": 42,
+        "full": 3,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": 5.480579,
+        "2026-10": 9.21994
+      },
+      "exits": {
+        "target": 38,
+        "stop": 68,
+        "time": 33
+      }
+    },
+    {
+      "period": "development",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 137,
+      "wins": 61,
+      "net_r": 1.708123,
+      "closed_drawdown_r": 14.56023,
+      "profit_factor": 1.02282,
+      "buy": {
+        "n": 45,
+        "net_r": 1.252791
+      },
+      "sell": {
+        "n": 92,
+        "net_r": 0.455331
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 49,
+        "obstacle": 41,
+        "daily": 273,
+        "distance": 17,
+        "spacing": 21,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": 1.269426,
+        "2026-10": 0.438696
+      },
+      "exits": {
+        "target": 39,
+        "stop": 68,
+        "time": 30
+      }
+    },
+    {
+      "period": "development",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 2,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 135,
+      "wins": 59,
+      "net_r": -11.876081,
+      "closed_drawdown_r": 22.363696,
+      "profit_factor": 0.84891,
+      "buy": {
+        "n": 45,
+        "net_r": -2.793267
+      },
+      "sell": {
+        "n": 90,
+        "net_r": -9.082814
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 49,
+        "obstacle": 41,
+        "daily": 275,
+        "distance": 17,
+        "spacing": 21,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": -5.920909,
+        "2026-10": -5.955173
+      },
+      "exits": {
+        "target": 38,
+        "stop": 68,
+        "time": 29
+      }
+    },
+    {
+      "period": "development",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 0,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 1094,
+      "closed": 137,
+      "wins": 61,
+      "net_r": 14.911993,
+      "closed_drawdown_r": 9.125545,
+      "profit_factor": 1.21185,
+      "buy": {
+        "n": 45,
+        "net_r": 5.609854
+      },
+      "sell": {
+        "n": 92,
+        "net_r": 9.302139
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 521,
+        "full": 49,
+        "obstacle": 41,
+        "daily": 273,
+        "distance": 17,
+        "spacing": 21,
+        "spread": 35
+      },
+      "month_r": {
+        "2026-09": 7.56939,
+        "2026-10": 7.342603
+      },
+      "exits": {
+        "target": 39,
+        "stop": 68,
+        "time": 30
+      }
+    },
+    {
+      "period": "later",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 710,
+      "closed": 77,
+      "wins": 31,
+      "net_r": -9.600935,
+      "closed_drawdown_r": 12.518804,
+      "profit_factor": 0.79303,
+      "buy": {
+        "n": 25,
+        "net_r": -8.338504
+      },
+      "sell": {
+        "n": 52,
+        "net_r": -1.262431
+      },
+      "adds": {
+        "n": 1,
+        "net_r": 1.125592
+      },
+      "levels": {
+        "SMA100": {
+          "n": 24,
+          "net_r": -3.634857
+        },
+        "SMA200": {
+          "n": 12,
+          "net_r": -1.578398
+        },
+        "SMA200+horizontal": {
+          "n": 3,
+          "net_r": 0.980771
+        },
+        "horizontal": {
+          "n": 38,
+          "net_r": -5.368451
+        }
+      },
+      "median_atr": 1.8429,
+      "skipped": {
+        "spread": 19,
+        "fast_only": 375,
+        "no_add": 16,
+        "obstacle": 25,
+        "spacing": 13,
+        "distance": 12,
+        "daily": 173
+      },
+      "month_r": {
+        "2026-11": -5.546189,
+        "2026-12": -4.054746
+      },
+      "exits": {
+        "time": 16,
+        "stop": 43,
+        "target": 18
+      }
+    },
+    {
+      "period": "later",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 2,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 710,
+      "closed": 77,
+      "wins": 30,
+      "net_r": -16.245813,
+      "closed_drawdown_r": 16.428963,
+      "profit_factor": 0.66935,
+      "buy": {
+        "n": 25,
+        "net_r": -10.357688
+      },
+      "sell": {
+        "n": 52,
+        "net_r": -5.888125
+      },
+      "adds": {
+        "n": 1,
+        "net_r": 1.037037
+      },
+      "skipped": {
+        "spread": 19,
+        "fast_only": 375,
+        "no_add": 17,
+        "obstacle": 24,
+        "spacing": 13,
+        "distance": 12,
+        "daily": 173
+      },
+      "month_r": {
+        "2026-11": -11.840757,
+        "2026-12": -4.405056
+      },
+      "exits": {
+        "time": 16,
+        "stop": 43,
+        "target": 18
+      }
+    },
+    {
+      "period": "later",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 0,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 710,
+      "closed": 77,
+      "wins": 31,
+      "net_r": -2.446534,
+      "closed_drawdown_r": 10.88108,
+      "profit_factor": 0.94373,
+      "buy": {
+        "n": 25,
+        "net_r": -6.160933
+      },
+      "sell": {
+        "n": 52,
+        "net_r": 3.714399
+      },
+      "adds": {
+        "n": 1,
+        "net_r": 1.218447
+      },
+      "skipped": {
+        "spread": 19,
+        "fast_only": 375,
+        "no_add": 16,
+        "obstacle": 25,
+        "spacing": 13,
+        "distance": 12,
+        "daily": 173
+      },
+      "month_r": {
+        "2026-11": 1.229142,
+        "2026-12": -3.675676
+      },
+      "exits": {
+        "time": 16,
+        "stop": 43,
+        "target": 18
+      }
+    },
+    {
+      "period": "later",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 710,
+      "closed": 77,
+      "wins": 30,
+      "net_r": -11.759032,
+      "closed_drawdown_r": 12.740217,
+      "profit_factor": 0.75203,
+      "buy": {
+        "n": 25,
+        "net_r": -8.338504
+      },
+      "sell": {
+        "n": 52,
+        "net_r": -3.420528
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "spread": 19,
+        "fast_only": 375,
+        "full": 21,
+        "obstacle": 22,
+        "spacing": 13,
+        "distance": 11,
+        "daily": 172
+      },
+      "month_r": {
+        "2026-11": -7.704286,
+        "2026-12": -4.054746
+      },
+      "exits": {
+        "time": 16,
+        "stop": 44,
+        "target": 17
+      }
+    },
+    {
+      "period": "later",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 2,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 710,
+      "closed": 77,
+      "wins": 29,
+      "net_r": -18.34664,
+      "closed_drawdown_r": 18.52979,
+      "profit_factor": 0.63451,
+      "buy": {
+        "n": 25,
+        "net_r": -10.357688
+      },
+      "sell": {
+        "n": 52,
+        "net_r": -7.988952
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "spread": 19,
+        "fast_only": 375,
+        "full": 21,
+        "obstacle": 22,
+        "spacing": 13,
+        "distance": 11,
+        "daily": 172
+      },
+      "month_r": {
+        "2026-11": -13.941584,
+        "2026-12": -4.405056
+      },
+      "exits": {
+        "time": 16,
+        "stop": 44,
+        "target": 17
+      }
+    },
+    {
+      "period": "later",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 0,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 710,
+      "closed": 77,
+      "wins": 30,
+      "net_r": -4.66498,
+      "closed_drawdown_r": 10.88108,
+      "profit_factor": 0.89512,
+      "buy": {
+        "n": 25,
+        "net_r": -6.160933
+      },
+      "sell": {
+        "n": 52,
+        "net_r": 1.495953
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "spread": 19,
+        "fast_only": 375,
+        "full": 21,
+        "obstacle": 22,
+        "spacing": 13,
+        "distance": 11,
+        "daily": 172
+      },
+      "month_r": {
+        "2026-11": -0.989305,
+        "2026-12": -3.675676
+      },
+      "exits": {
+        "time": 16,
+        "stop": 44,
+        "target": 17
+      }
+    },
+    {
+      "period": "last_m1",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -10.549847,
+      "closed_drawdown_r": 10.607273,
+      "profit_factor": 0.18856,
+      "buy": {
+        "n": 7,
+        "net_r": -4.711349
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -5.838498
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "levels": {
+        "SMA100": {
+          "n": 2,
+          "net_r": -2.094082
+        },
+        "SMA200": {
+          "n": 4,
+          "net_r": -0.82121
+        },
+        "horizontal": {
+          "n": 11,
+          "net_r": -7.634555
+        }
+      },
+      "median_atr": 1.9043,
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -10.549847
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_m1",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 2,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -11.679632,
+      "closed_drawdown_r": 11.683515,
+      "profit_factor": 0.15225,
+      "buy": {
+        "n": 7,
+        "net_r": -5.187857
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.491774
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -11.679632
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_m1",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 0,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -9.336944,
+      "closed_drawdown_r": 9.450076,
+      "profit_factor": 0.2324,
+      "buy": {
+        "n": 7,
+        "net_r": -4.198442
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -5.138503
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -9.336944
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_m1",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -10.549847,
+      "closed_drawdown_r": 10.607273,
+      "profit_factor": 0.18856,
+      "buy": {
+        "n": 7,
+        "net_r": -4.711349
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -5.838498
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -10.549847
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_m1",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 2,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -11.679632,
+      "closed_drawdown_r": 11.683515,
+      "profit_factor": 0.15225,
+      "buy": {
+        "n": 7,
+        "net_r": -5.187857
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.491774
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -11.679632
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_m1",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 0,
+      "delay": 0,
+      "spread": 0.22,
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -9.336944,
+      "closed_drawdown_r": 9.450076,
+      "profit_factor": 0.2324,
+      "buy": {
+        "n": 7,
+        "net_r": -4.198442
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -5.138503
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -9.336944
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 0,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -10.84297,
+      "closed_drawdown_r": 10.902376,
+      "profit_factor": 0.18478,
+      "buy": {
+        "n": 7,
+        "net_r": -4.837166
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.005804
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "levels": {
+        "SMA100": {
+          "n": 2,
+          "net_r": -2.11376
+        },
+        "SMA200": {
+          "n": 4,
+          "net_r": -0.860214
+        },
+        "horizontal": {
+          "n": 11,
+          "net_r": -7.868997
+        }
+      },
+      "median_atr": 1.9043,
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -10.84297
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 2,
+      "delay": 0,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -11.962436,
+      "closed_drawdown_r": 11.968261,
+      "profit_factor": 0.14954,
+      "buy": {
+        "n": 7,
+        "net_r": -5.309394
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.653042
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -11.962436
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 0,
+      "delay": 0,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -9.641206,
+      "closed_drawdown_r": 9.756358,
+      "profit_factor": 0.22714,
+      "buy": {
+        "n": 7,
+        "net_r": -4.328861
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -5.312345
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -9.641206
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 1,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 16,
+      "wins": 2,
+      "net_r": -11.916956,
+      "closed_drawdown_r": 11.916956,
+      "profit_factor": 0.1111,
+      "buy": {
+        "n": 6,
+        "net_r": -5.777873
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.139083
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "no_add": 5,
+        "daily": 58,
+        "spacing": 2,
+        "obstacle": 1,
+        "spread": 3,
+        "drift": 1
+      },
+      "month_r": {
+        "2026-12": -11.916956
+      },
+      "exits": {
+        "stop": 12,
+        "time": 4
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 2,
+      "cost": 1,
+      "delay": 5,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 15,
+      "wins": 1,
+      "net_r": -11.748329,
+      "closed_drawdown_r": 11.748329,
+      "profit_factor": 0.0809,
+      "buy": {
+        "n": 6,
+        "net_r": -4.895982
+      },
+      "sell": {
+        "n": 9,
+        "net_r": -6.852348
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "no_add": 5,
+        "drift": 7,
+        "daily": 52,
+        "spread": 2
+      },
+      "month_r": {
+        "2026-12": -11.748329
+      },
+      "exits": {
+        "stop": 11,
+        "time": 4
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 0,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -10.84297,
+      "closed_drawdown_r": 10.902376,
+      "profit_factor": 0.18478,
+      "buy": {
+        "n": 7,
+        "net_r": -4.837166
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.005804
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -10.84297
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 2,
+      "delay": 0,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -11.962436,
+      "closed_drawdown_r": 11.968261,
+      "profit_factor": 0.14954,
+      "buy": {
+        "n": 7,
+        "net_r": -5.309394
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.653042
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -11.962436
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 0,
+      "delay": 0,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 17,
+      "wins": 4,
+      "net_r": -9.641206,
+      "closed_drawdown_r": 9.756358,
+      "profit_factor": 0.22714,
+      "buy": {
+        "n": 7,
+        "net_r": -4.328861
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -5.312345
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 4,
+        "daily": 56,
+        "spread": 4
+      },
+      "month_r": {
+        "2026-12": -9.641206
+      },
+      "exits": {
+        "stop": 12,
+        "time": 5
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 1,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 16,
+      "wins": 2,
+      "net_r": -11.916956,
+      "closed_drawdown_r": 11.916956,
+      "profit_factor": 0.1111,
+      "buy": {
+        "n": 6,
+        "net_r": -5.777873
+      },
+      "sell": {
+        "n": 10,
+        "net_r": -6.139083
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "full": 5,
+        "daily": 58,
+        "spacing": 2,
+        "obstacle": 1,
+        "spread": 3,
+        "drift": 1
+      },
+      "month_r": {
+        "2026-12": -11.916956
+      },
+      "exits": {
+        "stop": 12,
+        "time": 4
+      }
+    },
+    {
+      "period": "last_ticks",
+      "slow": true,
+      "reward": 2.0,
+      "minutes": 15,
+      "slots": 1,
+      "cost": 1,
+      "delay": 5,
+      "spread": "observed",
+      "signals": 166,
+      "closed": 15,
+      "wins": 1,
+      "net_r": -11.748329,
+      "closed_drawdown_r": 11.748329,
+      "profit_factor": 0.0809,
+      "buy": {
+        "n": 6,
+        "net_r": -4.895982
+      },
+      "sell": {
+        "n": 9,
+        "net_r": -6.852348
+      },
+      "adds": {
+        "n": 0,
+        "net_r": 0
+      },
+      "skipped": {
+        "fast_only": 75,
+        "distance": 5,
+        "obstacle": 2,
+        "spacing": 3,
+        "full": 5,
+        "drift": 7,
+        "daily": 52,
+        "spread": 2
+      },
+      "month_r": {
+        "2026-12": -11.748329
+      },
+      "exits": {
+        "stop": 11,
+        "time": 4
+      }
+    }
+  ]
+}

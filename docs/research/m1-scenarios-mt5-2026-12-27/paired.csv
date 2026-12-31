@@ -1,0 +1,37 @@
+regime,cost,sessions,paths,p12_higher,tied,s06_higher,median_p12_minus_s06,both_lost,both_won
+All,base,21,512,189,7,316,-3.05245,328,168
+All,base,42,512,208,0,304,-3.63065,329,152
+All,stress,21,512,165,42,305,-2.1096,345,149
+All,stress,42,512,183,5,324,-3.28005,343,151
+Mixed blocks,base,21,64,22,0,42,-4.2386,25,35
+Mixed blocks,base,42,64,22,0,42,-5.35765,21,36
+Mixed blocks,stress,21,64,28,0,36,-1.6889,38,23
+Mixed blocks,stress,42,64,31,0,33,-0.3726,36,27
+Upward drift,base,21,64,19,0,45,-5.2369,48,14
+Upward drift,base,42,64,17,0,47,-10.53045,53,9
+Upward drift,stress,21,64,16,0,48,-3.33295,55,9
+Upward drift,stress,42,64,15,0,49,-7.4702,55,9
+Downward drift,base,21,64,32,0,32,-0.076,39,21
+Downward drift,base,42,64,35,0,29,2.03195,45,14
+Downward drift,stress,21,64,23,4,37,-1.58765,37,26
+Downward drift,stress,42,64,18,0,46,-2.70205,39,24
+Trend reversal,base,21,64,23,0,41,-4.58555,50,12
+Trend reversal,base,42,64,31,0,33,-0.50485,48,13
+Trend reversal,stress,21,64,19,0,45,-4.28805,51,10
+Trend reversal,stress,42,64,16,0,48,-6.51385,46,17
+Quiet range,base,21,64,18,5,41,-2.74755,52,11
+Quiet range,base,42,64,20,0,44,-6.27095,55,9
+Quiet range,stress,21,64,10,33,21,0.0,40,22
+Quiet range,stress,42,64,26,5,33,-0.6661,39,20
+Whipsaw,base,21,64,24,2,38,-1.99155,37,27
+Whipsaw,base,42,64,27,0,37,-2.3947,32,27
+Whipsaw,stress,21,64,20,4,40,-2.5137,36,24
+Whipsaw,stress,42,64,22,0,42,-5.37425,34,24
+Shock and recoil,base,21,64,22,0,42,-2.5124,31,31
+Shock and recoil,base,42,64,29,0,35,-1.1027,28,31
+Shock and recoil,stress,21,64,27,0,37,-1.45365,38,24
+Shock and recoil,stress,42,64,29,0,35,-2.2699,39,22
+Random direction,base,21,64,29,0,35,-0.53815,46,17
+Random direction,base,42,64,27,0,37,-2.1042,47,13
+Random direction,stress,21,64,22,1,41,-2.2827,50,11
+Random direction,stress,42,64,26,0,38,-3.018,55,8

@@ -1,0 +1,5 @@
+source,cost,e03q_net,bear_net,rejected_effect,other_missing_effect,added_net,size_delta,exit_delta,net_delta,shared,rejected,rejected_wins,rejected_losses,avoided_loss,missed_gain,other_missing,added,shared_lot_changes,rejected_dates,beneficial_rejected_dates,rejected_to_june,rejected_since_july
+history,base,289.8751,332.7752,-2.8398,-0.4089,42.2240,3.92480000,0E-8,42.9001,204,91,36,55,68.3493,71.1891,1,10,151,52,30,14.4274,-17.2672
+history,stress,228.5122,279.9653,17.6161,-0.4062,29.7043,4.53890000,0E-8,51.4531,183,79,25,54,59.3323,41.7162,1,5,133,41,25,19.4692,-1.8531
+quotes,base,-19.3037,-20.3979,-0.4971,0.0000,-0.6291,0.03200000,0E-8,-1.0942,10,2,1,1,0.3588,0.8559,0,1,1,2,1,0.0000,-0.4971
+quotes,stress,-9.2911,-9.6681,-0.3770,0.0000,0.0000,0E-8,0E-8,-0.3770,7,1,1,0,0.0000,0.3770,0,0,0,1,0,0.0000,-0.3770

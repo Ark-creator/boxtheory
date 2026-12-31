@@ -1,0 +1,13 @@
+test,momentum,add_r,minutes,target,early,later,wide,stress,twelve22,twelve37,higher_net,drawdown_ok,median_2m_positive,sample,passed
+Trial07,0,0.0,60,4,False,True,True,True,False,False,False,True,False,True,False
+WinnersOnly,0,0.5,60,4,False,True,True,True,False,False,False,True,False,True,False
+01,1,0.0,60,4,True,False,False,False,False,False,False,False,False,True,False
+02,2,0.0,60,4,False,True,False,False,False,False,False,False,False,True,False
+03,3,0.0,60,4,False,True,True,False,False,False,False,True,True,True,False
+04,4,0.0,60,4,False,True,True,False,False,False,False,True,True,True,False
+05,0,0.0,90,5,False,True,True,True,False,False,False,False,True,True,False
+06,5,0.5,60,4,False,True,True,True,False,False,False,True,False,True,False
+07,5,1.0,60,4,False,True,True,True,False,False,False,True,False,True,False
+08,6,0.5,60,4,False,True,True,True,False,False,False,False,False,True,False
+09,3,0.5,60,4,True,True,True,True,False,False,False,True,True,True,False
+10,3,0.5,90,5,True,True,True,True,False,False,False,True,False,True,False

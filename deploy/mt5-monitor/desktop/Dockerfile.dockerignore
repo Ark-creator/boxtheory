@@ -1,0 +1,10 @@
+**
+!desktop/
+desktop/*
+!desktop/Dockerfile
+!desktop/session.sh
+!desktop/install-demo.sh
+!desktop/monitor.ini
+!terminal/
+terminal/*
+!terminal/GoldLogicDemoMonitor.ex5

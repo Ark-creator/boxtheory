@@ -1,0 +1,3 @@
+code,eligible,full_net,full_drawdown,july,rolling_positive,quotes_positive,gap_within_10,every_market,paired_majority,beats_random,hits,passed
+T48-P35,True,False,True,True,True,False,True,False,False,True,6,False
+T120-P35,True,False,False,False,False,False,False,False,False,False,1,False

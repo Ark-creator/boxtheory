@@ -1,0 +1,336 @@
+{
+  "study": "XAUUSD RSI Gold Scalper V2 fixed entry delay stress test on earlier M1 history",
+  "reproduce": "Run node scripts/research/scalper_delay.cjs from the repository with the original private M1 archives present.",
+  "method": [
+    "Replay the archived trend and session signals and original SL and full TP1. Make one attempt at the exact M1 open 0, 1 or 2 minutes after M5 close, within the 180-second lifetime. Skip missing quotes and drift over 0.1R.",
+    "One position at a time. With entry_limits enabled, allow three entries per UTC day and wait 30 minutes from the last exit minute. Compare delays within this group. This separate historical study omits the November–December spread cap and time exit.",
+    "Filter Twelve Data to regular gold trading hours by the New York clock and assume $0.37/oz spread. Use the original broker UTC+3 assumption and minute minimum spread at $0.01/point for the broker CSV. Add $0.10/oz slippage per fill and $0.07/oz round-trip fees. Stress doubles all three costs.",
+    "Buy at ask and sell at bid. Short exits use ask. Opening gaps fill at the adverse open or capped target. Resolve intraminute ties stop first. R is the filled entry-to-stop distance. Drawdown and net R use closed trades only."
+  ],
+  "limitations": [
+    "Both datasets have been inspected. Separate simulations use different providers and assumed costs. Neither measures live profitability.",
+    "Fixed delays are hypothetical. Actual polling phase, retries, quote age, latency, bid/ask ticks, historical clocks, swaps, gaps and holidays remain unverified.",
+    "Only two bridge limits are approximated. No account history, sizing, margin, tick rounding, order checks, daily or weekly loss stops, equity drawdown controls or floating P/L are simulated."
+  ],
+  "verification": "All four immediate baselines without entry limits match archived trade times, directions, fills, risk, SL, TP, net R, open positions and summary metrics.",
+  "datasets": [
+    {
+      "source": "Twelve Data June–August 2026",
+      "minutes": 91080,
+      "signals": 117,
+      "cases": [
+        {
+          "cost_multiplier": 1,
+          "entry_limits": false,
+          "delay_minutes": 0,
+          "closed_trades": 85,
+          "wins": 38,
+          "net_r": 7.08853,
+          "profit_factor_r": 1.14888,
+          "max_closed_trade_drawdown_r": 8.76333,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 21,
+            "cooldown": 0,
+            "daily_cap": 0,
+            "drift": 11,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 1,
+          "entry_limits": true,
+          "delay_minutes": 0,
+          "closed_trades": 84,
+          "wins": 37,
+          "net_r": 5.62475,
+          "profit_factor_r": 1.11813,
+          "max_closed_trade_drawdown_r": 8.76333,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 18,
+            "cooldown": 2,
+            "daily_cap": 2,
+            "drift": 11,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 1,
+          "entry_limits": true,
+          "delay_minutes": 1,
+          "closed_trades": 80,
+          "wins": 33,
+          "net_r": 0.17715,
+          "profit_factor_r": 1.00372,
+          "max_closed_trade_drawdown_r": 8.73953,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 17,
+            "cooldown": 3,
+            "daily_cap": 3,
+            "drift": 14,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 1,
+          "entry_limits": true,
+          "delay_minutes": 2,
+          "closed_trades": 62,
+          "wins": 23,
+          "net_r": -6.27992,
+          "profit_factor_r": 0.84088,
+          "max_closed_trade_drawdown_r": 8.40292,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 17,
+            "cooldown": 2,
+            "daily_cap": 0,
+            "drift": 36,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": false,
+          "delay_minutes": 0,
+          "closed_trades": 83,
+          "wins": 36,
+          "net_r": 2.89325,
+          "profit_factor_r": 1.06006,
+          "max_closed_trade_drawdown_r": 10.20842,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 22,
+            "cooldown": 0,
+            "daily_cap": 0,
+            "drift": 12,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": true,
+          "delay_minutes": 0,
+          "closed_trades": 82,
+          "wins": 35,
+          "net_r": 1.44115,
+          "profit_factor_r": 1.02991,
+          "max_closed_trade_drawdown_r": 10.20842,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 19,
+            "cooldown": 2,
+            "daily_cap": 2,
+            "drift": 12,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": true,
+          "delay_minutes": 1,
+          "closed_trades": 78,
+          "wins": 33,
+          "net_r": -0.18268,
+          "profit_factor_r": 0.99604,
+          "max_closed_trade_drawdown_r": 9.12467,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 17,
+            "cooldown": 3,
+            "daily_cap": 3,
+            "drift": 16,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": true,
+          "delay_minutes": 2,
+          "closed_trades": 60,
+          "wins": 21,
+          "net_r": -9.97605,
+          "profit_factor_r": 0.75037,
+          "max_closed_trade_drawdown_r": 10.25854,
+          "open_at_end": 0,
+          "rejected": {
+            "busy": 16,
+            "cooldown": 2,
+            "daily_cap": 0,
+            "drift": 39,
+            "bracket": 0,
+            "missing": 0
+          }
+        }
+      ]
+    },
+    {
+      "source": "Broker CSV September–October 2026",
+      "minutes": 60475,
+      "signals": 95,
+      "cases": [
+        {
+          "cost_multiplier": 1,
+          "entry_limits": false,
+          "delay_minutes": 0,
+          "closed_trades": 70,
+          "wins": 34,
+          "net_r": 12.6916,
+          "profit_factor_r": 1.34741,
+          "max_closed_trade_drawdown_r": 11.76253,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 24,
+            "cooldown": 0,
+            "daily_cap": 0,
+            "drift": 0,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 1,
+          "entry_limits": true,
+          "delay_minutes": 0,
+          "closed_trades": 68,
+          "wins": 34,
+          "net_r": 14.72446,
+          "profit_factor_r": 1.4268,
+          "max_closed_trade_drawdown_r": 11.11644,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 24,
+            "cooldown": 1,
+            "daily_cap": 1,
+            "drift": 0,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 1,
+          "entry_limits": true,
+          "delay_minutes": 1,
+          "closed_trades": 51,
+          "wins": 23,
+          "net_r": 5.75151,
+          "profit_factor_r": 1.2023,
+          "max_closed_trade_drawdown_r": 8.4671,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 15,
+            "cooldown": 1,
+            "daily_cap": 0,
+            "drift": 27,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 1,
+          "entry_limits": true,
+          "delay_minutes": 2,
+          "closed_trades": 40,
+          "wins": 20,
+          "net_r": 10.05089,
+          "profit_factor_r": 1.49613,
+          "max_closed_trade_drawdown_r": 9.09514,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 13,
+            "cooldown": 1,
+            "daily_cap": 0,
+            "drift": 40,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": false,
+          "delay_minutes": 0,
+          "closed_trades": 69,
+          "wins": 33,
+          "net_r": 9.01496,
+          "profit_factor_r": 1.24338,
+          "max_closed_trade_drawdown_r": 13.51989,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 25,
+            "cooldown": 0,
+            "daily_cap": 0,
+            "drift": 0,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": true,
+          "delay_minutes": 0,
+          "closed_trades": 67,
+          "wins": 33,
+          "net_r": 11.08,
+          "profit_factor_r": 1.3168,
+          "max_closed_trade_drawdown_r": 12.44955,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 25,
+            "cooldown": 1,
+            "daily_cap": 1,
+            "drift": 0,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": true,
+          "delay_minutes": 1,
+          "closed_trades": 50,
+          "wins": 24,
+          "net_r": 8.13504,
+          "profit_factor_r": 1.30383,
+          "max_closed_trade_drawdown_r": 8.95683,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 16,
+            "cooldown": 1,
+            "daily_cap": 0,
+            "drift": 27,
+            "bracket": 0,
+            "missing": 0
+          }
+        },
+        {
+          "cost_multiplier": 2,
+          "entry_limits": true,
+          "delay_minutes": 2,
+          "closed_trades": 41,
+          "wins": 21,
+          "net_r": 10.18503,
+          "profit_factor_r": 1.49665,
+          "max_closed_trade_drawdown_r": 9.18877,
+          "open_at_end": 1,
+          "rejected": {
+            "busy": 13,
+            "cooldown": 1,
+            "daily_cap": 0,
+            "drift": 39,
+            "bracket": 0,
+            "missing": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+sample,code,base_positive,stress_positive,positive_both,worst_type,worst_cost,worst_median
+summary,U04-P20,4,2,2,Random direction,stress,-80.42775
+summary,V04-P20,4,5,4,Random direction,stress,-16.521
+summary,G15-P20,5,5,4,Random direction,base,-17.3445
+summary,U04-P35,4,2,2,Rally then decline,stress,-122.67685
+summary,V04-P35,4,5,4,Random direction,base,-19.455
+summary,G15-P35,7,5,5,Random direction,base,-19.9358
+summary,U04-P40,4,2,2,Upward pressure,stress,-141.52
+summary,V04-P40,4,5,4,Random direction,base,-23.3298
+summary,G15-P40,7,5,5,Random direction,base,-22.5096
+long-summary,U04-P35,8,5,5,Quiet range,base,-166.8477
+long-summary,V04-P35,5,8,5,Fast whipsaw,base,-32.2768
+long-summary,G15-P35,7,7,6,Fast whipsaw,base,-22.5144

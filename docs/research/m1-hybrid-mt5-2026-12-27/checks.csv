@@ -1,0 +1,4 @@
+code,july_profitable,base_both_above_U04,base_both_above_V04,base_profitable_median,base_dd_le_u04,stress_both_above_U04,stress_both_above_V04,stress_profitable_median,stress_dd_le_u04,main_quote_median_positive,jitter_quote_median_positive,passed
+H01-P20,True,True,False,False,True,True,True,True,True,False,False,False
+H01-P35,True,True,False,True,True,True,True,True,True,False,False,False
+H01-P40,True,True,False,True,True,True,True,True,True,False,False,False

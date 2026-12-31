@@ -1,0 +1,4 @@
+code,jump_pct,trades,held_minutes,held_days,peak_exposure,max_loss_pct,max_loss_usd,lowest_uncapped_mark,at_least_20_pct,crossed_any,crossed_all,margin_warning,margin_days,margin_only,nonpositive,nonpositive_days,trail_updates,tighter_minutes,trailing_branch,eligible_tickets,trailed_tickets,peak_gross,cap_reductions,full,half,quarter,eighth
+J12D1-P35,0.5,321,6288,139,4.056103,2.028923,33.11,958.7324,0,5761,5606,0,0,0,0,0,0,0,none,0,0,3.999979,312,321,0,0,0
+J12D1-P35,1.0,321,6288,139,4.056103,4.056888,66.2025,939.2108,0,6166,6055,0,0,0,0,0,0,0,none,0,0,3.999979,312,321,0,0,0
+J12D1-P35,2.0,321,6288,139,4.056103,8.112819,132.3875,900.1676,0,6274,6256,0,0,0,0,0,0,0,none,0,0,3.999979,312,321,0,0,0

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GoldLogic · Short-term profit and consistency</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#163235;background:#f3f5f1;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1260px;margin:auto;padding:24px}
+header,nav,.line,.controls,.group,.legend,label{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header,.line,.controls{justify-content:space-between}
+header{font-size:13px;font-weight:650}
+header strong{font-size:12px;letter-spacing:.08em}
+header strong:before{content:"";display:inline-block;width:8px;height:13px;background:#ae7416;transform:skewX(-14deg);margin-right:9px;vertical-align:-2px}
+a{color:#12615e;text-underline-offset:3px}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em;line-height:1.13;margin:18px 0 6px}
+h2{font-size:18px;letter-spacing:-.02em;margin:0}
+p{margin:6px 0;color:#445e60}
+.alert{font-size:14px;color:#704816;border-left:3px solid #bd8734;padding-left:10px}
+button,select{cursor:pointer;color:inherit;font:inherit}
+button{border:0;background:transparent}
+button:focus-visible,select:focus-visible,.scroll:focus-visible,a:focus-visible{outline:3px solid #c88b23;outline-offset:-2px}
+.controls{margin:16px 0 10px}
+.group{background:#e1e8e4;border-radius:11px;gap:2px;padding:4px}
+.group button{font-size:14px;font-weight:600;padding:7px 13px;border-radius:8px}
+.group button:hover{background:white}
+.group button[aria-pressed=true]{color:white;background:#173e40}
+section{border:1px solid #d7e0dc;border-radius:15px;background:white;overflow:hidden;margin-bottom:14px}
+.chart{display:grid;grid-template-columns:minmax(0,1fr) 303px;gap:12px;padding:14px}
+.plot{min-width:0}
+.plot .line{padding:2px 8px}
+.legend,.note,footer,#count{font-size:13px;color:#475e60}
+.legend{margin:3px 7px 0;gap:12px}
+.legend i{display:inline-block;width:10px;height:10px;vertical-align:0;margin-right:5px}
+.ref{background:#875611;transform:rotate(45deg)}
+.region{background:#d7f1e6;border:1px solid #73ae99}
+.chosen{border:2px solid #674b9c;border-radius:50%}
+.scroll{overflow:auto}
+svg{display:block;width:100%;min-width:590px;font-size:12px}
+svg text{fill:#425f61}
+svg .axis{font-size:13px;font-weight:600;fill:#153e40}
+svg .point{cursor:pointer;outline:none}
+.point:hover rect,.point:focus-visible rect{stroke:#132f32;stroke-width:2}
+.point .label{font-size:12px;font-weight:650;fill:#145b50}
+.point .active{fill:white}
+.point .pick{fill:#664994}
+.point .base{fill:#754c0f}
+aside{border-radius:12px;background:#153e40;color:white;padding:15px 17px;min-width:0}
+label{font-size:14px;font-weight:600;gap:8px}
+select{background:white;color:#173f40;border:0;border-radius:6px;font-size:15px;font-weight:650;padding:4px 8px}
+#flag{font-size:12px;color:#ffdc9a}
+#detail{font-size:13px;color:#e3eeec}
+.metric{margin-top:11px;border-top:1px solid #ffffff33;padding-top:8px}
+.metric b{font-size:23px;display:block;letter-spacing:-.02em}
+aside small,aside dt{color:#cee1df;font-size:12px}
+aside dl{display:grid;grid-template-columns:1fr auto;gap:5px 8px;align-items:center;font-size:13px;margin:14px 0 0}
+aside dd{margin:0;text-align:right;font-weight:650}
+#same{color:#ffdc9a;font-size:12px;margin-top:12px}
+.intro{padding:13px 16px 9px}
+.intro p{font-size:14px;margin-bottom:0}
+table{border-spacing:0;width:100%;min-width:1030px;font-size:14px}
+td,th{border-bottom:1px solid #e4eae6;text-align:right;vertical-align:middle;padding:8px;white-space:nowrap}
+thead th{background:#ecf2ef;font-size:12px;padding:0}
+thead button{font-weight:650;padding:10px 8px;width:100%;text-align:inherit}
+thead th[aria-sort]:not([aria-sort=none]),thead button:hover{background:#d3e9e1;color:#0a5247}
+th:first-child{position:sticky;left:0;box-shadow:1px 0 #e3ebe7;white-space:normal;text-align:left;width:22%;min-width:211px}
+tbody th{font-size:13px;font-weight:400;background:white}
+tbody tr:hover>*,tr.focus>*{background:#eff7f4}
+tr.focus th{box-shadow:inset 4px 0 #0c7b69}
+tbody tr:first-child>*{border-bottom:2px solid #b8cfc9}
+td:last-child,thead th:last-child button{padding-right:15px}
+.inspect{display:flex;gap:7px;align-items:center;width:100%;text-align:left;padding:1px}
+.inspect b{background:#e1f0e9;color:#0d584a;min-width:42px;padding:4px;text-align:center;border-radius:5px}
+.inspect small{display:block;color:#664994;font-weight:650}
+tbody tr:first-child .inspect b{background:#faedd0;color:#754c0f}
+.loss{color:#9c342e}.gain{color:#00614f}
+.note{padding:10px 16px;margin:0;background:#fafbf9}
+.chart+.note{padding:10px 16px}
+@media(max-width:940px){
+.chart{grid-template-columns:1fr}
+aside{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+aside dl{margin:0}.metric{margin:0}#same{margin:0}
+}
+@media(max-width:700px){
+main{padding:16px 9px}.line,.controls{gap:8px}
+.group button{font-size:13px;padding:7px 9px}.chart{padding:10px 6px}
+aside{padding:12px}aside>div:first-child,aside dl,#same{grid-column:1/-1}
+.legend{gap:8px;font-size:12px}.intro{padding:11px}
+th:first-child{min-width:145px;width:15%}.inspect{display:block;font-size:12px}
+.inspect b{display:inline-block;min-width:0;padding:2px 4px;margin-right:4px}
+th,td,thead button{padding:7px}
+}
+</style></head>
+<body><main>
+<header><strong>GOLDLOGIC &nbsp; / &nbsp; MT5 &nbsp; / &nbsp; XAUUSD-STDc &nbsp; / &nbsp; M1</strong>
+<nav><a href="REPORT.md">Study report</a><a href="PLAN.md">Test plan</a><a href="summary.csv">Results CSV</a></nav></header>
+<h1>Which rules improved both profit and consistency?</h1>
+<p>12 variations against S06 · $1,000 per restart · 1:500 modeled leverage · 231 sessions from February 2 to December 22, 2026</p>
+<p class="alert">These overlapping windows reuse historical prices. Even the later dates have been studied before. Results are exploratory and provide no independent holdout.</p>
+<noscript>Open the results CSV above or enable JavaScript to compare the strategies.</noscript>
+<div class="controls">
+<div class="group" role="group" aria-label="Sessions per restart">
+<button data-n="5">5 sessions</button><button data-n="10">10 sessions</button><button data-n="20">20 sessions</button>
+</div>
+<div class="group" role="group" aria-label="Broker dates">
+<button data-phase="early">Feb–Jun</button><button data-phase="late">Jul–Dec</button><button data-phase="all">All dates</button>
+</div>
+</div>
+<section>
+<div class="chart">
+<div class="plot">
+<div class="line"><h2 id="title"></h2><span id="count" aria-live="polite"></span></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable scatterplot"><svg id="scatter" viewBox="0 0 770 402" role="group" aria-label="Profitable share against median net profit"></svg></div>
+<div class="legend"><span><i class="ref"></i>S06 reference</span><span><i class="chosen"></i>Study selection</span><span><i class="region"></i>Higher on both measures</span></div>
+</div>
+<aside aria-live="polite">
+<div><label>Inspect <select id="code"></select><span id="flag"></span></label><p id="detail"></p></div>
+<div class="metric"><small>Profitable windows</small><b id="share"></b><small id="shareDelta"></small></div>
+<div class="metric"><small>Median net per restart</small><b id="median"></b><small id="medianDelta"></small></div>
+<dl id="facts"></dl><div id="same"></div>
+</aside>
+</div>
+<p class="note">Each point uses all complete starts in the chosen period. Farther right means more profitable starts. Higher means more median profit. Dashed lines cross at S06. Labels may move for readability. A plus sign on a label indicates shared coordinates. Select it again to cycle through those rules.</p>
+</section>
+<section>
+<div class="intro"><h2>Short restarts and continuous trading</h2>
+<p id="explain"></p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Sortable results">
+<table aria-label="Strategy comparison"><thead id="head"></thead><tbody id="body"></tbody></table>
+</div>
+<p class="note">Select any heading to sort. S06 remains first. Select a strategy to inspect it above. Max DD is the largest peak-to-trough equity decline. Stress doubles slippage and fees. The full account carries its loss history across sessions.</p>
+</section>
+<footer>
+<p>Quote net and fills cover only 15 recorded MT5 sessions from December 4 to 24, 2026. Each order has a simulated 150 ms price check and 250 ms transmission. Recheck adds 150 ms for refreshed requests.</p>
+<p>All dollar figures are USD after modeled costs. A profitable restart ends above $1,000. Observed shares are descriptive. They cannot establish the probability of future gains.</p>
+</footer>
+</main>
+<script>
+const rows=[{"code":"S06","description":"Original daily pause","windows":{"early_5":{"median":1.5606,"positive":55,"total":102,"worst":-36.7665},"early_10":{"median":10.9463,"positive":65,"total":97,"worst":-59.0196},"early_20":{"median":35.526,"positive":73,"total":87,"worst":-40.2363},"late_5":{"median":18.6692,"positive":79,"total":121,"worst":-71.5282},"late_10":{"median":39.5592,"positive":88,"total":116,"worst":-105.8281},"late_20":{"median":81.1876,"positive":87,"total":106,"worst":-122.4694},"all_5":{"median":8.111,"positive":138,"total":227,"worst":-71.5282},"all_10":{"median":25.1926,"positive":162,"total":222,"worst":-105.8281},"all_20":{"median":57.4746,"positive":179,"total":212,"worst":-122.4694}},"base_net":1038.4503,"dd_pct":13.551712,"trades":264.0,"stress_net":663.2692,"stress_dd":17.793628,"late_net":428.7787,"quote_net":-46.8223,"fills":17.0,"recheck_net":-48.8718,"selected":false,"passed":false},{"code":"P01","description":"Volume-weighted reclaim","windows":{"early_5":{"median":-12.00205,"positive":40,"total":102,"worst":-67.8704},"early_10":{"median":-20.5647,"positive":40,"total":97,"worst":-96.8448},"early_20":{"median":-6.25,"positive":41,"total":87,"worst":-155.2451},"late_5":{"median":-12.0549,"positive":49,"total":121,"worst":-49.1979},"late_10":{"median":-18.33315,"positive":35,"total":116,"worst":-78.4441},"late_20":{"median":-32.2487,"positive":35,"total":106,"worst":-119.2129},"all_5":{"median":-12.0131,"positive":90,"total":227,"worst":-67.8704},"all_10":{"median":-16.20755,"positive":84,"total":222,"worst":-96.8448},"all_20":{"median":-14.09135,"positive":95,"total":212,"worst":-155.2451}},"base_net":-267.3441,"dd_pct":29.18545,"trades":385.0,"stress_net":-425.3295,"stress_dd":44.274327,"late_net":-163.6058,"quote_net":-58.6829,"fills":21.0,"recheck_net":-38.0929,"selected":false,"passed":false},{"code":"P02","description":"Bollinger band reentry","windows":{"early_5":{"median":-11.50295,"positive":38,"total":102,"worst":-65.1904},"early_10":{"median":-21.9891,"positive":39,"total":97,"worst":-95.941},"early_20":{"median":-30.2735,"positive":32,"total":87,"worst":-134.1954},"late_5":{"median":-7.7307,"positive":45,"total":121,"worst":-74.9985},"late_10":{"median":-11.0172,"positive":41,"total":116,"worst":-99.4755},"late_20":{"median":-24.20885,"positive":31,"total":106,"worst":-114.5733},"all_5":{"median":-9.3471,"positive":85,"total":227,"worst":-74.9985},"all_10":{"median":-13.41195,"positive":87,"total":222,"worst":-99.4755},"all_20":{"median":-20.1306,"positive":78,"total":212,"worst":-134.1954}},"base_net":-225.694,"dd_pct":24.134267,"trades":427.0,"stress_net":-399.0997,"stress_dd":40.962981,"late_net":-166.8818,"quote_net":-5.8839,"fills":20.0,"recheck_net":17.6804,"selected":false,"passed":false},{"code":"P03","description":"Inside bar breakout","windows":{"early_5":{"median":-9.77495,"positive":43,"total":102,"worst":-70.3452},"early_10":{"median":-18.7467,"positive":38,"total":97,"worst":-98.6713},"early_20":{"median":-31.5002,"positive":30,"total":87,"worst":-116.7366},"late_5":{"median":-11.7371,"positive":42,"total":121,"worst":-67.076},"late_10":{"median":-24.9887,"positive":43,"total":116,"worst":-89.1066},"late_20":{"median":-6.4842,"positive":46,"total":106,"worst":-147.4029},"all_5":{"median":-11.3012,"positive":87,"total":227,"worst":-70.3452},"all_10":{"median":-17.9706,"positive":89,"total":222,"worst":-98.6713},"all_20":{"median":-13.40185,"positive":88,"total":212,"worst":-147.4029}},"base_net":-283.5503,"dd_pct":32.65166,"trades":411.0,"stress_net":-421.9588,"stress_dd":44.815462,"late_net":-172.8195,"quote_net":-58.9485,"fills":20.0,"recheck_net":-37.8579,"selected":false,"passed":false},{"code":"P04","description":"Compression retest","windows":{"early_5":{"median":-12.42095,"positive":26,"total":102,"worst":-41.4786},"early_10":{"median":-24.3142,"positive":18,"total":97,"worst":-40.4934},"early_20":{"median":-42.0233,"positive":14,"total":87,"worst":-60.728},"late_5":{"median":-0.0823,"positive":48,"total":121,"worst":-56.0397},"late_10":{"median":-14.35465,"positive":46,"total":116,"worst":-77.5954},"late_20":{"median":-25.6743,"positive":42,"total":106,"worst":-90.1899},"all_5":{"median":-8.7856,"positive":76,"total":227,"worst":-56.0397},"all_10":{"median":-20.22025,"positive":68,"total":222,"worst":-77.5954},"all_20":{"median":-35.35655,"positive":57,"total":212,"worst":-90.1899}},"base_net":-208.1541,"dd_pct":29.22306,"trades":158.0,"stress_net":-228.9884,"stress_dd":30.16378,"late_net":-37.3987,"quote_net":-36.9236,"fills":6.0,"recheck_net":-22.848,"selected":false,"passed":false},{"code":"P05","description":"Prior hour sweep","windows":{"early_5":{"median":-10.80655,"positive":35,"total":102,"worst":-55.8469},"early_10":{"median":-17.8533,"positive":21,"total":97,"worst":-88.0411},"early_20":{"median":-45.9768,"positive":9,"total":87,"worst":-111.6556},"late_5":{"median":0.1274,"positive":61,"total":121,"worst":-66.9557},"late_10":{"median":0.8163,"positive":58,"total":116,"worst":-62.1011},"late_20":{"median":12.8772,"positive":60,"total":106,"worst":-87.1131},"all_5":{"median":-6.2834,"positive":96,"total":227,"worst":-66.9557},"all_10":{"median":-12.92175,"positive":79,"total":222,"worst":-88.0411},"all_20":{"median":-30.6403,"positive":69,"total":212,"worst":-123.406}},"base_net":-196.8984,"dd_pct":34.71728,"trades":274.0,"stress_net":-291.6629,"stress_dd":38.502163,"late_net":-0.4146,"quote_net":17.743,"fills":9.0,"recheck_net":-19.1554,"selected":false,"passed":false},{"code":"P06","description":"EMA20 reclaim","windows":{"early_5":{"median":-1.9193,"positive":47,"total":102,"worst":-66.9754},"early_10":{"median":-1.7218,"positive":47,"total":97,"worst":-100.4952},"early_20":{"median":0.4304,"positive":45,"total":87,"worst":-144.8294},"late_5":{"median":-4.9938,"positive":49,"total":121,"worst":-49.5394},"late_10":{"median":-11.57425,"positive":54,"total":116,"worst":-69.5606},"late_20":{"median":5.2817,"positive":59,"total":106,"worst":-103.3122},"all_5":{"median":-3.5173,"positive":98,"total":227,"worst":-66.9754},"all_10":{"median":-5.1459,"positive":106,"total":222,"worst":-100.4952},"all_20":{"median":9.3124,"positive":121,"total":212,"worst":-144.8294}},"base_net":-46.8373,"dd_pct":16.054644,"trades":269.0,"stress_net":-203.1155,"stress_dd":23.004677,"late_net":7.5125,"quote_net":-71.7478,"fills":16.0,"recheck_net":-13.6179,"selected":false,"passed":false},{"code":"P07","description":"30-minute expiry","windows":{"early_5":{"median":1.0004,"positive":55,"total":102,"worst":-55.4507},"early_10":{"median":6.6399,"positive":57,"total":97,"worst":-54.4866},"early_20":{"median":23.8832,"positive":63,"total":87,"worst":-34.2633},"late_5":{"median":8.2921,"positive":73,"total":121,"worst":-83.5378},"late_10":{"median":30.07435,"positive":85,"total":116,"worst":-101.7586},"late_20":{"median":66.1658,"positive":83,"total":106,"worst":-121.2417},"all_5":{"median":5.9564,"positive":132,"total":227,"worst":-83.5378},"all_10":{"median":17.64885,"positive":151,"total":222,"worst":-101.7586},"all_20":{"median":47.385,"positive":165,"total":212,"worst":-121.2417}},"base_net":430.8496,"dd_pct":15.219218,"trades":281.0,"stress_net":322.6835,"stress_dd":18.266734,"late_net":247.1793,"quote_net":-42.5847,"fills":17.0,"recheck_net":-48.8718,"selected":false,"passed":false},{"code":"P08","description":"3R target cap","windows":{"early_5":{"median":0.5073,"positive":55,"total":102,"worst":-36.7665},"early_10":{"median":17.9248,"positive":67,"total":97,"worst":-59.0196},"early_20":{"median":47.4054,"positive":70,"total":87,"worst":-55.8053},"late_5":{"median":14.0996,"positive":77,"total":121,"worst":-71.5282},"late_10":{"median":34.8159,"positive":87,"total":116,"worst":-105.8281},"late_20":{"median":66.5527,"positive":87,"total":106,"worst":-116.99},"all_5":{"median":9.9005,"positive":136,"total":227,"worst":-71.5282},"all_10":{"median":25.4503,"positive":163,"total":222,"worst":-105.8281},"all_20":{"median":54.341,"positive":176,"total":212,"worst":-116.99}},"base_net":906.5612,"dd_pct":12.998089,"trades":266.0,"stress_net":531.2376,"stress_dd":17.473038,"late_net":317.3266,"quote_net":-55.3327,"fills":17.0,"recheck_net":-48.8718,"selected":false,"passed":false},{"code":"P09","description":"ATR trailing exit","windows":{"early_5":{"median":-0.2653,"positive":50,"total":102,"worst":-46.9608},"early_10":{"median":11.2776,"positive":64,"total":97,"worst":-66.7921},"early_20":{"median":45.6484,"positive":68,"total":87,"worst":-47.9616},"late_5":{"median":14.0996,"positive":74,"total":121,"worst":-70.723},"late_10":{"median":33.25355,"positive":85,"total":116,"worst":-105.0625},"late_20":{"median":63.7187,"positive":82,"total":106,"worst":-148.0073},"all_5":{"median":6.2357,"positive":128,"total":227,"worst":-70.723},"all_10":{"median":23.71245,"positive":158,"total":222,"worst":-105.0625},"all_20":{"median":55.05875,"positive":169,"total":212,"worst":-148.0073}},"base_net":672.7477,"dd_pct":16.558872,"trades":277.0,"stress_net":470.5274,"stress_dd":19.170314,"late_net":307.9716,"quote_net":-47.05,"fills":17.0,"recheck_net":-48.8718,"selected":false,"passed":false},{"code":"P10","description":"Pause after one loss","windows":{"early_5":{"median":-9.9944,"positive":34,"total":102,"worst":-39.3929},"early_10":{"median":-9.6472,"positive":40,"total":97,"worst":-46.4757},"early_20":{"median":-4.5062,"positive":41,"total":87,"worst":-72.8935},"late_5":{"median":14.0996,"positive":72,"total":121,"worst":-41.2011},"late_10":{"median":39.93465,"positive":88,"total":116,"worst":-53.0743},"late_20":{"median":79.59065,"positive":93,"total":106,"worst":-65.9886},"all_5":{"median":-0.4235,"positive":110,"total":227,"worst":-41.2011},"all_10":{"median":15.612,"positive":137,"total":222,"worst":-53.0743},"all_20":{"median":35.8918,"positive":153,"total":212,"worst":-72.8935}},"base_net":610.3037,"dd_pct":14.706996,"trades":158.0,"stress_net":482.0495,"stress_dd":15.510943,"late_net":530.4845,"quote_net":-17.9389,"fills":10.0,"recheck_net":-33.9554,"selected":false,"passed":false},{"code":"P11","description":"Reset loss count daily","windows":{"early_5":{"median":1.42665,"positive":53,"total":102,"worst":-58.7651},"early_10":{"median":8.7915,"positive":59,"total":97,"worst":-79.9486},"early_20":{"median":38.0415,"positive":70,"total":87,"worst":-50.6535},"late_5":{"median":23.2353,"positive":82,"total":121,"worst":-71.3762},"late_10":{"median":43.4074,"positive":97,"total":116,"worst":-113.4512},"late_20":{"median":99.38645,"positive":90,"total":106,"worst":-80.323},"all_5":{"median":13.006,"positive":139,"total":227,"worst":-71.3762},"all_10":{"median":30.3189,"positive":163,"total":222,"worst":-113.4512},"all_20":{"median":53.3907,"positive":179,"total":212,"worst":-80.323}},"base_net":965.1536,"dd_pct":13.399596,"trades":235.0,"stress_net":508.4134,"stress_dd":16.879836,"late_net":631.2272,"quote_net":9.8044,"fills":13.0,"recheck_net":-72.344,"selected":true,"passed":false},{"code":"P12","description":"Carry at most one loss","windows":{"early_5":{"median":-0.0298,"positive":51,"total":102,"worst":-41.6282},"early_10":{"median":10.005,"positive":60,"total":97,"worst":-68.5873},"early_20":{"median":24.7172,"positive":66,"total":87,"worst":-63.8583},"late_5":{"median":19.8023,"positive":81,"total":121,"worst":-62.2742},"late_10":{"median":41.85785,"positive":95,"total":116,"worst":-86.1127},"late_20":{"median":90.75935,"positive":92,"total":106,"worst":-85.6855},"all_5":{"median":8.111,"positive":136,"total":227,"worst":-62.2742},"all_10":{"median":25.5847,"positive":164,"total":222,"worst":-86.1127},"all_20":{"median":52.2066,"positive":177,"total":212,"worst":-85.6855}},"base_net":1086.4583,"dd_pct":11.360191,"trades":260.0,"stress_net":648.2233,"stress_dd":14.68451,"late_net":542.4155,"quote_net":-37.8111,"fills":17.0,"recheck_net":-48.6145,"selected":false,"passed":false}], el=id=>document.getElementById(id), select=el('code');
+const lengths=[...document.querySelectorAll('[data-n]')], phases=[...document.querySelectorAll('[data-phase]')];
+const dates={early:'Feb 2–Jun 30',late:'Jul 1–Dec 22',all:'Feb 2–Dec 22'};
+const labels={code:'Strategy',share:'Profitable',median:'Median',worst:'Worst',base_net:'Full net',dd_pct:'Max DD',trades:'Trades',stress_net:'Stress net',stress_dd:'Stress DD',quote_net:'Quote net',fills:'Fills',recheck_net:'Recheck'};
+const dollars=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+const usd=n=>dollars.format(n),pct=n=>n.toFixed(2)+'%',sign=n=>n>0?'+':n<0?'−':'';
+const safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+let period='late',n=5,sort='code',asc=true;
+const sample=r=>r.windows[period+'_'+n], share=h=>100*h.positive/h.total;
+function profile(){
+ const r=rows.find(a=>a.code===select.value), ref=sample(rows[0]),h=sample(r);
+ const dx=share(h)-share(ref),dy=h.median-ref.median;
+ el('detail').textContent=r.description;
+ el('flag').textContent=r.selected?'Study selection':r.code==='S06'?'Reference':'';
+ el('share').textContent=pct(share(h));
+ el('shareDelta').textContent=sign(dx)+Math.abs(dx).toFixed(2)+' percentage points vs S06';
+ el('median').textContent=usd(h.median);
+ el('medianDelta').textContent=sign(dy)+usd(Math.abs(dy))+' vs S06';
+ const facts=[['Profitable starts',h.positive+' / '+h.total],['Worst restart',usd(h.worst)],['Full-run net',usd(r.base_net)],
+  ['Max equity drawdown',pct(r.dd_pct)],['July restart net',usd(r.late_net)],['15-session quote net',usd(r.quote_net)],['Passed study checks',r.passed?'Yes':'No']];
+ el('facts').innerHTML=facts.map(([a,b])=>'<dt>'+a+'</dt><dd>'+b+'</dd>').join('');
+ const matches=rows.filter(a=>a!==r&&sample(a).median===h.median&&share(sample(a))===share(h));
+ el('same').textContent=matches.length?'Same point as '+matches.map(a=>a.code).join(', '):'';
+}
+function axis(values,isPercent){
+ let a=Math.min(...values),b=Math.max(...values);
+ const spread=Math.max(b-a,isPercent?1:.25);
+ a-=spread*.15;b+=spread*.15;
+ const raw=(b-a)/6,unit=10**Math.floor(Math.log10(raw));
+ const step=unit*[1,2,2.5,5,10].find(x=>x>=raw/unit);
+ a=Math.floor(a/step)*step;b=Math.ceil(b/step)*step;
+ if(isPercent){a=Math.max(0,a);b=Math.min(100,b);}
+ const ticks=[];
+ for(let i=0;a+i*step<=b+step*1e-8;i++)ticks.push(+(a+i*step).toFixed(8));
+ const digits=step>=1&&Number.isInteger(step)?0:Math.max(1,-Math.floor(Math.log10(step)))+Number(!Number.isInteger(step*10));
+ return {ticks,digits,scale:v=>(v-a)/(b-a)};
+}
+function scatter(){
+ const X=axis(rows.map(r=>share(sample(r))),true),Y=axis(rows.map(r=>sample(r).median),false);
+ const x=v=>86+658*X.scale(v),y=v=>352-326*Y.scale(v);
+ const ref=sample(rows[0]),rx=x(share(ref)),ry=y(ref.median);
+ const ahead=rows.filter(r=>sample(r).positive>ref.positive&&sample(r).median>ref.median).length;
+ el('title').textContent=dates[period]+' · '+ref.total+' starts of '+n+' sessions';
+ el('count').textContent=ahead+' of 12 improved both measures';
+ let grid='<rect x="'+rx+'" y="26" width="'+(744-rx)+'" height="'+(ry-26)+'" fill="#e2f5eb"/>';
+ for(const v of X.ticks){
+  const a=x(v);
+  grid+='<path d="M'+a+' 26V352" stroke="#dbe5df"/><text x="'+a+'" y="370" text-anchor="middle">'+v.toFixed(X.digits)+'%</text>';
+ }
+ for(const v of Y.ticks){
+  const a=y(v);
+  grid+='<path d="M86 '+a+'H744" stroke="#dbe5df"/><text x="76" y="'+(a+4)+'" text-anchor="end">'+sign(Math.min(0,v))+'$'+Math.abs(v).toFixed(Y.digits)+'</text>';
+ }
+ grid+='<path d="M'+rx+' 26V352M86 '+ry+'H744" fill="none" stroke="#9a6b21" stroke-width="1.4" stroke-dasharray="5 4"/>';
+ grid+='<text x="86" y="15" class="axis">Median net profit (USD)</text><text x="415" y="395" text-anchor="middle" class="axis">Share of profitable restarts</text>';
+ // Only the text moves. Exact ties use one marker with a selector for every member.
+ const grouped=new Map();
+ for(const r of rows){
+  const h=sample(r),k=h.positive+'/'+h.total+'|'+h.median;
+  if(!grouped.has(k))grouped.set(k,{x:x(share(h)),y:y(h.median),members:[]});
+  grouped.get(k).members.push(r);
+ }
+ const pts=[...grouped.values()],boxes=[];
+ let leaders='',marks='',captions='';
+ for(const p of pts){
+  const ids=p.members.map(r=>r.code),active=ids.includes(select.value),base=ids.includes('S06'),picked=p.members.some(r=>r.selected);
+  const label=(active?select.value:ids[0])+(ids.length>1?' +'+(ids.length-1):'');
+  const w=ids.length>1?65:39,h=20;
+  let best=null;
+  // Search nearest free rectangles, excluding all point centers and earlier labels.
+  for(let a=85;a+w<=750;a+=6)for(let b=20;b+h<=355;b+=5){
+   const d=(a+w/2-p.x)**2+(b+h/2-p.y)**2;
+   if(best&&d>=best.d)continue;
+   if(pts.some(q=>q.x>a-10&&q.x<a+w+10&&q.y>b-10&&q.y<b+h+10))continue;
+   if(boxes.some(q=>a<q.a+q.w+2&&a+w+2>q.a&&b<q.b+h+2&&b+h+2>q.b))continue;
+   best={a,b,d,w};
+  }
+  boxes.push(best);
+  const {a,b}=best,cx=a+w/2,cy=b+h/2;
+  const color=base?'#895811':'#0a7b69', text=active?'active':base?'base':picked?'pick':'';
+  leaders+='<path d="M'+p.x+' '+p.y+'L'+cx+' '+cy+'" stroke="#829d94" fill="none"/>';
+  const h0=sample(p.members[0]),hint=ids.join(', ')+' · '+pct(share(h0))+' · '+usd(h0.median);
+  const tag=' data-ids="'+ids.join(',')+'"';
+  const shape=base?'<path d="M0 -6L6 0L0 6L-6 0Z"/>':'<circle r="5"/>';
+  marks+='<g transform="translate('+p.x+' '+p.y+')"'+tag+' style="cursor:pointer"><title>'+hint+'</title>'+
+   (picked?'<circle r="8" fill="none" stroke="#674b9c" stroke-width="2"/>':'')+
+   '<g fill="'+color+'" stroke="white" stroke-width="1.3">'+shape+'</g></g>';
+  captions+='<g class="point" role="button" tabindex="0" aria-label="'+hint+'" aria-pressed="'+active+'"'+tag+'><title>'+hint+'</title>'+
+   '<rect x="'+a+'" y="'+b+'" width="'+w+'" height="20" rx="5" fill="'+(active?'#143f41':base?'#fff0d6':picked?'#efe8fc':'#eef6f2')+'"/>'+
+   '<text x="'+cx+'" y="'+(cy+4)+'" class="label '+text+'" text-anchor="middle">'+label+'</text></g>';
+ }
+ el('scatter').innerHTML=grid+leaders+marks+captions;
+}
+function get(r,k){
+ if(k==='code')return rows.indexOf(r);
+ if(k==='share')return share(sample(r));
+ return sample(r)[k]??r[k];
+}
+function table(){
+ const keys=Object.keys(labels);
+ el('explain').textContent='Profitable share, median and worst net use '+n+'-session restarts from '+dates[period]+'. Full-run figures use all 231 sessions. Quote results cover 15 sessions.';
+ el('head').innerHTML='<tr>'+keys.map(k=>{
+  const active=k===sort,aria=active?(asc?'ascending':'descending'):'none';
+  return '<th scope="col" aria-sort="'+aria+'"><button data-sort="'+k+'">'+labels[k]+(active?(asc?' ↑':' ↓'):' ↕')+'</button></th>';
+ }).join('')+'</tr>';
+ function cell(r,k){
+  const v=get(r,k);
+  if(k==='trades'||k==='fills')return '<td>'+v+'</td>';
+  if(k==='share'||k==='dd_pct'||k==='stress_dd')return '<td>'+pct(v)+'</td>';
+  return '<td class="'+(v<0?'loss':v>0?'gain':'')+'">'+usd(v)+'</td>';
+ }
+ const ordered=rows.slice(1).sort((a,b)=>(asc?1:-1)*(get(a,sort)-get(b,sort)));
+ el('body').innerHTML=[rows[0],...ordered].map(r=>{
+  const on=select.value===r.code;
+  return '<tr class="'+(on?'focus':'')+'"><th scope="row"><button class="inspect" data-code="'+r.code+'" aria-pressed="'+on+'"><b>'+r.code+'</b><span>'+safe(r.description)+(r.selected?'<small>Study selection</small>':'')+'</span></button></th>'+keys.slice(1).map(k=>cell(r,k)).join('')+'</tr>';
+ }).join('');
+}
+function draw(){
+ lengths.forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.n===n)));
+ phases.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.phase===period)));
+ scatter();profile();table();
+}
+select.innerHTML=rows.map(r=>'<option>'+r.code+'</option>').join('');
+select.value=(rows.find(r=>r.selected)||rows[0]).code;
+select.addEventListener('change',draw);
+lengths.forEach(b=>b.addEventListener('click',()=>{n=+b.dataset.n;draw();}));
+phases.forEach(b=>b.addEventListener('click',()=>{period=b.dataset.phase;draw();}));
+function activate(event){
+ const point=event.target.closest('[data-ids]');
+ if(!point)return;
+ const ids=point.dataset.ids.split(',');
+ select.value=ids[(ids.indexOf(select.value)+1)%ids.length];draw();
+ if(event.type==='keydown')el('scatter').querySelector('g.point[data-ids="'+ids.join(',')+'"]').focus({preventScroll:true});
+}
+el('scatter').addEventListener('click',activate);
+el('scatter').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate(e);}});
+el('head').addEventListener('click',event=>{
+ const button=event.target.closest('button');if(!button)return;
+ const k=button.dataset.sort;
+ asc=sort===k?!asc:['code','dd_pct','stress_dd'].includes(k);
+ sort=k;table();el('head').querySelector('[data-sort="'+k+'"]').focus({preventScroll:true});
+});
+el('body').addEventListener('click',event=>{
+ const button=event.target.closest('button');if(!button)return;
+ select.value=button.dataset.code;draw();select.focus({preventScroll:true});select.scrollIntoView({block:'center'});
+});
+draw();
+</script></body></html>

@@ -1,0 +1,17 @@
+sample,code,base_positive,stress_positive,positive_both,worst_type,worst_cost,worst_median
+summary,U04-P20,7,4,4,Random direction,stress,-88.7846
+summary,G15-P20,9,9,9,Random direction,base,-24.44465
+summary,G15D4-P20,8,8,5,Random direction,base,-22.6236
+summary,J12-P20,8,9,8,Random direction,base,-28.2387
+summary,U04-P35,5,4,4,Random direction,stress,-121.8302
+summary,G15-P35,9,9,9,Random direction,base,-26.38065
+summary,G15D4-P35,7,9,5,Random direction,base,-27.57285
+summary,J12-P35,7,9,6,Random direction,base,-19.6917
+summary,U04-P40,5,4,4,Decline then rally,stress,-135.1245
+summary,G15-P40,9,9,9,Random direction,base,-29.8665
+summary,G15D4-P40,7,10,6,Random direction,base,-26.49285
+summary,J12-P40,7,9,6,Random direction,base,-19.6976
+long-summary,U04-P35,9,5,5,Quiet range,base,-151.272
+long-summary,G15-P35,7,8,7,Fast whipsaw,stress,-19.16465
+long-summary,G15D4-P35,8,8,6,Downward pressure,base,-15.398
+long-summary,J12-P35,6,6,3,Fast whipsaw,base,-16.2405

@@ -1,0 +1,9 @@
+model,reference,full_profit,july_profit,older_nonnegative,history_dd,both_costs,path_medians,simulated_dd,quotes,gap,passed,total,passed_all
+EOnly,E03Q,False,False,True,False,False,False,True,False,True,3,9,False
+UOnly,UE48,False,False,True,True,False,False,True,False,True,4,9,False
+EFixed,E03Q,False,False,False,False,False,True,False,False,True,2,9,False
+UFixed,UE48,False,False,False,True,False,True,True,False,True,4,9,False
+ESwitch,E03Q,True,True,True,False,False,True,False,False,True,5,9,False
+USwitch,UE48,True,False,False,False,False,False,False,False,True,2,9,False
+ECap,E03Q,True,True,False,False,False,False,False,False,True,3,9,False
+UCap,UE48,True,True,False,False,False,False,False,False,True,3,9,False

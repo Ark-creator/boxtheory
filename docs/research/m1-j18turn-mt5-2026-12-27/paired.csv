@@ -1,0 +1,13 @@
+code,against,source,cost,runs,higher_net,lower_dd,joint,median_change,dd_pp
+T48-P35,C04-P35,short,base,384,198,98,77,0.2593,0.113544
+T48-P35,C04-P35,short,stress,384,143,69,49,0.0,0.000507
+T48-P35,C04-P35,long,base,192,93,36,25,-0.07215,0.190474
+T48-P35,C04-P35,long,stress,192,66,32,28,0.0,0.018943
+T48-P35,C04-P35,windows,base,84,50,43,40,1.60415,-0.151346
+T48-P35,C04-P35,windows,stress,84,54,42,40,1.865,-0.001917
+T120-P35,C04-P35,short,base,384,160,33,25,-3.1011,1.191716
+T120-P35,C04-P35,short,stress,384,126,37,29,0.0,0.218307
+T120-P35,C04-P35,long,base,192,75,5,5,-6.7453,1.598838
+T120-P35,C04-P35,long,stress,192,51,12,11,-0.0084,0.362376
+T120-P35,C04-P35,windows,base,84,46,7,7,17.75305,1.03941
+T120-P35,C04-P35,windows,stress,84,36,37,29,-2.67,0.341238

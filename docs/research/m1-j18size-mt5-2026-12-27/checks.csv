@@ -1,0 +1,4 @@
+code,eligible,reaches_u04_net,lower_dd_than_u04,july_positive,rolling_positive,beats_fixed,quotes_positive,gap_within_10,every_market,both_halves_match_j18,hits,passed
+A48-P35,True,False,True,True,False,False,False,True,False,False,4,False
+A80-P35,True,False,True,True,False,False,False,False,False,False,3,False
+A120-P35,True,False,True,True,False,False,False,False,False,False,3,False

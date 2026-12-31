@@ -1,0 +1,15 @@
+design,code,positive_both,worst_median
+short,J18-P35,4,-69.12485
+short,F48-P35,4,-71.6329
+short,A120-P35,2,-60.81495
+short,F120-P35,3,-123.27825
+short,C04-P35,1,-56.2928
+short,T48-P35,2,-56.32135
+short,T120-P35,2,-55.2957
+long,J18-P35,5,-55.9155
+long,F48-P35,5,-63.92675
+long,A120-P35,1,-41.88355
+long,F120-P35,5,-114.21645
+long,C04-P35,5,-41.2255
+long,T48-P35,5,-45.78305
+long,T120-P35,1,-42.5051

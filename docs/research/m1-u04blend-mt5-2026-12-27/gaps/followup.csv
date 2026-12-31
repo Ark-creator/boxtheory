@@ -1,0 +1,4 @@
+code,jump_pct,trades,held_minutes,held_days,peak_exposure,max_loss_pct,max_loss_usd,lowest_uncapped_mark,at_least_20_pct,crossed_any,crossed_all,margin_warning,margin_days,margin_only,nonpositive,nonpositive_days,trail_updates,tighter_minutes,trailing_branch,eligible_tickets,trailed_tickets,peak_gross,cap_reductions,full,three_quarters,half,three_eighths,quarter
+J17-P35,0.5,365,6887,139,4.04339,2.021967,26.1681,958.7324,0,6446,6337,0,0,0,0,0,117,313,swing and shock,121,35,3.99930335,357,72,115,119,42,17
+J17-P35,1.0,365,6887,139,4.04339,4.043933,52.3362,939.2108,0,6783,6768,0,0,0,0,0,117,313,swing and shock,121,35,3.99930335,357,72,115,119,42,17
+J17-P35,2.0,365,6887,139,4.04339,8.08699,104.6724,900.1676,0,6885,6885,0,0,0,0,0,117,313,swing and shock,121,35,3.99930335,357,72,115,119,42,17

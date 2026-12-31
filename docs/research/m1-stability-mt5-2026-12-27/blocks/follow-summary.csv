@@ -1,0 +1,4 @@
+code,scenario,paths,profitable,flat,worst,median,best,median_dd,max_dd,median_trades,peak_closed,touched_4x,flat_4x,finished_4x,lower,higher,median_delta,changed_paths,turned_loss,joint_j12,median_delta_j12
+F2,base,32,28,0,977.4052,1029.462,1088.825,2.804428,6.779249,37.0,1109.6333,0,0,0,0,0,0.0,32,0,8,-3.639
+F2,dec09,32,23,0,976.8154,1014.60635,1061.182,2.588687,4.550838,32.0,1081.9688,0,0,0,23,9,-19.9051,32,7,6,-3.99125
+F2,dec16,32,20,0,954.1599,1007.35105,1072.4029,3.05732,5.836431,34.0,1076.8099,0,0,0,26,6,-22.88435,32,10,8,-3.90075

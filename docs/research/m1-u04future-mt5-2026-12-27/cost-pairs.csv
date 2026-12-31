@@ -1,0 +1,40 @@
+regime,profile,runs,both_costs_positive,both_halves_both_costs,positive_to_loss,median_stress_change,worst_drawdown
+All,P20,768,224,75,116,-9.8125,41.61302
+All,P35,768,237,74,97,-16.54255,40.8905
+All,P40,768,229,69,108,-23.89805,42.614127
+Mixed blocks,P20,64,25,4,17,-38.9882,21.193608
+Mixed blocks,P35,64,30,6,10,-64.888,27.841305
+Mixed blocks,P40,64,28,7,13,-72.89125,30.708573
+Upward pressure,P20,64,10,1,9,-23.08305,22.416968
+Upward pressure,P35,64,7,1,11,-36.6135,34.997526
+Upward pressure,P40,64,8,1,10,-40.41615,38.336166
+Downward pressure,P20,64,26,10,14,-14.3885,25.13446
+Downward pressure,P35,64,23,7,12,-37.21995,35.642523
+Downward pressure,P40,64,23,6,15,-44.96625,38.184912
+Rally then decline,P20,64,12,4,5,8.8506,27.815475
+Rally then decline,P35,64,8,2,5,-3.35265,38.029666
+Rally then decline,P40,64,7,0,3,18.8655,42.177082
+Decline then rally,P20,64,19,4,8,3.797,25.65288
+Decline then rally,P35,64,16,1,6,-5.8015,40.8905
+Decline then rally,P40,64,14,1,8,-17.72045,38.159637
+Quiet range,P20,64,9,2,2,25.6175,14.742988
+Quiet range,P35,64,10,1,2,51.51835,24.249321
+Quiet range,P40,64,11,2,2,63.1149,27.231543
+Fast whipsaw,P20,64,36,22,2,-4.282,15.790736
+Fast whipsaw,P35,64,40,20,1,-20.6753,26.013437
+Fast whipsaw,P40,64,38,20,3,-23.4199,27.75702
+Alternating volatility,P20,64,25,8,8,-8.13675,24.78824
+Alternating volatility,P35,64,29,9,7,-6.8622,29.96346
+Alternating volatility,P40,64,26,7,5,-10.65745,32.235968
+Jump and recoil,P20,64,19,5,15,-41.86855,39.6563
+Jump and recoil,P35,64,20,6,16,-73.4581,37.178659
+Jump and recoil,P40,64,22,5,18,-95.1258,40.011157
+Jump and continuation,P20,64,16,3,21,-44.7856,41.61302
+Jump and continuation,P35,64,25,6,14,-53.0229,32.118143
+Jump and continuation,P40,64,24,7,20,-87.0858,35.214741
+Quiet then breakout,P20,64,21,10,9,-3.6312,19.527517
+Quiet then breakout,P35,64,21,10,8,-13.223,28.359728
+Quiet then breakout,P40,64,21,9,7,-24.56415,31.044574
+Random direction,P20,64,6,2,6,1.5669,26.327436
+Random direction,P35,64,8,5,5,13.1942,37.873643
+Random direction,P40,64,7,4,4,13.21475,42.614127

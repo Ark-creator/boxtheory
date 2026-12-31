@@ -5,6 +5,7 @@
 .env.production
 .phpactor.json
 .phpunit.result.cache
+/scripts/research/__pycache__/
 /.fleet
 /.idea
 /.nova

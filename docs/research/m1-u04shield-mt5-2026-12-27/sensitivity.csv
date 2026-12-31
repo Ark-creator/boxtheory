@@ -1,0 +1,105 @@
+source,model,cost,regime,runs,positive,both,median,median_dd,without_cost_median,became_positive
+results,G15,base,All,768,336,160,-5.90905,3.712327,2.8835,79
+results,G15,base,Mixed blocks,64,39,23,18.1969,4.173224,30.2722,5
+results,G15,base,Upward pressure,64,28,19,-2.386,3.192233,4.74215,13
+results,G15,base,Downward pressure,64,37,17,7.58655,3.840907,20.32995,8
+results,G15,base,Rally then decline,64,32,13,0.288,3.526547,13.54435,8
+results,G15,base,Decline then rally,64,33,13,2.513,3.628877,17.98285,8
+results,G15,base,Quiet range,64,13,2,-11.2387,1.477293,-9.0942,2
+results,G15,base,Fast whipsaw,64,10,1,-16.5797,2.809438,-13.20885,2
+results,G15,base,Alternating volatility,64,36,21,5.7946,4.211504,17.4419,4
+results,G15,base,Jump and recoil,64,33,15,1.074,4.585755,18.61975,8
+results,G15,base,Jump and continuation,64,33,16,1.80325,4.617147,12.07405,4
+results,G15,base,Quiet then breakout,64,25,15,-10.66345,4.087172,-1.63005,6
+results,G15,base,Random direction,64,17,5,-19.9358,4.732985,-7.5276,11
+results,G15,stress,All,768,328,149,-2.95625,2.956518,0.5917,65
+results,G15,stress,Mixed blocks,64,36,19,6.4828,3.768108,15.50655,0
+results,G15,stress,Upward pressure,64,26,16,-3.2126,2.66526,1.1721,8
+results,G15,stress,Downward pressure,64,37,12,7.57855,2.793262,12.3377,3
+results,G15,stress,Rally then decline,64,39,18,6.389,2.662975,14.18625,6
+results,G15,stress,Decline then rally,64,33,15,0.9516,2.569667,7.0036,10
+results,G15,stress,Quiet range,64,9,0,-2.85715,0.419478,-2.244,1
+results,G15,stress,Fast whipsaw,64,13,2,-8.36675,1.861454,-6.78975,9
+results,G15,stress,Alternating volatility,64,35,19,11.76695,4.031802,21.7604,5
+results,G15,stress,Jump and recoil,64,29,11,-6.4292,4.151883,3.1556,5
+results,G15,stress,Jump and continuation,64,30,15,-5.49975,3.81986,5.4069,4
+results,G15,stress,Quiet then breakout,64,26,15,-5.7817,3.567873,1.51055,8
+results,G15,stress,Random direction,64,15,7,-18.1937,3.619499,-9.3205,6
+long-results,G15,base,All,384,179,108,-3.0856,3.284038,8.14395,45
+long-results,G15,base,Mixed blocks,32,22,16,16.95705,3.543423,26.89385,0
+long-results,G15,base,Upward pressure,32,29,17,10.93225,2.003187,20.4799,3
+long-results,G15,base,Downward pressure,32,16,10,0.79835,2.809464,14.24395,5
+long-results,G15,base,Rally then decline,32,10,4,-4.8387,3.539806,7.95665,13
+long-results,G15,base,Decline then rally,32,11,6,-11.9264,3.069015,-0.19335,5
+long-results,G15,base,Quiet range,32,0,0,-12.7806,1.488587,-10.27015,0
+long-results,G15,base,Fast whipsaw,32,2,1,-22.5144,3.372425,-17.51885,1
+long-results,G15,base,Alternating volatility,32,22,14,16.0058,3.716301,26.55305,1
+long-results,G15,base,Jump and recoil,32,17,11,5.04215,3.672156,14.04345,3
+long-results,G15,base,Jump and continuation,32,17,10,2.5877,3.484553,14.9943,5
+long-results,G15,base,Quiet then breakout,32,20,12,6.37855,3.067642,14.706,3
+long-results,G15,base,Random direction,32,13,7,-5.4879,3.933225,5.28255,6
+long-results,G15,stress,All,384,190,88,-0.3214,2.581552,6.4547,45
+long-results,G15,stress,Mixed blocks,32,20,9,8.758,2.940168,20.067,3
+long-results,G15,stress,Upward pressure,32,16,6,0.11495,1.870982,6.93475,7
+long-results,G15,stress,Downward pressure,32,16,3,-1.50225,2.19979,5.81635,3
+long-results,G15,stress,Rally then decline,32,17,11,1.99475,1.999066,11.0141,9
+long-results,G15,stress,Decline then rally,32,16,9,-0.48755,2.207197,5.9894,3
+long-results,G15,stress,Quiet range,32,5,0,-2.715,0.498521,-2.285,0
+long-results,G15,stress,Fast whipsaw,32,1,1,-21.7596,2.978238,-16.2427,0
+long-results,G15,stress,Alternating volatility,32,23,13,21.7565,3.023552,28.658,4
+long-results,G15,stress,Jump and recoil,32,20,9,4.0322,3.052235,15.39675,3
+long-results,G15,stress,Jump and continuation,32,20,10,6.58915,3.07694,15.6212,2
+long-results,G15,stress,Quiet then breakout,32,24,12,13.34985,2.747617,20.79315,3
+long-results,G15,stress,Random direction,32,12,5,-6.7484,3.256282,1.724,8
+diagnostic,G15D4,base,All,768,373,189,-1.59085,4.101957,14.699,116
+diagnostic,G15D4,base,Mixed blocks,64,35,21,7.81365,4.438996,32.6626,10
+diagnostic,G15D4,base,Upward pressure,64,32,23,-0.14595,3.569588,14.3209,9
+diagnostic,G15D4,base,Downward pressure,64,30,16,-2.1659,4.326771,20.3188,13
+diagnostic,G15D4,base,Rally then decline,64,30,9,-4.7835,4.29003,14.2276,9
+diagnostic,G15D4,base,Decline then rally,64,32,15,0.5629,4.148289,21.68245,10
+diagnostic,G15D4,base,Quiet range,64,25,10,-4.87675,1.736932,0.3439,8
+diagnostic,G15D4,base,Fast whipsaw,64,45,27,17.3578,2.978744,28.7356,8
+diagnostic,G15D4,base,Alternating volatility,64,36,18,7.0114,4.803583,19.7416,6
+diagnostic,G15D4,base,Jump and recoil,64,33,18,3.4461,4.814673,25.0569,7
+diagnostic,G15D4,base,Jump and continuation,64,28,11,-3.02675,4.95589,15.1233,11
+diagnostic,G15D4,base,Quiet then breakout,64,30,17,-5.6501,4.090003,10.13325,10
+diagnostic,G15D4,base,Random direction,64,17,4,-22.56255,4.930663,-0.25835,15
+diagnostic,G15D4,stress,All,768,402,233,1.93835,3.29116,13.5798,109
+diagnostic,G15D4,stress,Mixed blocks,64,32,16,-3.2118,4.269776,19.2084,4
+diagnostic,G15D4,stress,Upward pressure,64,30,20,-1.75585,2.91972,8.50755,11
+diagnostic,G15D4,stress,Downward pressure,64,38,18,6.93415,3.027882,19.42935,8
+diagnostic,G15D4,stress,Rally then decline,64,32,20,0.5216,3.111503,17.0463,13
+diagnostic,G15D4,stress,Decline then rally,64,41,23,10.05565,2.509976,21.9747,8
+diagnostic,G15D4,stress,Quiet range,64,45,25,3.66345,0.697222,6.48345,5
+diagnostic,G15D4,stress,Fast whipsaw,64,55,42,34.0381,2.259364,45.4233,5
+diagnostic,G15D4,stress,Alternating volatility,64,31,15,-2.5824,4.70564,11.73005,10
+diagnostic,G15D4,stress,Jump and recoil,64,31,15,-5.3771,4.645022,11.45035,7
+diagnostic,G15D4,stress,Jump and continuation,64,23,11,-11.0945,4.229448,5.9743,15
+diagnostic,G15D4,stress,Quiet then breakout,64,29,21,-3.1774,3.986218,10.316,10
+diagnostic,G15D4,stress,Random direction,64,15,7,-22.4981,4.512738,-4.93975,13
+long-diagnostic,G15D4,base,All,384,192,97,0.2128,3.6402,16.4014,75
+long-diagnostic,G15D4,base,Mixed blocks,32,26,18,23.4321,3.5154,40.69725,4
+long-diagnostic,G15D4,base,Upward pressure,32,27,13,14.87495,2.699411,28.5694,5
+long-diagnostic,G15D4,base,Downward pressure,32,7,2,-17.7677,4.158919,3.1787,12
+long-diagnostic,G15D4,base,Rally then decline,32,17,6,0.92265,4.214825,18.7928,9
+long-diagnostic,G15D4,base,Decline then rally,32,14,9,-6.37805,3.766859,14.1897,7
+long-diagnostic,G15D4,base,Quiet range,32,3,1,-17.5117,2.109678,-11.63,1
+long-diagnostic,G15D4,base,Fast whipsaw,32,17,8,0.86825,3.776802,11.67275,6
+long-diagnostic,G15D4,base,Alternating volatility,32,20,8,6.43255,4.250413,21.9435,3
+long-diagnostic,G15D4,base,Jump and recoil,32,18,9,1.5122,3.66284,20.31595,8
+long-diagnostic,G15D4,base,Jump and continuation,32,17,9,8.8548,3.674022,27.36945,6
+long-diagnostic,G15D4,base,Quiet then breakout,32,15,11,-2.98345,3.552873,15.29755,5
+long-diagnostic,G15D4,base,Random direction,32,11,3,-13.33675,4.734974,4.85905,9
+long-diagnostic,G15D4,stress,All,384,189,76,-0.60205,2.990191,11.66365,73
+long-diagnostic,G15D4,stress,Mixed blocks,32,18,4,5.0896,3.281379,25.36595,8
+long-diagnostic,G15D4,stress,Upward pressure,32,21,12,2.9725,1.796502,16.8345,9
+long-diagnostic,G15D4,stress,Downward pressure,32,10,5,-19.9965,3.327765,-5.1783,3
+long-diagnostic,G15D4,stress,Rally then decline,32,12,10,-2.0544,2.981211,16.79215,9
+long-diagnostic,G15D4,stress,Decline then rally,32,15,9,-0.816,2.660895,12.4988,6
+long-diagnostic,G15D4,stress,Quiet range,32,17,2,0.7576,0.602976,3.11425,2
+long-diagnostic,G15D4,stress,Fast whipsaw,32,19,9,8.35125,3.482725,20.3931,5
+long-diagnostic,G15D4,stress,Alternating volatility,32,21,8,4.27795,4.153975,21.4017,5
+long-diagnostic,G15D4,stress,Jump and recoil,32,16,4,0.78405,3.299555,17.08305,9
+long-diagnostic,G15D4,stress,Jump and continuation,32,15,4,-2.22495,3.291981,15.7186,3
+long-diagnostic,G15D4,stress,Quiet then breakout,32,14,5,-4.7931,2.828702,11.13855,8
+long-diagnostic,G15D4,stress,Random direction,32,11,4,-14.65645,3.954401,4.20615,6

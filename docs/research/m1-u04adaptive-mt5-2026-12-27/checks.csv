@@ -1,0 +1,4 @@
+code,july_drawdown,base_higher_median,base_more_consistent,base_profitable_median,base_drawdown,stress_higher_median,stress_more_consistent,stress_profitable_median,stress_drawdown,main_quote_median_positive,jitter_quote_median_positive,passed
+V04-P20,False,True,True,True,True,True,True,False,True,False,False,False
+V04-P35,True,True,True,True,True,True,True,True,True,False,False,False
+V04-P40,True,True,True,True,True,True,True,True,True,False,False,False

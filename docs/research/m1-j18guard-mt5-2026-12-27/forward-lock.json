@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "frozen_utc": "2026-12-27T10:32:41.015567+00:00",
+  "first_broker_date": "2026-12-28",
+  "settings": {
+    "codes": [
+      "J18-P35",
+      "J12D1-P35",
+      "G15D4-P35",
+      "K03-P35"
+    ],
+    "selected_rule": {
+      "minimum": 2.0,
+      "conflict": "skip",
+      "brake": false
+    },
+    "selection_sha256": "b353e423fe40d20e648ffb0ab64f0a98955211fcc228b429466934129a9c8ff4",
+    "symbol": {
+      "name": "XAUUSD-STDc",
+      "currency_base": "XAU",
+      "currency_profit": "USD",
+      "chart_mode": 0,
+      "trade_tick_size": 0.01,
+      "point": 0.01,
+      "trade_stops_level": 20,
+      "trade_contract_size": 1.0,
+      "volume_min": 0.01,
+      "volume_step": 0.01,
+      "volume_max": 1000.0
+    },
+    "historical_through": "2026-12-24",
+    "initial_usd": 1000,
+    "leverage": 500,
+    "ticket_pct": 3.5,
+    "combined_pct": 4,
+    "daily_pct": 4,
+    "gross_limit": 4,
+    "checkpoints": [
+      21,
+      42
+    ],
+    "spread": "recorded bid/ask",
+    "slippage_usd_per_fill": [
+      0.1,
+      0.2
+    ],
+    "round_trip_fee_usd": [
+      0.07,
+      0.14
+    ],
+    "main_ms": [
+      150,
+      250
+    ],
+    "refresh_ms": 0,
+    "variable_ms": [
+      [
+        50,
+        300
+      ],
+      [
+        100,
+        500
+      ]
+    ],
+    "schedules": 64,
+    "seed": 2026122791,
+    "numpy": "2.5.4",
+    "python": [
+      3,
+      14
+    ],
+    "sources": {
+      "capture_m1_swing.py": "a1a9dbde07f191c6bc337e6187f0dbc6d45217fac5b4cd2eb8c75c886019dc72",
+      "check_m1_history.py": "3e444a0f334016279646309b178f64d3154dc3039373ec8cfbf162265316e111",
+      "m1_activity.py": "4ed2b92bcc9bb94896cdddbee35b3238430a9bf3fb8f4f4e913c17173dddab8c",
+      "m1_adaptive.py": "22353035bbcec0b73e67be0d82e4062d89af42d43bd01b2867730852e9bfc856",
+      "m1_adaptive_rules.py": "18b2cd6e08ece0d9151dafed66dcf5e4b0ce95ae4d8365f0c7118d20cbb37925",
+      "m1_adaptive_signals.py": "c03e3af0e9953037615ee99782a9ba38a9fbc795f63fa2a4ce2722f5d33fcbf1",
+      "m1_adds.py": "9c2bd43e1ad0f57279cadc6956ba8971f95fbd53d5b72e9a69fd6a7f05d9c264",
+      "m1_adds_rules.py": "4860adcab56097f28b8d7b7ba24fd684a9877a3c22d2c0471e884f1e6035fd27",
+      "m1_calendar.py": "ad18a90c5ed630c0bf1a62c4fbb6f9b208e2e78222278b0e4fc75130d048faa1",
+      "m1_climate.py": "0ea5f505d122c56f94e10841c11b644b14d954fbe8682253c2cadc27be9a982f",
+      "m1_climate_history.py": "0c48d57a8a533819e6a0490c0a47378c5ef55e0ce5b64185acbb7cfede1fa395",
+      "m1_climate_paths.py": "59148e5d400b53111b2d5e7b56a6f8b96105070615c86e82da5fdf4746845aba",
+      "m1_climate_quotes.py": "5da76858b69998d7ab26c28f46ab38553b08fa4f07b8dd76617b480e0aebc3f6",
+      "m1_climate_restore.py": "bf5d32cbd2c5d2e1eaeb6dd095179665e01e7d7bbd7c66c1457b115b6cb2f88d",
+      "m1_climate_signals.py": "57fd337e394ea06be823deb961b882c2498f62ece2e840ffd5bb9dedbb7ea0d1",
+      "m1_demo_observe.py": "7e4c0aa53a4f18d3c931058b5b7a23d7c4c80ebabf80271a94b84acc7bb6b54b",
+      "m1_dispatch.py": "089b0bd52e668f69f9c8d6941d5948f1b943c73acc8366c1c44a4b7c42d9ed75",
+      "m1_dispatch_rules.py": "825e79660992e8ccd35a0299ff340ddad7dde6bf9c44eb59c6b739ba273fef26",
+      "m1_entry.py": "3aaa7e5a94fa5e014a507b03fe7d37d6da241e5bc1d5849c4690867b40d25bec",
+      "m1_entry_rules.py": "e17d5357cf1da950771daa8269bd0b8e8c2e9057ab19e94b729a874fcab09687",
+      "m1_evidence.py": "0d6b6a02d88f3653348192556951ef87910057f6ce5b117bf6a30217dfeee536",
+      "m1_execution_2025.py": "d060d7c4fb93ac154048353eda58184c0cb61ca563fdcc183d017b544e491795",
+      "m1_execution_data.py": "7de80459440f93d3b95171fa54a7d8e4f6abae9e177dc0f7ddc763649257d7af",
+      "m1_execution_study.py": "53a397a35771a35b9da8974d724b81f3b43883b28c5e7a7f66d4dc624b257bee",
+      "m1_exposure.py": "74026a05b8db201616e02c94fff8d38799019c530bc47212500137d39c1cbc6e",
+      "m1_exposure4.py": "1f9ba17bccb95cfedb62f0b90bbfd671b06c918dc0b8cd77d46da4d219051ce4",
+      "m1_extra_day.py": "b6a4d8e8bfe984684d9ebe679d7adbe125ad8847b2faec429185e70633843c3b",
+      "m1_forward.py": "6a4fad8504834b36ae2b730c318871378a7291930ce8190a037c0af524d96a46",
+      "m1_forward_dashboard.py": "c2c8dd80ba1ef551151cb19c083a295f702308dcb97ebe86f0ed86483b2e9426",
+      "m1_frequency.py": "c91f15e2f77ed1be7d2c344cddac5a0f84a3186127c1dcda901797cfdc37ece6",
+      "m1_frontier.py": "0b19169388461b665fe51b648dafbee11f58e63e3b2d764aab519f8d5feac09d",
+      "m1_frontier_history.py": "a336fe258cbd1f5959cfd618c740dbbb657390cc4bcb9a9f12fc9326089e398a",
+      "m1_frontier_protect.py": "30955d71100937e69402ec2e67bb72eaea6a4ac1874202d01d2cda18811bd955",
+      "m1_frontier_quotes.py": "0945454e9b265e3b1ecf4652d1fdb19cf6bdd73a3abd0035893f663c9fae9557",
+      "m1_group.py": "214ab482250ee9cd735cd1a75e3edb712c8fe0cb6a96049e8abb726f77739f4f",
+      "m1_history_extension.py": "532926074b99d1feefde5b1c241cf918c5768a3c985c07a80348be56e0717180",
+      "m1_hybrid.py": "7a5632a95813ab77af3df5c812932492b63e4750dd01601977b55bdfd35cb065",
+      "m1_j18guard.py": "037e4be1550993804ada6d930cfb9b8724878fa715b8adffa7465922281b3358",
+      "m1_j18guard_fit.py": "1627be210f3baef7c2fce003c2d2fcfd753616ad7d4fd627efccb85a13fd8879",
+      "m1_j18guard_forward.py": "543801d138dbe743c81b4464253cda136c5518c57a2dee849182abe3b3b4b376",
+      "m1_lab.py": "3c93dee3307ce542cd039e3fa04de814c685dfa58fffc6e1d4b145204be4f834",
+      "m1_lab_features.py": "2c0acea5d354d65c59154376b8a12be34a18e6bdf55480fc0bcf62c19133fa5b",
+      "m1_lab_rules.py": "f71e1e5dd367a193bd53a6c3b7387fd0673fa3a5a3d26e0141892a32ef0e40ed",
+      "m1_limits_rules.py": "d804c734af7faba6d9c9973c70d71800981c2168df45f6e0d6207d2d5b0d21fe",
+      "m1_managed.py": "6f05d1d731d770bce506fef938dddaee52e9a5177b2b38c3c0a0abfbb09a2c63",
+      "m1_momentum.py": "38d99647b8de1ade69d17182d915344ba7baae62233652fc6cd785590cb4a4ad",
+      "m1_overlap.py": "53195e8573b82cf4b59355db3e4fda32d7bc9a5b337933f9e5705cef01ca500f",
+      "m1_pace.py": "cad512f4e8c35280d26c47d99d3d50b1be342b7c18a21f14d9cc203071804354",
+      "m1_pace_entries.py": "f7dfabb6dd7f3406c42aa99ba7cc28d0265a6ba05696f0005281f41d9a89e6a6",
+      "m1_passive.py": "4503d52a81daf2081bd13adc9b55df7b6e964f21c74e6b41039c6494f724d3aa",
+      "m1_quality.py": "693031d99a75fd379bf45a38378a8c01e86597ceacf829c1a73de3124183b7fc",
+      "m1_refine.py": "9093376281f2d79a16dec5f991ce46616136a32b07707cbc5e621991880b2a7d",
+      "m1_risk.py": "ba758fea959b7461a18a78eb21a6bf0e6404bdcb0516e26e27e971ff0021ac1e",
+      "m1_robust.py": "65e19e04f2178cc5fd054bf695a9e881d646361583634117508b9b431664ffcc",
+      "m1_robust_quotes.py": "784fd6d54b6d28a3bca10d16e47e7ed6a4e60b2fca1a14dcdf05d3b27fb4097e",
+      "m1_scenarios.py": "dcde096975a16b63ebda31b419760a0d29b8d6603a2917ba4497487460b8c2fd",
+      "m1_scenarios_market.py": "f8dee723af1bd3e0ca9d89c6372b98beb9d75817ece463b7db4f59f66407f01a",
+      "m1_scenarios_quotes.py": "8ea066148a1d76278b406fced44e95b2c6a56c77746772fb99e957caa29df9e1",
+      "m1_setups.py": "1bd485dc515b1f38690ee27226ca1ead88426f2fd4aa587ed8469a80ffd99bfc",
+      "m1_short.py": "dcf98c8c76ef6a400671830fd04b09428bb47782d541eab001e6738d6322a973",
+      "m1_short_months.py": "58dfb9eabc798c26357086bbedaf4f5ad9f7f5ff47d54bf653f5876ff4160b91",
+      "m1_short_rules.py": "8c681bfa03d55f62946273318df0a391c729069375e39d05f8a9a71a81aee0d0",
+      "m1_sizing.py": "8bb8114970736d63a1d26e5f723b3159aaa8a09942ac05e653d0d0c6501aa6c4",
+      "m1_t01a.py": "5e1d00c31a65d202be74db4693a47ff42794ed2bb9d20b18b808521243f5fdbe",
+      "m1_target.py": "beea2fa703ba6316f67f82cbe72012feb3f95192dbdaba17315ea2c1b39dd039",
+      "m1_target_windows.py": "1a394b2b788d453c35ab4286905694614ea349fe307b60871e6ca7f2fa76a34c",
+      "m1_trailing.py": "3043e3f9200000f44f1d9d52b1961b4df6147f86a98ad00fcb662eab0905877e",
+      "m1_transfer.py": "47fe8a484242d14c570e9a975e29c7f1824f05f47cdf7cd5f2ac10a05f2d93c6",
+      "m1_trials.py": "2946e46f33f6b4bed6a7de55861d4497f02190ee31c55600b4e05ba5adf9969b",
+      "m1_u04adaptive.py": "d371c3a6d0b5f7157b9ba79abc1b5b3d33d63f8fd83f38a3ca579cba4ae2b164",
+      "m1_u04blend.py": "07217fe74c0f59d82d0a8804053cb927766584676c54fce984bf7fc63255e6e8",
+      "m1_u04shield.py": "e35afedfaede1c546d258fdd4f3035d865def8ec989bbd2642eab9b9c96fcdac",
+      "replay_m1_swing.py": "4c8b7c172a6a4f3231c4a774cef20e1333a0422daccac0b0f5455ecafa743bb5"
+    }
+  },
+  "settings_sha256": "0633bd3febf5a2f0e48399a1a890ebc881d2098b2a4f20feae38d550df530908",
+  "lock_sha256": "9f81c3590b1db0a1fb2f18ca7d5f873650caad813b03cbb37412f954e3a77cdb"
+}

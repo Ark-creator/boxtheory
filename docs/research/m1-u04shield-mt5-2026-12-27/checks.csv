@@ -1,0 +1,4 @@
+code,eligible,july_positive,stressed_history_positive,every_market_positive,both_halves_better,lower_or_equal_dd,recorded_net,median_delay_net,gap_within_limit,hits,passed
+G15-P20,True,True,True,False,True,True,False,False,True,6,False
+G15-P35,True,True,True,False,False,True,False,False,True,5,False
+G15-P40,True,True,True,False,False,True,False,False,True,5,False

@@ -1,0 +1,117 @@
+"""Standalone view of historical trade balances, simulated conditions and recorded quotes."""
+from collections import defaultdict
+from datetime import date,timedelta
+import json
+from pathlib import Path
+from statistics import median
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import m1_u04select as main
+import m1_u04select_guard as follow
+
+TITLES = {"Only":"Strong signals only", "Fixed":"Fixed exits on strong signals",
+          "Switch":"Switch to capped U04", "Cap":"Capped U04 on every setup",
+          "Guard":"Cost and volatility checks", "Half":"Restore half the size difference"}
+
+
+def table(module):
+    h = {(r["model"],r["phase"],r["cost"]):r for r in module.read("history")}
+    quotes = {(r["model"],r["scenario"]):r for r in module.read("quotes/summary")}
+    dates = defaultdict(float)
+    for t in module.read("trades"):
+        if t["phase"]=="base":
+            dates[t["code"].split("-")[0],t["cost"],t["closed"][:10]] += float(t["usd"])
+    info = defaultdict(list)
+    tags = {}
+    for t in module.read("results"):
+        info[t["model"],t["cost"],t["regime"]].append(float(t["net"]))
+        tags[t["model"],t["cost"],t["sha256"]] = float(t["net"])
+    regimes = list(dict.fromkeys(k[-1] for k in info))
+    out = {}
+    for name in (*module.BENCH,*module.NEW):
+        key = name if module is main else name+" follow-up"
+        ref = module.parent(name)
+        if ref==name:
+            continue
+        obj = {"label":name+" · "+TITLES[name[1:]],"name":name,"reference":ref,
+               "batch":"Second" if module is follow else "First"}
+        if module is follow:
+            obj["label"]+=" · follow-up"
+        for cost,delay in (("base","jitter"),("stress","jitter_stress")):
+            pair = []
+            for model in (name,ref):
+                r = h[model,"base",cost]
+                q = quotes[model,delay]
+                balance = 1000.
+                line = [balance]
+                day = date(2026,2,2)
+                while day<=date(2026,12,22):
+                    balance += dates[model,cost,str(day)]
+                    line.append(round(balance,4))
+                    day += timedelta(days=1)
+                assert abs(balance-float(r["balance"]))<.00001
+                values = [v for (m,c,p),v in tags.items() if m==model and c==cost]
+                assert len(values)==576
+                both = sum(min(v,tags[m,"stress",p])>0 for (m,c,p),v in tags.items()
+                           if m==model and c=="base")
+                pair.append(dict(net=float(r["net"]),dd=float(r["dd_pct"]),trades=int(r["trades"]),
+                     buys=int(r["buys"]),sells=int(r["sells"]),line=line,both=both,
+                     july=float(h[model,"late",cost]["net"]),old=float(h[model,"older",cost]["net"]),
+                     simulated=median(values),recorded=float(q["median"]),
+                     conditions={k:median(info[model,cost,k]) for k in regimes}))
+            obj[cost]=pair
+        out[key]=obj
+    return out
+
+
+PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold M1 | Testing U04 signals</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#12343c;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:930px;padding:25px 16px;margin:auto}h1{font-size:clamp(26px,5vw,38px);margin:5px 0;line-height:1.16;letter-spacing:-.8px}h2{font-size:19px;margin:0 0 10px}
+p{margin:7px 0 14px}header{font-weight:700;font-size:12px;letter-spacing:1px;color:#83601b}nav{display:flex;gap:10px;flex-wrap:wrap}
+select{max-width:100%;font:inherit;font-weight:600;color:inherit;padding:10px;border-radius:8px;border:1px solid #b7bdb9;background:white}
+section{background:white;border-radius:12px;border:1px solid #dfdfd6;margin:14px 0;padding:18px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{padding:6px 4px;text-align:right;border-bottom:1px solid #e2e5e1}
+th:first-child,td:first-child{text-align:left}td:first-child{width:55%}th:nth-child(2),.one{color:#006861}th:last-child,.two{color:#995918}
+small,footer{font-size:14px;color:#466065}svg{width:100%;display:block;font-size:13px;fill:#4d6566}#label{font-weight:650}#label span{display:inline-block;margin-right:16px}
+#note{background:#ece9d9;padding:12px;border-radius:8px}.gain{color:#006861}.loss{color:#b03729}
+@media(max-width:540px){section{padding:12px}td:first-child{width:auto}table{font-size:13px}svg{font-size:18px}select{font-size:14px}}
+</style></head>
+<body><main><header>OFFLINE STUDY · XAUUSD-STDc · MT5</header><h1>Did U04 improve the midday strategy?</h1>
+<p>Each account starts with $1,000 at 1:500 leverage. New trades pause from 12:00 through 14:59 broker time.</p>
+<nav><select aria-label="Selection rule" id="pick"></select><select aria-label="Cost setting" id="cost"><option value="base">Standard costs</option><option value="stress">Higher costs</option></select></nav>
+<p id="note"></p>
+<section><h2>Historical account balance</h2><div id="label"></div><svg id="chart" viewBox="0 0 800 234" role="img" aria-label="End of day balances from February to December 2026"></svg>
+<small>The lines show realized balances. Maximum drawdown below includes changes in open positions.</small><div id="accounts"></div></section>
+<section><h2>Alternative prices over 42 sessions</h2><p id="sample"></p><div id="scenarios"></div></section>
+<footer>Results are simulations using archived MT5 prices. Each price pattern uses 48 related paths. The quote medians use 64 timing schedules over the same 15 December sessions. Neither source can establish future odds. The exposure ceiling is 4× for the E group and 4.8× for the U group.</footer>
+</main><script>
+const D=__DATA__, el=id=>document.getElementById(id), pick=el("pick"),cost=el("cost");
+for(const [k,v] of Object.entries(D))pick.add(new Option(v.label,k));
+pick.value="ESwitch";
+const usd=v=>new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",signDisplay:"exceptZero"}).format(v);
+function draw(){
+ const rule=D[pick.value], [a,b]=rule[cost.value], data=[a,b];
+ el("note").textContent=rule.name+" compared with "+rule.reference+". Both strategies lost money on the recorded quotes. The two batches use different simulations, so compare each model with its own benchmark.";
+ el("label").innerHTML='<span class="one">● '+rule.name+'</span><span class="two">● '+rule.reference+'</span>';
+ const all=a.line.concat(b.line),min=Math.floor(Math.min(...all)/50)*50,max=Math.ceil(Math.max(...all)/50)*50;
+ const x=i=>70+i*710/(a.line.length-1),y=v=>196-170*(v-min)/(max-min);
+ let g="";
+ for(let j=0;j<=4;j++){let v=min+(max-min)*j/4;g+='<path stroke="#ddd" d="M70 '+y(v)+' H780"/><text x="2" y="'+(y(v)+4)+'">$'+Math.round(v)+'</text>';}
+ for(const [i,w] of [[0,"Feb 2"],[59,"Apr"],[120,"Jun"],[181,"Aug"],[242,"Oct"],[305,"Dec"]])g+='<text x="'+x(i)+'" y="224">'+w+'</text>';
+ for(const [z,c] of [[b,"#ac702d"],[a,"#00766c"]])g+='<polyline fill="none" stroke="'+c+'" stroke-width="2.6" points="'+z.line.map((v,i)=>x(i)+","+y(v)).join(" ")+'"/>';
+ el("chart").innerHTML=g;
+ function table(rows){return '<table><tr><th>Measure</th><th>'+rule.name+'</th><th>'+rule.reference+'</th></tr>'+rows.map(([label,f])=>'<tr><td>'+label+'</td>'+data.map(t=>'<td>'+f(t)+'</td>').join('')+'</tr>').join('')+'</table>'}
+ el("accounts").innerHTML=table([["Net · 231 sessions",v=>usd(v.net)],["Maximum drawdown",v=>v.dd.toFixed(2)+"%"],["Buys / sells",v=>v.buys+" / "+v.sells],["July restart net",v=>usd(v.july)],["2025 net · 80 sessions",v=>usd(v.old)],["Recorded quote median",v=>usd(v.recorded)]]);
+ el("sample").textContent=rule.batch+" batch of 576 alternative price paths. The first row requires a profit at both cost settings. Other rows show median net profit under the selected costs.";
+ el("scenarios").innerHTML=table([["Profitable at both costs",v=>v.both+" / 576"],["All price paths",v=>usd(v.simulated)],...Object.keys(a.conditions).map(k=>[k,v=>usd(v.conditions[k])])]);
+}
+pick.onchange=cost.onchange=draw;draw();
+</script></body></html>"""
+
+
+if __name__=="__main__":
+    data = {**table(main),**table(follow)}
+    (main.DOC/"index.html").write_text(PAGE.replace("__DATA__",json.dumps(data,allow_nan=False,
+                                            separators=(",",":"))),encoding="utf-8")

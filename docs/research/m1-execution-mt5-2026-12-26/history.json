@@ -1,0 +1,23 @@
+{
+  "symbol": "XAUUSD-STDc",
+  "previous_sha256": "361b4ae94c8109a43cd9bf4ecde8fcb1e487be3a5be21622bdd000f84c1ee512",
+  "candle_sha256": "65f6a228f1b468f8bc7bddaab9fe1032812aebbe9a88acfb867832972f80728c",
+  "sdk_combined_sha256": "79b695cb3a9407aab01b5e081aba015da5d6a3249392e190cccff6a39fa5aeae",
+  "new_sdk_m1_count": 24608,
+  "matched_sdk_overlap": 22045,
+  "matched_dec4_quotes": 466839,
+  "sessions": 15,
+  "reconciled_m1": 20474,
+  "ticks": 6416280,
+  "previous_ticks": 3710032,
+  "new_ticks": 2706248,
+  "first_quote_date": "2026-12-04",
+  "end_exclusive": "2026-12-25",
+  "first_available_after_requests": {
+    "2026-01-02": "2026-12-04",
+    "2026-06-01": "2026-12-04",
+    "2026-11-30": "2026-12-04",
+    "2026-12-01": "2026-12-04",
+    "2026-12-04": "2026-12-04"
+  }
+}

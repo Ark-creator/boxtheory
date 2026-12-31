@@ -1,0 +1,5 @@
+model,skip,paths,both_costs,positive,high_positive,median,high_median,halves_both_costs,max_flat,worst_dd,hits,stopouts,ahead_parent_both
+E03Q,none,576,254,304,360,1.87325,5.0371,95,1175.0503,7.533051,0,0,0
+E03Q,12-15,576,303,349,378,6.0893,6.5472,130,1163.2002,7.817155,0,0,202
+UE48,none,576,215,269,346,-2.8564,4.16835,79,1205.2494,6.849849,0,0,0
+UE48,12-15,576,277,331,364,5.2204,6.29565,106,1208.4367,7.047073,0,0,197

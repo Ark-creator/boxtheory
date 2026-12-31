@@ -1,0 +1,3045 @@
+{
+  "plan_sha256": "a919bedd2981dbe0280108f26ac42f18a92af63bb1c932e083f731630300a085",
+  "selected": "close+body+room_2.5R",
+  "qualifies": false,
+  "scores": {
+    "none_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -28.9353,
+      "worst_dd": 4.044001
+    },
+    "none_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -28.9991,
+      "worst_dd": 3.999907
+    },
+    "none_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -28.316,
+      "worst_dd": 4.08941
+    },
+    "close_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -12.4399,
+      "worst_dd": 2.039961
+    },
+    "close_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -12.0127,
+      "worst_dd": 1.972029
+    },
+    "close_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -12.7758,
+      "worst_dd": 2.175511
+    },
+    "body_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -20.1062,
+      "worst_dd": 2.864177
+    },
+    "body_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -17.9759,
+      "worst_dd": 2.651136
+    },
+    "body_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -19.0186,
+      "worst_dd": 2.881942
+    },
+    "room_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -26.5621,
+      "worst_dd": 3.601951
+    },
+    "room_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -25.8116,
+      "worst_dd": 3.472673
+    },
+    "room_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -28.4096,
+      "worst_dd": 3.888373
+    },
+    "close+body_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -11.3055,
+      "worst_dd": 2.033412
+    },
+    "close+body_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -10.6526,
+      "worst_dd": 1.96281
+    },
+    "close+body_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -12.8547,
+      "worst_dd": 2.309034
+    },
+    "close+room_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -11.5695,
+      "worst_dd": 1.847947
+    },
+    "close+room_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -10.8136,
+      "worst_dd": 1.747499
+    },
+    "close+room_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -11.7909,
+      "worst_dd": 1.972483
+    },
+    "body+room_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -15.5854,
+      "worst_dd": 2.309102
+    },
+    "body+room_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -12.5635,
+      "worst_dd": 2.007595
+    },
+    "body+room_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -16.9096,
+      "worst_dd": 2.567343
+    },
+    "close+body+room_2R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -9.4239,
+      "worst_dd": 1.741178
+    },
+    "close+body+room_2.5R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -8.4885,
+      "worst_dd": 1.658636
+    },
+    "close+body+room_3R": {
+      "adequate": true,
+      "qualifies": false,
+      "minimum": -10.8575,
+      "worst_dd": 2.005673
+    }
+  },
+  "development": {
+    "none_2R": {
+      "base": {
+        "days": 106,
+        "closed": 137,
+        "wins": 46,
+        "net_usd": -14.9478,
+        "balance": 985.0522,
+        "active_days": 58,
+        "profit_factor_usd": 0.824474,
+        "equity_drawdown_pct": 2.811764,
+        "month_usd": {
+          "2026-02": 2.4233,
+          "2026-03": -6.0735,
+          "2026-04": 1.1164,
+          "2026-05": -4.6383,
+          "2026-06": -7.7757
+        },
+        "max_stop_budget_pct": 0.09996775,
+        "exits": {
+          "target": 39,
+          "time": 14,
+          "stop": 84
+        },
+        "skipped": {
+          "daily": 36,
+          "obstacle": 16,
+          "distance": 14,
+          "no_add": 4,
+          "spread": 2,
+          "spacing": 10
+        },
+        "signals": 219,
+        "buys": 75,
+        "sells": 62,
+        "per_day": 1.292453,
+        "costs_usd": 13.5828,
+        "mean_win": 1.52635,
+        "mean_loss": -0.935823,
+        "net_per_trade": -0.109108
+      },
+      "stress": {
+        "days": 106,
+        "closed": 137,
+        "wins": 46,
+        "net_usd": -20.8893,
+        "balance": 979.1107,
+        "active_days": 58,
+        "profit_factor_usd": 0.753173,
+        "equity_drawdown_pct": 3.324261,
+        "month_usd": {
+          "2026-02": 1.7635,
+          "2026-03": -6.8855,
+          "2026-04": -0.4659,
+          "2026-05": -6.4883,
+          "2026-06": -8.8131
+        },
+        "max_stop_budget_pct": 0.09999122,
+        "exits": {
+          "target": 39,
+          "time": 14,
+          "stop": 84
+        },
+        "skipped": {
+          "daily": 36,
+          "obstacle": 16,
+          "distance": 14,
+          "no_add": 4,
+          "spread": 2,
+          "spacing": 10
+        },
+        "signals": 219,
+        "buys": 75,
+        "sells": 62,
+        "per_day": 1.292453,
+        "costs_usd": 19.6612,
+        "mean_win": 1.3857,
+        "mean_loss": -0.930016,
+        "net_per_trade": -0.152477
+      },
+      "wide": {
+        "days": 106,
+        "closed": 130,
+        "wins": 38,
+        "net_usd": -28.9353,
+        "balance": 971.0647,
+        "active_days": 57,
+        "profit_factor_usd": 0.664244,
+        "equity_drawdown_pct": 4.044001,
+        "month_usd": {
+          "2026-02": 1.5447,
+          "2026-03": -10.4694,
+          "2026-04": -1.6405,
+          "2026-05": -8.4557,
+          "2026-06": -9.9144
+        },
+        "max_stop_budget_pct": 0.09983953,
+        "exits": {
+          "target": 31,
+          "time": 12,
+          "stop": 87
+        },
+        "skipped": {
+          "daily": 33,
+          "obstacle": 14,
+          "distance": 14,
+          "spread": 15,
+          "no_add": 4,
+          "spacing": 9
+        },
+        "signals": 219,
+        "buys": 72,
+        "sells": 58,
+        "per_day": 1.226415,
+        "costs_usd": 14.1482,
+        "mean_win": 1.506429,
+        "mean_loss": -0.936735,
+        "net_per_trade": -0.222579
+      }
+    },
+    "none_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 137,
+        "wins": 43,
+        "net_usd": -15.2154,
+        "balance": 984.7846,
+        "active_days": 58,
+        "profit_factor_usd": 0.825326,
+        "equity_drawdown_pct": 2.751535,
+        "month_usd": {
+          "2026-02": 1.9074,
+          "2026-03": -9.6935,
+          "2026-04": 4.4835,
+          "2026-05": -2.4053,
+          "2026-06": -9.5075
+        },
+        "max_stop_budget_pct": 0.09991849,
+        "exits": {
+          "target": 32,
+          "time": 19,
+          "stop": 86
+        },
+        "skipped": {
+          "daily": 36,
+          "obstacle": 16,
+          "distance": 14,
+          "no_add": 4,
+          "spread": 2,
+          "spacing": 10
+        },
+        "signals": 219,
+        "buys": 75,
+        "sells": 62,
+        "per_day": 1.292453,
+        "costs_usd": 13.5779,
+        "mean_win": 1.671902,
+        "mean_loss": -0.926672,
+        "net_per_trade": -0.111061
+      },
+      "stress": {
+        "days": 106,
+        "closed": 136,
+        "wins": 42,
+        "net_usd": -20.7388,
+        "balance": 979.2612,
+        "active_days": 58,
+        "profit_factor_usd": 0.758675,
+        "equity_drawdown_pct": 3.20965,
+        "month_usd": {
+          "2026-02": 1.1271,
+          "2026-03": -9.5195,
+          "2026-04": 2.6683,
+          "2026-05": -4.455,
+          "2026-06": -10.5597
+        },
+        "max_stop_budget_pct": 0.09998889,
+        "exits": {
+          "target": 32,
+          "time": 19,
+          "stop": 85
+        },
+        "skipped": {
+          "daily": 37,
+          "obstacle": 16,
+          "distance": 14,
+          "no_add": 4,
+          "spread": 2,
+          "spacing": 10
+        },
+        "signals": 219,
+        "buys": 75,
+        "sells": 61,
+        "per_day": 1.283019,
+        "costs_usd": 19.5548,
+        "mean_win": 1.55234,
+        "mean_loss": -0.914224,
+        "net_per_trade": -0.152491
+      },
+      "wide": {
+        "days": 106,
+        "closed": 130,
+        "wins": 36,
+        "net_usd": -28.9991,
+        "balance": 971.0009,
+        "active_days": 57,
+        "profit_factor_usd": 0.668022,
+        "equity_drawdown_pct": 3.999907,
+        "month_usd": {
+          "2026-02": 0.987,
+          "2026-03": -11.8946,
+          "2026-04": 1.2066,
+          "2026-05": -7.1689,
+          "2026-06": -12.1292
+        },
+        "max_stop_budget_pct": 0.09995685,
+        "exits": {
+          "target": 25,
+          "time": 17,
+          "stop": 88
+        },
+        "skipped": {
+          "daily": 33,
+          "obstacle": 14,
+          "distance": 14,
+          "spread": 15,
+          "no_add": 4,
+          "spacing": 9
+        },
+        "signals": 219,
+        "buys": 72,
+        "sells": 58,
+        "per_day": 1.226415,
+        "costs_usd": 14.16,
+        "mean_win": 1.620925,
+        "mean_loss": -0.929281,
+        "net_per_trade": -0.22307
+      }
+    },
+    "none_3R": {
+      "base": {
+        "days": 106,
+        "closed": 137,
+        "wins": 41,
+        "net_usd": -13.9576,
+        "balance": 986.0424,
+        "active_days": 58,
+        "profit_factor_usd": 0.843847,
+        "equity_drawdown_pct": 2.806798,
+        "month_usd": {
+          "2026-02": 3.9932,
+          "2026-03": -7.4957,
+          "2026-04": 3.6377,
+          "2026-05": -5.0573,
+          "2026-06": -9.0355
+        },
+        "max_stop_budget_pct": 0.09999965,
+        "exits": {
+          "target": 28,
+          "time": 21,
+          "stop": 88
+        },
+        "skipped": {
+          "daily": 36,
+          "obstacle": 16,
+          "distance": 14,
+          "no_add": 4,
+          "spread": 2,
+          "spacing": 10
+        },
+        "signals": 219,
+        "buys": 75,
+        "sells": 62,
+        "per_day": 1.292453,
+        "costs_usd": 13.6171,
+        "mean_win": 1.839671,
+        "mean_loss": -0.931084,
+        "net_per_trade": -0.10188
+      },
+      "stress": {
+        "days": 106,
+        "closed": 136,
+        "wins": 40,
+        "net_usd": -19.433,
+        "balance": 980.567,
+        "active_days": 58,
+        "profit_factor_usd": 0.779446,
+        "equity_drawdown_pct": 3.237477,
+        "month_usd": {
+          "2026-02": 3.116,
+          "2026-03": -7.5731,
+          "2026-04": 2.0015,
+          "2026-05": -6.9333,
+          "2026-06": -10.0441
+        },
+        "max_stop_budget_pct": 0.0999745,
+        "exits": {
+          "target": 28,
+          "time": 21,
+          "stop": 87
+        },
+        "skipped": {
+          "daily": 37,
+          "obstacle": 16,
+          "distance": 14,
+          "no_add": 4,
+          "spread": 2,
+          "spacing": 10
+        },
+        "signals": 219,
+        "buys": 75,
+        "sells": 61,
+        "per_day": 1.283019,
+        "costs_usd": 19.57,
+        "mean_win": 1.716928,
+        "mean_loss": -0.917814,
+        "net_per_trade": -0.14289
+      },
+      "wide": {
+        "days": 106,
+        "closed": 130,
+        "wins": 35,
+        "net_usd": -28.316,
+        "balance": 971.684,
+        "active_days": 57,
+        "profit_factor_usd": 0.679754,
+        "equity_drawdown_pct": 4.08941,
+        "month_usd": {
+          "2026-02": 2.7517,
+          "2026-03": -12.187,
+          "2026-04": 3.5927,
+          "2026-05": -10.7938,
+          "2026-06": -11.6796
+        },
+        "max_stop_budget_pct": 0.09984793,
+        "exits": {
+          "target": 20,
+          "time": 21,
+          "stop": 89
+        },
+        "skipped": {
+          "daily": 33,
+          "obstacle": 14,
+          "distance": 14,
+          "spread": 15,
+          "no_add": 4,
+          "spacing": 9
+        },
+        "signals": 219,
+        "buys": 72,
+        "sells": 58,
+        "per_day": 1.226415,
+        "costs_usd": 14.1777,
+        "mean_win": 1.717246,
+        "mean_loss": -0.930733,
+        "net_per_trade": -0.217815
+      }
+    },
+    "close_2R": {
+      "base": {
+        "days": 106,
+        "closed": 99,
+        "wins": 35,
+        "net_usd": -7.2505,
+        "balance": 992.7495,
+        "active_days": 55,
+        "profit_factor_usd": 0.876309,
+        "equity_drawdown_pct": 1.592517,
+        "month_usd": {
+          "2026-02": 2.6012,
+          "2026-03": -7.7517,
+          "2026-04": 4.7332,
+          "2026-05": -2.1702,
+          "2026-06": -4.663
+        },
+        "max_stop_budget_pct": 0.09996866,
+        "exits": {
+          "target": 27,
+          "time": 15,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 2,
+          "obstacle": 11,
+          "spacing": 6
+        },
+        "signals": 140,
+        "buys": 57,
+        "sells": 42,
+        "per_day": 0.933962,
+        "costs_usd": 9.1287,
+        "mean_win": 1.46764,
+        "mean_loss": -0.915905,
+        "net_per_trade": -0.073237
+      },
+      "stress": {
+        "days": 106,
+        "closed": 99,
+        "wins": 35,
+        "net_usd": -11.2998,
+        "balance": 988.7002,
+        "active_days": 55,
+        "profit_factor_usd": 0.805944,
+        "equity_drawdown_pct": 1.893375,
+        "month_usd": {
+          "2026-02": 2.1351,
+          "2026-03": -7.9213,
+          "2026-04": 3.4536,
+          "2026-05": -3.5351,
+          "2026-06": -5.4321
+        },
+        "max_stop_budget_pct": 0.09998851,
+        "exits": {
+          "target": 27,
+          "time": 15,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 2,
+          "obstacle": 11,
+          "spacing": 6
+        },
+        "signals": 140,
+        "buys": 57,
+        "sells": 42,
+        "per_day": 0.933962,
+        "costs_usd": 13.2772,
+        "mean_win": 1.340851,
+        "mean_loss": -0.909837,
+        "net_per_trade": -0.114139
+      },
+      "wide": {
+        "days": 106,
+        "closed": 94,
+        "wins": 31,
+        "net_usd": -12.4399,
+        "balance": 987.5601,
+        "active_days": 53,
+        "profit_factor_usd": 0.786442,
+        "equity_drawdown_pct": 2.039961,
+        "month_usd": {
+          "2026-02": 1.8861,
+          "2026-03": -7.9344,
+          "2026-04": 3.0243,
+          "2026-05": -4.8135,
+          "2026-06": -4.6024
+        },
+        "max_stop_budget_pct": 0.09992966,
+        "exits": {
+          "target": 24,
+          "time": 12,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 9,
+          "obstacle": 10,
+          "spacing": 5
+        },
+        "signals": 140,
+        "buys": 53,
+        "sells": 41,
+        "per_day": 0.886792,
+        "costs_usd": 9.6996,
+        "mean_win": 1.477765,
+        "mean_loss": -0.924613,
+        "net_per_trade": -0.132339
+      }
+    },
+    "close_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 99,
+        "wins": 33,
+        "net_usd": -5.4006,
+        "balance": 994.5994,
+        "active_days": 55,
+        "profit_factor_usd": 0.909546,
+        "equity_drawdown_pct": 1.616917,
+        "month_usd": {
+          "2026-02": 1.1309,
+          "2026-03": -7.8465,
+          "2026-04": 7.6241,
+          "2026-05": 0.0793,
+          "2026-06": -6.3884
+        },
+        "max_stop_budget_pct": 0.09991696,
+        "exits": {
+          "target": 22,
+          "time": 19,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 2,
+          "obstacle": 11,
+          "spacing": 6
+        },
+        "signals": 140,
+        "buys": 57,
+        "sells": 42,
+        "per_day": 0.933962,
+        "costs_usd": 9.1336,
+        "mean_win": 1.645594,
+        "mean_loss": -0.904624,
+        "net_per_trade": -0.054552
+      },
+      "stress": {
+        "days": 106,
+        "closed": 99,
+        "wins": 33,
+        "net_usd": -9.7496,
+        "balance": 990.2504,
+        "active_days": 55,
+        "profit_factor_usd": 0.836179,
+        "equity_drawdown_pct": 1.741094,
+        "month_usd": {
+          "2026-02": 0.6641,
+          "2026-03": -7.8891,
+          "2026-04": 6.1592,
+          "2026-05": -1.5127,
+          "2026-06": -7.1711
+        },
+        "max_stop_budget_pct": 0.09995137,
+        "exits": {
+          "target": 22,
+          "time": 19,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 2,
+          "obstacle": 11,
+          "spacing": 6
+        },
+        "signals": 140,
+        "buys": 57,
+        "sells": 42,
+        "per_day": 0.933962,
+        "costs_usd": 13.3076,
+        "mean_win": 1.508003,
+        "mean_loss": -0.901723,
+        "net_per_trade": -0.098481
+      },
+      "wide": {
+        "days": 106,
+        "closed": 94,
+        "wins": 29,
+        "net_usd": -12.0127,
+        "balance": 987.9873,
+        "active_days": 53,
+        "profit_factor_usd": 0.797913,
+        "equity_drawdown_pct": 1.972029,
+        "month_usd": {
+          "2026-02": 0.4144,
+          "2026-03": -7.9934,
+          "2026-04": 5.4785,
+          "2026-05": -3.4957,
+          "2026-06": -6.4165
+        },
+        "max_stop_budget_pct": 0.09998845,
+        "exits": {
+          "target": 19,
+          "time": 16,
+          "stop": 59
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 9,
+          "obstacle": 10,
+          "spacing": 5
+        },
+        "signals": 140,
+        "buys": 53,
+        "sells": 41,
+        "per_day": 0.886792,
+        "costs_usd": 9.7232,
+        "mean_win": 1.635538,
+        "mean_loss": -0.914512,
+        "net_per_trade": -0.127795
+      }
+    },
+    "close_3R": {
+      "base": {
+        "days": 106,
+        "closed": 99,
+        "wins": 31,
+        "net_usd": -6.0481,
+        "balance": 993.9519,
+        "active_days": 55,
+        "profit_factor_usd": 0.901985,
+        "equity_drawdown_pct": 1.604445,
+        "month_usd": {
+          "2026-02": 2.2606,
+          "2026-03": -6.8884,
+          "2026-04": 5.5968,
+          "2026-05": -1.5335,
+          "2026-06": -5.4836
+        },
+        "max_stop_budget_pct": 0.09996239,
+        "exits": {
+          "target": 19,
+          "time": 20,
+          "stop": 60
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 2,
+          "obstacle": 11,
+          "spacing": 6
+        },
+        "signals": 140,
+        "buys": 57,
+        "sells": 42,
+        "per_day": 0.933962,
+        "costs_usd": 9.1434,
+        "mean_win": 1.79541,
+        "mean_loss": -0.907438,
+        "net_per_trade": -0.061092
+      },
+      "stress": {
+        "days": 106,
+        "closed": 99,
+        "wins": 31,
+        "net_usd": -10.0913,
+        "balance": 989.9087,
+        "active_days": 55,
+        "profit_factor_usd": 0.835537,
+        "equity_drawdown_pct": 1.925073,
+        "month_usd": {
+          "2026-02": 1.7454,
+          "2026-03": -7.0081,
+          "2026-04": 4.3594,
+          "2026-05": -2.8968,
+          "2026-06": -6.2912
+        },
+        "max_stop_budget_pct": 0.09992376,
+        "exits": {
+          "target": 19,
+          "time": 20,
+          "stop": 60
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 2,
+          "obstacle": 11,
+          "spacing": 6
+        },
+        "signals": 140,
+        "buys": 57,
+        "sells": 42,
+        "per_day": 0.933962,
+        "costs_usd": 13.2924,
+        "mean_win": 1.6538,
+        "mean_loss": -0.90234,
+        "net_per_trade": -0.101932
+      },
+      "wide": {
+        "days": 106,
+        "closed": 94,
+        "wins": 28,
+        "net_usd": -12.7758,
+        "balance": 987.2242,
+        "active_days": 53,
+        "profit_factor_usd": 0.788263,
+        "equity_drawdown_pct": 2.175511,
+        "month_usd": {
+          "2026-02": 1.2635,
+          "2026-03": -9.0909,
+          "2026-04": 6.4722,
+          "2026-05": -5.9573,
+          "2026-06": -5.4633
+        },
+        "max_stop_budget_pct": 0.09990374,
+        "exits": {
+          "target": 15,
+          "time": 19,
+          "stop": 60
+        },
+        "skipped": {
+          "daily": 12,
+          "distance": 8,
+          "no_add": 2,
+          "spread": 9,
+          "obstacle": 10,
+          "spacing": 5
+        },
+        "signals": 140,
+        "buys": 53,
+        "sells": 41,
+        "per_day": 0.886792,
+        "costs_usd": 9.7114,
+        "mean_win": 1.69865,
+        "mean_loss": -0.914212,
+        "net_per_trade": -0.135913
+      }
+    },
+    "body_2R": {
+      "base": {
+        "days": 106,
+        "closed": 99,
+        "wins": 33,
+        "net_usd": -12.2875,
+        "balance": 987.7125,
+        "active_days": 53,
+        "profit_factor_usd": 0.800345,
+        "equity_drawdown_pct": 2.25756,
+        "month_usd": {
+          "2026-02": 2.787,
+          "2026-03": -5.1513,
+          "2026-04": -1.8986,
+          "2026-05": 1.0869,
+          "2026-06": -9.1115
+        },
+        "max_stop_budget_pct": 0.09993149,
+        "exits": {
+          "target": 26,
+          "time": 13,
+          "stop": 60
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "spacing": 3
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 44,
+        "per_day": 0.933962,
+        "costs_usd": 8.8494,
+        "mean_win": 1.492615,
+        "mean_loss": -0.932482,
+        "net_per_trade": -0.124116
+      },
+      "stress": {
+        "days": 106,
+        "closed": 99,
+        "wins": 33,
+        "net_usd": -16.3272,
+        "balance": 983.6728,
+        "active_days": 53,
+        "profit_factor_usd": 0.73412,
+        "equity_drawdown_pct": 2.528892,
+        "month_usd": {
+          "2026-02": 2.1916,
+          "2026-03": -5.9697,
+          "2026-04": -2.6015,
+          "2026-05": -0.3822,
+          "2026-06": -9.5654
+        },
+        "max_stop_budget_pct": 0.09997676,
+        "exits": {
+          "target": 26,
+          "time": 13,
+          "stop": 60
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "spacing": 3
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 44,
+        "per_day": 0.933962,
+        "costs_usd": 12.9428,
+        "mean_win": 1.366091,
+        "mean_loss": -0.930427,
+        "net_per_trade": -0.164921
+      },
+      "wide": {
+        "days": 106,
+        "closed": 96,
+        "wins": 29,
+        "net_usd": -20.1062,
+        "balance": 979.8938,
+        "active_days": 52,
+        "profit_factor_usd": 0.677846,
+        "equity_drawdown_pct": 2.864177,
+        "month_usd": {
+          "2026-02": 2.5884,
+          "2026-03": -6.9135,
+          "2026-04": -4.6784,
+          "2026-05": -2.0677,
+          "2026-06": -9.035
+        },
+        "max_stop_budget_pct": 0.09979029,
+        "exits": {
+          "target": 22,
+          "time": 12,
+          "stop": 62
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 6,
+          "obstacle": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 41,
+        "per_day": 0.90566,
+        "costs_usd": 9.7999,
+        "mean_win": 1.458814,
+        "mean_loss": -0.931519,
+        "net_per_trade": -0.20944
+      }
+    },
+    "body_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 99,
+        "wins": 32,
+        "net_usd": -8.6231,
+        "balance": 991.3769,
+        "active_days": 53,
+        "profit_factor_usd": 0.862029,
+        "equity_drawdown_pct": 1.847056,
+        "month_usd": {
+          "2026-02": 1.8007,
+          "2026-03": -4.1326,
+          "2026-04": -0.0812,
+          "2026-05": 3.29,
+          "2026-06": -9.5
+        },
+        "max_stop_budget_pct": 0.09990662,
+        "exits": {
+          "target": 22,
+          "time": 16,
+          "stop": 61
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "spacing": 3
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 44,
+        "per_day": 0.933962,
+        "costs_usd": 8.8543,
+        "mean_win": 1.683631,
+        "mean_loss": -0.932825,
+        "net_per_trade": -0.087102
+      },
+      "stress": {
+        "days": 106,
+        "closed": 99,
+        "wins": 32,
+        "net_usd": -13.1109,
+        "balance": 986.8891,
+        "active_days": 53,
+        "profit_factor_usd": 0.790259,
+        "equity_drawdown_pct": 2.143184,
+        "month_usd": {
+          "2026-02": 1.0848,
+          "2026-03": -5.0892,
+          "2026-04": -0.896,
+          "2026-05": 1.7443,
+          "2026-06": -9.9548
+        },
+        "max_stop_budget_pct": 0.09997767,
+        "exits": {
+          "target": 22,
+          "time": 16,
+          "stop": 61
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "spacing": 3
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 44,
+        "per_day": 0.933962,
+        "costs_usd": 12.958,
+        "mean_win": 1.543722,
+        "mean_loss": -0.932985,
+        "net_per_trade": -0.132433
+      },
+      "wide": {
+        "days": 106,
+        "closed": 96,
+        "wins": 28,
+        "net_usd": -17.9759,
+        "balance": 982.0241,
+        "active_days": 52,
+        "profit_factor_usd": 0.716527,
+        "equity_drawdown_pct": 2.651136,
+        "month_usd": {
+          "2026-02": 1.5568,
+          "2026-03": -6.4689,
+          "2026-04": -3.3294,
+          "2026-05": -0.2579,
+          "2026-06": -9.4765
+        },
+        "max_stop_budget_pct": 0.09987451,
+        "exits": {
+          "target": 18,
+          "time": 15,
+          "stop": 63
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 6,
+          "obstacle": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 41,
+        "per_day": 0.90566,
+        "costs_usd": 9.8058,
+        "mean_win": 1.622757,
+        "mean_loss": -0.932546,
+        "net_per_trade": -0.187249
+      }
+    },
+    "body_3R": {
+      "base": {
+        "days": 106,
+        "closed": 99,
+        "wins": 30,
+        "net_usd": -9.5892,
+        "balance": 990.4108,
+        "active_days": 53,
+        "profit_factor_usd": 0.851646,
+        "equity_drawdown_pct": 2.224287,
+        "month_usd": {
+          "2026-02": 3.4154,
+          "2026-03": -2.4427,
+          "2026-04": -2.2037,
+          "2026-05": 0.6962,
+          "2026-06": -9.0544
+        },
+        "max_stop_budget_pct": 0.09994902,
+        "exits": {
+          "target": 19,
+          "time": 17,
+          "stop": 63
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "spacing": 3
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 44,
+        "per_day": 0.933962,
+        "costs_usd": 8.8739,
+        "mean_win": 1.83493,
+        "mean_loss": -0.93677,
+        "net_per_trade": -0.096861
+      },
+      "stress": {
+        "days": 106,
+        "closed": 99,
+        "wins": 30,
+        "net_usd": -13.8345,
+        "balance": 986.1655,
+        "active_days": 53,
+        "profit_factor_usd": 0.785793,
+        "equity_drawdown_pct": 2.489305,
+        "month_usd": {
+          "2026-02": 2.6026,
+          "2026-03": -3.4687,
+          "2026-04": -2.773,
+          "2026-05": -0.6862,
+          "2026-06": -9.5092
+        },
+        "max_stop_budget_pct": 0.0999015,
+        "exits": {
+          "target": 19,
+          "time": 17,
+          "stop": 63
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "spacing": 3
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 44,
+        "per_day": 0.933962,
+        "costs_usd": 12.9656,
+        "mean_win": 1.691673,
+        "mean_loss": -0.93601,
+        "net_per_trade": -0.139742
+      },
+      "wide": {
+        "days": 106,
+        "closed": 96,
+        "wins": 27,
+        "net_usd": -19.0186,
+        "balance": 980.9814,
+        "active_days": 52,
+        "profit_factor_usd": 0.704673,
+        "equity_drawdown_pct": 2.881942,
+        "month_usd": {
+          "2026-02": 2.8469,
+          "2026-03": -7.0605,
+          "2026-04": -2.3831,
+          "2026-05": -3.395,
+          "2026-06": -9.0269
+        },
+        "max_stop_budget_pct": 0.09974616,
+        "exits": {
+          "target": 14,
+          "time": 18,
+          "stop": 64
+        },
+        "skipped": {
+          "daily": 17,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 6,
+          "obstacle": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 55,
+        "sells": 41,
+        "per_day": 0.90566,
+        "costs_usd": 9.8058,
+        "mean_win": 1.680737,
+        "mean_loss": -0.933312,
+        "net_per_trade": -0.19811
+      }
+    },
+    "room_2R": {
+      "base": {
+        "days": 106,
+        "closed": 131,
+        "wins": 44,
+        "net_usd": -13.1927,
+        "balance": 986.8073,
+        "active_days": 54,
+        "profit_factor_usd": 0.838326,
+        "equity_drawdown_pct": 2.409085,
+        "month_usd": {
+          "2026-02": 2.4233,
+          "2026-03": -6.0821,
+          "2026-04": 4.6719,
+          "2026-05": -5.1126,
+          "2026-06": -9.0932
+        },
+        "max_stop_budget_pct": 0.09997568,
+        "exits": {
+          "target": 36,
+          "time": 14,
+          "stop": 81
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 18,
+          "distance": 15,
+          "no_add": 3,
+          "spread": 3,
+          "room": 15,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 73,
+        "sells": 58,
+        "per_day": 1.235849,
+        "costs_usd": 12.5881,
+        "mean_win": 1.554723,
+        "mean_loss": -0.937937,
+        "net_per_trade": -0.100708
+      },
+      "stress": {
+        "days": 106,
+        "closed": 131,
+        "wins": 44,
+        "net_usd": -18.8042,
+        "balance": 981.1958,
+        "active_days": 54,
+        "profit_factor_usd": 0.767938,
+        "equity_drawdown_pct": 2.910759,
+        "month_usd": {
+          "2026-02": 1.7635,
+          "2026-03": -6.8483,
+          "2026-04": 2.9256,
+          "2026-05": -6.5316,
+          "2026-06": -10.1134
+        },
+        "max_stop_budget_pct": 0.09998966,
+        "exits": {
+          "target": 36,
+          "time": 14,
+          "stop": 81
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 18,
+          "distance": 15,
+          "no_add": 3,
+          "spread": 3,
+          "room": 15,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 73,
+        "sells": 58,
+        "per_day": 1.235849,
+        "costs_usd": 18.24,
+        "mean_win": 1.414243,
+        "mean_loss": -0.93139,
+        "net_per_trade": -0.143544
+      },
+      "wide": {
+        "days": 106,
+        "closed": 124,
+        "wins": 36,
+        "net_usd": -26.5621,
+        "balance": 973.4379,
+        "active_days": 53,
+        "profit_factor_usd": 0.678364,
+        "equity_drawdown_pct": 3.601951,
+        "month_usd": {
+          "2026-02": 1.5447,
+          "2026-03": -10.4201,
+          "2026-04": 2.9026,
+          "2026-05": -8.5004,
+          "2026-06": -12.0889
+        },
+        "max_stop_budget_pct": 0.09983833,
+        "exits": {
+          "target": 29,
+          "time": 11,
+          "stop": 84
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 16,
+          "distance": 15,
+          "spread": 15,
+          "no_add": 3,
+          "room": 12,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 70,
+        "sells": 54,
+        "per_day": 1.169811,
+        "costs_usd": 13.2986,
+        "mean_win": 1.556175,
+        "mean_loss": -0.938459,
+        "net_per_trade": -0.21421
+      }
+    },
+    "room_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 131,
+        "wins": 41,
+        "net_usd": -12.6571,
+        "balance": 987.3429,
+        "active_days": 54,
+        "profit_factor_usd": 0.848572,
+        "equity_drawdown_pct": 2.269457,
+        "month_usd": {
+          "2026-02": 1.9074,
+          "2026-03": -9.7021,
+          "2026-04": 8.382,
+          "2026-05": -2.4194,
+          "2026-06": -10.825
+        },
+        "max_stop_budget_pct": 0.0999286,
+        "exits": {
+          "target": 29,
+          "time": 19,
+          "stop": 83
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 18,
+          "distance": 15,
+          "no_add": 3,
+          "spread": 3,
+          "room": 15,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 73,
+        "sells": 58,
+        "per_day": 1.235849,
+        "costs_usd": 12.5832,
+        "mean_win": 1.729941,
+        "mean_loss": -0.928719,
+        "net_per_trade": -0.096619
+      },
+      "stress": {
+        "days": 106,
+        "closed": 130,
+        "wins": 40,
+        "net_usd": -17.6367,
+        "balance": 982.3633,
+        "active_days": 54,
+        "profit_factor_usd": 0.785543,
+        "equity_drawdown_pct": 2.70515,
+        "month_usd": {
+          "2026-02": 1.1271,
+          "2026-03": -9.4823,
+          "2026-04": 6.4698,
+          "2026-05": -3.9889,
+          "2026-06": -11.7624
+        },
+        "max_stop_budget_pct": 0.09998515,
+        "exits": {
+          "target": 29,
+          "time": 19,
+          "stop": 82
+        },
+        "skipped": {
+          "daily": 29,
+          "obstacle": 18,
+          "distance": 15,
+          "no_add": 3,
+          "spread": 3,
+          "room": 15,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 73,
+        "sells": 57,
+        "per_day": 1.226415,
+        "costs_usd": 18.1336,
+        "mean_win": 1.615055,
+        "mean_loss": -0.913766,
+        "net_per_trade": -0.135667
+      },
+      "wide": {
+        "days": 106,
+        "closed": 124,
+        "wins": 34,
+        "net_usd": -25.8116,
+        "balance": 974.1884,
+        "active_days": 53,
+        "profit_factor_usd": 0.692018,
+        "equity_drawdown_pct": 3.472673,
+        "month_usd": {
+          "2026-02": 0.987,
+          "2026-03": -11.8453,
+          "2026-04": 6.2076,
+          "2026-05": -6.7197,
+          "2026-06": -14.4412
+        },
+        "max_stop_budget_pct": 0.09993131,
+        "exits": {
+          "target": 23,
+          "time": 16,
+          "stop": 85
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 16,
+          "distance": 15,
+          "spread": 15,
+          "no_add": 3,
+          "room": 12,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 70,
+        "sells": 54,
+        "per_day": 1.169811,
+        "costs_usd": 13.3281,
+        "mean_win": 1.705803,
+        "mean_loss": -0.93121,
+        "net_per_trade": -0.208158
+      }
+    },
+    "room_3R": {
+      "base": {
+        "days": 106,
+        "closed": 131,
+        "wins": 38,
+        "net_usd": -14.4695,
+        "balance": 985.5305,
+        "active_days": 54,
+        "profit_factor_usd": 0.832894,
+        "equity_drawdown_pct": 2.629929,
+        "month_usd": {
+          "2026-02": 3.9932,
+          "2026-03": -7.5043,
+          "2026-04": 4.5278,
+          "2026-05": -5.1848,
+          "2026-06": -10.3014
+        },
+        "max_stop_budget_pct": 0.09999605,
+        "exits": {
+          "target": 23,
+          "time": 22,
+          "stop": 86
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 18,
+          "distance": 15,
+          "no_add": 3,
+          "spread": 3,
+          "room": 15,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 73,
+        "sells": 58,
+        "per_day": 1.235849,
+        "costs_usd": 12.593,
+        "mean_win": 1.897871,
+        "mean_loss": -0.93106,
+        "net_per_trade": -0.110454
+      },
+      "stress": {
+        "days": 106,
+        "closed": 130,
+        "wins": 37,
+        "net_usd": -19.4413,
+        "balance": 980.5587,
+        "active_days": 54,
+        "profit_factor_usd": 0.772364,
+        "equity_drawdown_pct": 3.042217,
+        "month_usd": {
+          "2026-02": 3.116,
+          "2026-03": -7.5359,
+          "2026-04": 2.8948,
+          "2026-05": -6.6694,
+          "2026-06": -11.2468
+        },
+        "max_stop_budget_pct": 0.09997077,
+        "exits": {
+          "target": 23,
+          "time": 22,
+          "stop": 85
+        },
+        "skipped": {
+          "daily": 29,
+          "obstacle": 18,
+          "distance": 15,
+          "no_add": 3,
+          "spread": 3,
+          "room": 15,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 73,
+        "sells": 57,
+        "per_day": 1.226415,
+        "costs_usd": 18.1488,
+        "mean_win": 1.782805,
+        "mean_loss": -0.918334,
+        "net_per_trade": -0.149548
+      },
+      "wide": {
+        "days": 106,
+        "closed": 124,
+        "wins": 32,
+        "net_usd": -28.4096,
+        "balance": 971.5904,
+        "active_days": 53,
+        "profit_factor_usd": 0.668627,
+        "equity_drawdown_pct": 3.888373,
+        "month_usd": {
+          "2026-02": 2.7517,
+          "2026-03": -12.1377,
+          "2026-04": 5.4211,
+          "2026-05": -10.5437,
+          "2026-06": -13.901
+        },
+        "max_stop_budget_pct": 0.09996712,
+        "exits": {
+          "target": 16,
+          "time": 21,
+          "stop": 87
+        },
+        "skipped": {
+          "daily": 28,
+          "obstacle": 16,
+          "distance": 15,
+          "spread": 15,
+          "no_add": 3,
+          "room": 12,
+          "spacing": 6
+        },
+        "signals": 219,
+        "buys": 70,
+        "sells": 54,
+        "per_day": 1.169811,
+        "costs_usd": 13.3163,
+        "mean_win": 1.791359,
+        "mean_loss": -0.931882,
+        "net_per_trade": -0.22911
+      }
+    },
+    "close+body_2R": {
+      "base": {
+        "days": 106,
+        "closed": 81,
+        "wins": 28,
+        "net_usd": -7.5957,
+        "balance": 992.4043,
+        "active_days": 50,
+        "profit_factor_usd": 0.843147,
+        "equity_drawdown_pct": 1.665932,
+        "month_usd": {
+          "2026-02": 4.0187,
+          "2026-03": -8.4534,
+          "2026-04": 2.2761,
+          "2026-05": -1.1686,
+          "2026-06": -4.2685
+        },
+        "max_stop_budget_pct": 0.0999148,
+        "exits": {
+          "target": 21,
+          "time": 13,
+          "stop": 47
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 47,
+        "sells": 34,
+        "per_day": 0.764151,
+        "costs_usd": 6.8502,
+        "mean_win": 1.458207,
+        "mean_loss": -0.913689,
+        "net_per_trade": -0.093774
+      },
+      "stress": {
+        "days": 106,
+        "closed": 81,
+        "wins": 28,
+        "net_usd": -10.8828,
+        "balance": 989.1172,
+        "active_days": 50,
+        "profit_factor_usd": 0.775273,
+        "equity_drawdown_pct": 1.897133,
+        "month_usd": {
+          "2026-02": 3.4668,
+          "2026-03": -8.7593,
+          "2026-04": 1.2958,
+          "2026-05": -2.1666,
+          "2026-06": -4.7195
+        },
+        "max_stop_budget_pct": 0.09993757,
+        "exits": {
+          "target": 21,
+          "time": 13,
+          "stop": 47
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 47,
+        "sells": 34,
+        "per_day": 0.764151,
+        "costs_usd": 10.0472,
+        "mean_win": 1.340857,
+        "mean_loss": -0.913713,
+        "net_per_trade": -0.134356
+      },
+      "wide": {
+        "days": 106,
+        "closed": 79,
+        "wins": 26,
+        "net_usd": -11.3055,
+        "balance": 988.6945,
+        "active_days": 49,
+        "profit_factor_usd": 0.766708,
+        "equity_drawdown_pct": 2.033412,
+        "month_usd": {
+          "2026-02": 3.9896,
+          "2026-03": -8.6401,
+          "2026-04": 0.3578,
+          "2026-05": -2.8299,
+          "2026-06": -4.1829
+        },
+        "max_stop_budget_pct": 0.0999177,
+        "exits": {
+          "target": 19,
+          "time": 12,
+          "stop": 48
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 4,
+          "obstacle": 7,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 46,
+        "sells": 33,
+        "per_day": 0.745283,
+        "costs_usd": 7.729,
+        "mean_win": 1.429046,
+        "mean_loss": -0.914353,
+        "net_per_trade": -0.143108
+      }
+    },
+    "close+body_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 81,
+        "wins": 27,
+        "net_usd": -6.0026,
+        "balance": 993.9974,
+        "active_days": 50,
+        "profit_factor_usd": 0.878556,
+        "equity_drawdown_pct": 1.642308,
+        "month_usd": {
+          "2026-02": 2.4387,
+          "2026-03": -8.9717,
+          "2026-04": 4.5576,
+          "2026-05": 0.6298,
+          "2026-06": -4.657
+        },
+        "max_stop_budget_pct": 0.0998218,
+        "exits": {
+          "target": 17,
+          "time": 16,
+          "stop": 48
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 47,
+        "sells": 34,
+        "per_day": 0.764151,
+        "costs_usd": 6.8453,
+        "mean_win": 1.608304,
+        "mean_loss": -0.915311,
+        "net_per_trade": -0.074106
+      },
+      "stress": {
+        "days": 106,
+        "closed": 81,
+        "wins": 27,
+        "net_usd": -9.3049,
+        "balance": 990.6951,
+        "active_days": 50,
+        "profit_factor_usd": 0.811868,
+        "equity_drawdown_pct": 1.75105,
+        "month_usd": {
+          "2026-02": 1.9958,
+          "2026-03": -9.1506,
+          "2026-04": 3.4212,
+          "2026-05": -0.4601,
+          "2026-06": -5.1112
+        },
+        "max_stop_budget_pct": 0.09993803,
+        "exits": {
+          "target": 17,
+          "time": 16,
+          "stop": 48
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 47,
+        "sells": 34,
+        "per_day": 0.764151,
+        "costs_usd": 10.0548,
+        "mean_win": 1.487207,
+        "mean_loss": -0.915917,
+        "net_per_trade": -0.114875
+      },
+      "wide": {
+        "days": 106,
+        "closed": 79,
+        "wins": 25,
+        "net_usd": -10.6526,
+        "balance": 989.3474,
+        "active_days": 49,
+        "profit_factor_usd": 0.784631,
+        "equity_drawdown_pct": 1.96281,
+        "month_usd": {
+          "2026-02": 2.4082,
+          "2026-03": -9.1251,
+          "2026-04": 2.1588,
+          "2026-05": -1.4701,
+          "2026-06": -4.6244
+        },
+        "max_stop_budget_pct": 0.09978977,
+        "exits": {
+          "target": 15,
+          "time": 15,
+          "stop": 49
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 4,
+          "obstacle": 7,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 46,
+        "sells": 33,
+        "per_day": 0.745283,
+        "costs_usd": 7.729,
+        "mean_win": 1.552376,
+        "mean_loss": -0.915963,
+        "net_per_trade": -0.134843
+      }
+    },
+    "close+body_3R": {
+      "base": {
+        "days": 106,
+        "closed": 81,
+        "wins": 25,
+        "net_usd": -8.4106,
+        "balance": 991.5894,
+        "active_days": 50,
+        "profit_factor_usd": 0.836335,
+        "equity_drawdown_pct": 1.900117,
+        "month_usd": {
+          "2026-02": 3.5684,
+          "2026-03": -8.4376,
+          "2026-04": 2.1087,
+          "2026-05": -1.4387,
+          "2026-06": -4.2114
+        },
+        "max_stop_budget_pct": 0.09998668,
+        "exits": {
+          "target": 14,
+          "time": 17,
+          "stop": 50
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 47,
+        "sells": 34,
+        "per_day": 0.764151,
+        "costs_usd": 6.8502,
+        "mean_win": 1.719136,
+        "mean_loss": -0.917661,
+        "net_per_trade": -0.103835
+      },
+      "stress": {
+        "days": 106,
+        "closed": 81,
+        "wins": 25,
+        "net_usd": -11.4444,
+        "balance": 988.5556,
+        "active_days": 50,
+        "profit_factor_usd": 0.777243,
+        "equity_drawdown_pct": 2.113628,
+        "month_usd": {
+          "2026-02": 3.0771,
+          "2026-03": -8.6936,
+          "2026-04": 1.2155,
+          "2026-05": -2.4249,
+          "2026-06": -4.6185
+        },
+        "max_stop_budget_pct": 0.09995496,
+        "exits": {
+          "target": 14,
+          "time": 17,
+          "stop": 50
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 47,
+        "sells": 34,
+        "per_day": 0.764151,
+        "costs_usd": 10.0396,
+        "mean_win": 1.597272,
+        "mean_loss": -0.917432,
+        "net_per_trade": -0.141289
+      },
+      "wide": {
+        "days": 106,
+        "closed": 79,
+        "wins": 24,
+        "net_usd": -12.8547,
+        "balance": 987.1453,
+        "active_days": 49,
+        "profit_factor_usd": 0.745186,
+        "equity_drawdown_pct": 2.309034,
+        "month_usd": {
+          "2026-02": 3.2573,
+          "2026-03": -10.6491,
+          "2026-04": 2.6891,
+          "2026-05": -3.9772,
+          "2026-06": -4.1748
+        },
+        "max_stop_budget_pct": 0.09998713,
+        "exits": {
+          "target": 11,
+          "time": 18,
+          "stop": 50
+        },
+        "skipped": {
+          "daily": 8,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 4,
+          "obstacle": 7,
+          "spacing": 1
+        },
+        "signals": 107,
+        "buys": 46,
+        "sells": 33,
+        "per_day": 0.745283,
+        "costs_usd": 7.729,
+        "mean_win": 1.566362,
+        "mean_loss": -0.917225,
+        "net_per_trade": -0.162718
+      }
+    },
+    "close+room_2R": {
+      "base": {
+        "days": 106,
+        "closed": 93,
+        "wins": 33,
+        "net_usd": -5.4534,
+        "balance": 994.5466,
+        "active_days": 52,
+        "profit_factor_usd": 0.900619,
+        "equity_drawdown_pct": 1.345866,
+        "month_usd": {
+          "2026-02": 2.6012,
+          "2026-03": -7.7517,
+          "2026-04": 6.5275,
+          "2026-05": -1.1078,
+          "2026-06": -5.7226
+        },
+        "max_stop_budget_pct": 0.09996866,
+        "exits": {
+          "target": 25,
+          "time": 14,
+          "stop": 54
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 3,
+          "obstacle": 12,
+          "spacing": 3,
+          "room": 10
+        },
+        "signals": 140,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 8.379,
+        "mean_win": 1.497588,
+        "mean_loss": -0.914563,
+        "net_per_trade": -0.058639
+      },
+      "stress": {
+        "days": 106,
+        "closed": 93,
+        "wins": 33,
+        "net_usd": -9.3256,
+        "balance": 990.6744,
+        "active_days": 52,
+        "profit_factor_usd": 0.829011,
+        "equity_drawdown_pct": 1.599671,
+        "month_usd": {
+          "2026-02": 2.1351,
+          "2026-03": -7.9213,
+          "2026-04": 5.3401,
+          "2026-05": -2.4283,
+          "2026-06": -6.4512
+        },
+        "max_stop_budget_pct": 0.09998851,
+        "exits": {
+          "target": 25,
+          "time": 14,
+          "stop": 54
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 3,
+          "obstacle": 12,
+          "spacing": 3,
+          "room": 10
+        },
+        "signals": 140,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 12.198,
+        "mean_win": 1.370112,
+        "mean_loss": -0.908988,
+        "net_per_trade": -0.100275
+      },
+      "wide": {
+        "days": 106,
+        "closed": 89,
+        "wins": 29,
+        "net_usd": -11.5695,
+        "balance": 988.4305,
+        "active_days": 50,
+        "profit_factor_usd": 0.791392,
+        "equity_drawdown_pct": 1.847947,
+        "month_usd": {
+          "2026-02": 1.8861,
+          "2026-03": -7.9344,
+          "2026-04": 4.8487,
+          "2026-05": -4.7532,
+          "2026-06": -5.6167
+        },
+        "max_stop_budget_pct": 0.09989136,
+        "exits": {
+          "target": 22,
+          "time": 11,
+          "stop": 56
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 9,
+          "obstacle": 11,
+          "spacing": 3,
+          "room": 9
+        },
+        "signals": 140,
+        "buys": 51,
+        "sells": 38,
+        "per_day": 0.839623,
+        "costs_usd": 9.0388,
+        "mean_win": 1.513479,
+        "mean_loss": -0.92434,
+        "net_per_trade": -0.129994
+      }
+    },
+    "close+room_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 93,
+        "wins": 31,
+        "net_usd": -3.2416,
+        "balance": 996.7584,
+        "active_days": 52,
+        "profit_factor_usd": 0.942111,
+        "equity_drawdown_pct": 1.616917,
+        "month_usd": {
+          "2026-02": 1.1309,
+          "2026-03": -7.8465,
+          "2026-04": 9.4184,
+          "2026-05": 1.6019,
+          "2026-06": -7.5463
+        },
+        "max_stop_budget_pct": 0.09991696,
+        "exits": {
+          "target": 20,
+          "time": 18,
+          "stop": 55
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 3,
+          "obstacle": 12,
+          "spacing": 3,
+          "room": 10
+        },
+        "signals": 140,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 8.3839,
+        "mean_win": 1.701777,
+        "mean_loss": -0.903173,
+        "net_per_trade": -0.034856
+      },
+      "stress": {
+        "days": 106,
+        "closed": 93,
+        "wins": 31,
+        "net_usd": -7.1885,
+        "balance": 992.8115,
+        "active_days": 52,
+        "profit_factor_usd": 0.870863,
+        "equity_drawdown_pct": 1.607873,
+        "month_usd": {
+          "2026-02": 0.6641,
+          "2026-03": -7.8891,
+          "2026-04": 8.0457,
+          "2026-05": 0.1339,
+          "2026-06": -8.1431
+        },
+        "max_stop_budget_pct": 0.09995899,
+        "exits": {
+          "target": 20,
+          "time": 18,
+          "stop": 55
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 3,
+          "obstacle": 12,
+          "spacing": 3,
+          "room": 10
+        },
+        "signals": 140,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 12.2132,
+        "mean_win": 1.563784,
+        "mean_loss": -0.897835,
+        "net_per_trade": -0.077296
+      },
+      "wide": {
+        "days": 106,
+        "closed": 89,
+        "wins": 27,
+        "net_usd": -10.8136,
+        "balance": 989.1864,
+        "active_days": 50,
+        "profit_factor_usd": 0.809412,
+        "equity_drawdown_pct": 1.747499,
+        "month_usd": {
+          "2026-02": 0.4144,
+          "2026-03": -7.9934,
+          "2026-04": 7.3029,
+          "2026-05": -2.9804,
+          "2026-06": -7.5571
+        },
+        "max_stop_budget_pct": 0.09998845,
+        "exits": {
+          "target": 17,
+          "time": 15,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 9,
+          "obstacle": 11,
+          "spacing": 3,
+          "room": 9
+        },
+        "signals": 140,
+        "buys": 51,
+        "sells": 38,
+        "per_day": 0.839623,
+        "costs_usd": 9.0742,
+        "mean_win": 1.700907,
+        "mean_loss": -0.915131,
+        "net_per_trade": -0.121501
+      }
+    },
+    "close+room_3R": {
+      "base": {
+        "days": 106,
+        "closed": 93,
+        "wins": 29,
+        "net_usd": -3.9425,
+        "balance": 996.0575,
+        "active_days": 52,
+        "profit_factor_usd": 0.931936,
+        "equity_drawdown_pct": 1.519865,
+        "month_usd": {
+          "2026-02": 2.2606,
+          "2026-03": -6.8884,
+          "2026-04": 7.4295,
+          "2026-05": -0.1383,
+          "2026-06": -6.6059
+        },
+        "max_stop_budget_pct": 0.09996239,
+        "exits": {
+          "target": 16,
+          "time": 20,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 3,
+          "obstacle": 12,
+          "spacing": 3,
+          "room": 10
+        },
+        "signals": 140,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 8.3839,
+        "mean_win": 1.861407,
+        "mean_loss": -0.905052,
+        "net_per_trade": -0.042392
+      },
+      "stress": {
+        "days": 106,
+        "closed": 93,
+        "wins": 29,
+        "net_usd": -7.7533,
+        "balance": 992.2467,
+        "active_days": 52,
+        "profit_factor_usd": 0.865463,
+        "equity_drawdown_pct": 1.59586,
+        "month_usd": {
+          "2026-02": 1.7454,
+          "2026-03": -7.0081,
+          "2026-04": 6.2459,
+          "2026-05": -1.4654,
+          "2026-06": -7.2711
+        },
+        "max_stop_budget_pct": 0.09994273,
+        "exits": {
+          "target": 16,
+          "time": 20,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 3,
+          "obstacle": 12,
+          "spacing": 3,
+          "room": 10
+        },
+        "signals": 140,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 12.2132,
+        "mean_win": 1.719872,
+        "mean_loss": -0.900462,
+        "net_per_trade": -0.083369
+      },
+      "wide": {
+        "days": 106,
+        "closed": 89,
+        "wins": 26,
+        "net_usd": -11.7909,
+        "balance": 988.2091,
+        "active_days": 50,
+        "profit_factor_usd": 0.795428,
+        "equity_drawdown_pct": 1.972483,
+        "month_usd": {
+          "2026-02": 1.2635,
+          "2026-03": -9.0909,
+          "2026-04": 8.2966,
+          "2026-05": -5.652,
+          "2026-06": -6.6081
+        },
+        "max_stop_budget_pct": 0.0999618,
+        "exits": {
+          "target": 12,
+          "time": 19,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 9,
+          "distance": 9,
+          "no_add": 1,
+          "spread": 9,
+          "obstacle": 11,
+          "spacing": 3,
+          "room": 9
+        },
+        "signals": 140,
+        "buys": 51,
+        "sells": 38,
+        "per_day": 0.839623,
+        "costs_usd": 9.0624,
+        "mean_win": 1.763312,
+        "mean_loss": -0.914873,
+        "net_per_trade": -0.132482
+      }
+    },
+    "body+room_2R": {
+      "base": {
+        "days": 106,
+        "closed": 93,
+        "wins": 31,
+        "net_usd": -10.2762,
+        "balance": 989.7238,
+        "active_days": 49,
+        "profit_factor_usd": 0.822279,
+        "equity_drawdown_pct": 1.946201,
+        "month_usd": {
+          "2026-02": 2.787,
+          "2026-03": -5.1124,
+          "2026-04": 2.5415,
+          "2026-05": -0.2585,
+          "2026-06": -10.2338
+        },
+        "max_stop_budget_pct": 0.09993668,
+        "exits": {
+          "target": 24,
+          "time": 12,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "room": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 8.0654,
+        "mean_win": 1.533735,
+        "mean_loss": -0.932613,
+        "net_per_trade": -0.110497
+      },
+      "stress": {
+        "days": 106,
+        "closed": 93,
+        "wins": 31,
+        "net_usd": -14.0104,
+        "balance": 985.9896,
+        "active_days": 49,
+        "profit_factor_usd": 0.756847,
+        "equity_drawdown_pct": 2.201766,
+        "month_usd": {
+          "2026-02": 2.1916,
+          "2026-03": -5.9559,
+          "2026-04": 1.7455,
+          "2026-05": -1.4094,
+          "2026-06": -10.5822
+        },
+        "max_stop_budget_pct": 0.09981074,
+        "exits": {
+          "target": 24,
+          "time": 12,
+          "stop": 57
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "room": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 11.7952,
+        "mean_win": 1.406752,
+        "mean_loss": -0.92935,
+        "net_per_trade": -0.150649
+      },
+      "wide": {
+        "days": 106,
+        "closed": 90,
+        "wins": 28,
+        "net_usd": -15.5854,
+        "balance": 984.4146,
+        "active_days": 48,
+        "profit_factor_usd": 0.729553,
+        "equity_drawdown_pct": 2.309102,
+        "month_usd": {
+          "2026-02": 2.5884,
+          "2026-03": -6.8876,
+          "2026-04": 0.7912,
+          "2026-05": -1.9868,
+          "2026-06": -10.0906
+        },
+        "max_stop_budget_pct": 0.09972201,
+        "exits": {
+          "target": 21,
+          "time": 11,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 6,
+          "obstacle": 10,
+          "room": 9,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 53,
+        "sells": 37,
+        "per_day": 0.849057,
+        "costs_usd": 8.9326,
+        "mean_win": 1.501529,
+        "mean_loss": -0.929487,
+        "net_per_trade": -0.173171
+      }
+    },
+    "body+room_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 93,
+        "wins": 30,
+        "net_usd": -5.5879,
+        "balance": 994.4121,
+        "active_days": 49,
+        "profit_factor_usd": 0.904858,
+        "equity_drawdown_pct": 1.703331,
+        "month_usd": {
+          "2026-02": 1.8007,
+          "2026-03": -4.0937,
+          "2026-04": 4.8017,
+          "2026-05": 2.463,
+          "2026-06": -10.5596
+        },
+        "max_stop_budget_pct": 0.09991809,
+        "exits": {
+          "target": 20,
+          "time": 15,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "room": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 8.0703,
+        "mean_win": 1.771477,
+        "mean_loss": -0.932257,
+        "net_per_trade": -0.060085
+      },
+      "stress": {
+        "days": 106,
+        "closed": 93,
+        "wins": 30,
+        "net_usd": -9.9149,
+        "balance": 990.0851,
+        "active_days": 49,
+        "profit_factor_usd": 0.831183,
+        "equity_drawdown_pct": 1.735229,
+        "month_usd": {
+          "2026-02": 1.0848,
+          "2026-03": -5.0754,
+          "2026-04": 3.861,
+          "2026-05": 1.1965,
+          "2026-06": -10.9818
+        },
+        "max_stop_budget_pct": 0.09997767,
+        "exits": {
+          "target": 20,
+          "time": 15,
+          "stop": 58
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "room": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 11.8256,
+        "mean_win": 1.627227,
+        "mean_loss": -0.932249,
+        "net_per_trade": -0.106612
+      },
+      "wide": {
+        "days": 106,
+        "closed": 90,
+        "wins": 27,
+        "net_usd": -12.5635,
+        "balance": 987.4365,
+        "active_days": 48,
+        "profit_factor_usd": 0.785887,
+        "equity_drawdown_pct": 2.007595,
+        "month_usd": {
+          "2026-02": 1.5568,
+          "2026-03": -6.443,
+          "2026-04": 2.583,
+          "2026-05": 0.278,
+          "2026-06": -10.5383
+        },
+        "max_stop_budget_pct": 0.09995242,
+        "exits": {
+          "target": 17,
+          "time": 14,
+          "stop": 59
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 6,
+          "obstacle": 10,
+          "room": 9,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 53,
+        "sells": 37,
+        "per_day": 0.849057,
+        "costs_usd": 8.9503,
+        "mean_win": 1.707907,
+        "mean_loss": -0.931381,
+        "net_per_trade": -0.139594
+      }
+    },
+    "body+room_3R": {
+      "base": {
+        "days": 106,
+        "closed": 93,
+        "wins": 27,
+        "net_usd": -9.9041,
+        "balance": 990.0959,
+        "active_days": 49,
+        "profit_factor_usd": 0.83981,
+        "equity_drawdown_pct": 2.144251,
+        "month_usd": {
+          "2026-02": 3.4154,
+          "2026-03": -2.4038,
+          "2026-04": -0.419,
+          "2026-05": -0.32,
+          "2026-06": -10.1767
+        },
+        "max_stop_budget_pct": 0.09994513,
+        "exits": {
+          "target": 15,
+          "time": 17,
+          "stop": 61
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "room": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 8.0801,
+        "mean_win": 1.923074,
+        "mean_loss": -0.936774,
+        "net_per_trade": -0.106496
+      },
+      "stress": {
+        "days": 106,
+        "closed": 93,
+        "wins": 27,
+        "net_usd": -13.6639,
+        "balance": 986.3361,
+        "active_days": 49,
+        "profit_factor_usd": 0.778703,
+        "equity_drawdown_pct": 2.375885,
+        "month_usd": {
+          "2026-02": 2.6026,
+          "2026-03": -3.4549,
+          "2026-04": -0.9242,
+          "2026-05": -1.4062,
+          "2026-06": -10.4812
+        },
+        "max_stop_budget_pct": 0.09989692,
+        "exits": {
+          "target": 15,
+          "time": 17,
+          "stop": 61
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 1,
+          "obstacle": 11,
+          "room": 10,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 54,
+        "sells": 39,
+        "per_day": 0.877358,
+        "costs_usd": 11.818,
+        "mean_win": 1.780767,
+        "mean_loss": -0.935524,
+        "net_per_trade": -0.146924
+      },
+      "wide": {
+        "days": 106,
+        "closed": 90,
+        "wins": 25,
+        "net_usd": -16.9096,
+        "balance": 983.0904,
+        "active_days": 48,
+        "profit_factor_usd": 0.720841,
+        "equity_drawdown_pct": 2.567343,
+        "month_usd": {
+          "2026-02": 2.8469,
+          "2026-03": -7.0346,
+          "2026-04": 0.4297,
+          "2026-05": -3.0691,
+          "2026-06": -10.0825
+        },
+        "max_stop_budget_pct": 0.09974616,
+        "exits": {
+          "target": 11,
+          "time": 18,
+          "stop": 61
+        },
+        "skipped": {
+          "daily": 14,
+          "distance": 12,
+          "no_add": 2,
+          "spread": 6,
+          "obstacle": 10,
+          "room": 9,
+          "spacing": 2
+        },
+        "signals": 145,
+        "buys": 53,
+        "sells": 37,
+        "per_day": 0.849057,
+        "costs_usd": 8.9385,
+        "mean_win": 1.746552,
+        "mean_loss": -0.931898,
+        "net_per_trade": -0.187884
+      }
+    },
+    "close+body+room_2R": {
+      "base": {
+        "days": 106,
+        "closed": 75,
+        "wins": 26,
+        "net_usd": -5.7656,
+        "balance": 994.2344,
+        "active_days": 47,
+        "profit_factor_usd": 0.871008,
+        "equity_drawdown_pct": 1.396279,
+        "month_usd": {
+          "2026-02": 4.0187,
+          "2026-03": -8.4534,
+          "2026-04": 5.0179,
+          "2026-05": -1.0207,
+          "2026-06": -5.3281
+        },
+        "max_stop_budget_pct": 0.09997496,
+        "exits": {
+          "target": 19,
+          "time": 12,
+          "stop": 44
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 45,
+        "sells": 30,
+        "per_day": 0.707547,
+        "costs_usd": 6.2132,
+        "mean_win": 1.497373,
+        "mean_loss": -0.91219,
+        "net_per_trade": -0.076875
+      },
+      "stress": {
+        "days": 106,
+        "closed": 75,
+        "wins": 26,
+        "net_usd": -8.889,
+        "balance": 991.111,
+        "active_days": 47,
+        "profit_factor_usd": 0.800973,
+        "equity_drawdown_pct": 1.601863,
+        "month_usd": {
+          "2026-02": 3.4668,
+          "2026-03": -8.7593,
+          "2026-04": 4.1378,
+          "2026-05": -1.9878,
+          "2026-06": -5.7465
+        },
+        "max_stop_budget_pct": 0.09989484,
+        "exits": {
+          "target": 19,
+          "time": 12,
+          "stop": 44
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 45,
+        "sells": 30,
+        "per_day": 0.707547,
+        "costs_usd": 9.1048,
+        "mean_win": 1.375896,
+        "mean_loss": -0.911476,
+        "net_per_trade": -0.11852
+      },
+      "wide": {
+        "days": 106,
+        "closed": 73,
+        "wins": 24,
+        "net_usd": -9.4239,
+        "balance": 990.5761,
+        "active_days": 46,
+        "profit_factor_usd": 0.7896,
+        "equity_drawdown_pct": 1.741178,
+        "month_usd": {
+          "2026-02": 3.9896,
+          "2026-03": -8.6401,
+          "2026-04": 3.3391,
+          "2026-05": -2.7943,
+          "2026-06": -5.3182
+        },
+        "max_stop_budget_pct": 0.09994509,
+        "exits": {
+          "target": 17,
+          "time": 11,
+          "stop": 45
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 4,
+          "obstacle": 7,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 44,
+        "sells": 29,
+        "per_day": 0.688679,
+        "costs_usd": 6.9738,
+        "mean_win": 1.473608,
+        "mean_loss": -0.914092,
+        "net_per_trade": -0.129095
+      }
+    },
+    "close+body+room_2.5R": {
+      "base": {
+        "days": 106,
+        "closed": 75,
+        "wins": 25,
+        "net_usd": -3.6994,
+        "balance": 996.3006,
+        "active_days": 47,
+        "profit_factor_usd": 0.919048,
+        "equity_drawdown_pct": 1.642308,
+        "month_usd": {
+          "2026-02": 2.4387,
+          "2026-03": -8.9717,
+          "2026-04": 7.2994,
+          "2026-05": 1.2508,
+          "2026-06": -5.7166
+        },
+        "max_stop_budget_pct": 0.09988161,
+        "exits": {
+          "target": 15,
+          "time": 15,
+          "stop": 45
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 45,
+        "sells": 30,
+        "per_day": 0.707547,
+        "costs_usd": 6.2083,
+        "mean_win": 1.679968,
+        "mean_loss": -0.913972,
+        "net_per_trade": -0.049325
+      },
+      "stress": {
+        "days": 106,
+        "closed": 75,
+        "wins": 25,
+        "net_usd": -6.7846,
+        "balance": 993.2154,
+        "active_days": 47,
+        "profit_factor_usd": 0.851371,
+        "equity_drawdown_pct": 1.64495,
+        "month_usd": {
+          "2026-02": 1.9958,
+          "2026-03": -9.1506,
+          "2026-04": 6.2632,
+          "2026-05": 0.1981,
+          "2026-06": -6.0911
+        },
+        "max_stop_budget_pct": 0.09998915,
+        "exits": {
+          "target": 15,
+          "time": 15,
+          "stop": 45
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 45,
+        "sells": 30,
+        "per_day": 0.707547,
+        "costs_usd": 9.1124,
+        "mean_win": 1.554532,
+        "mean_loss": -0.912958,
+        "net_per_trade": -0.090461
+      },
+      "wide": {
+        "days": 106,
+        "closed": 73,
+        "wins": 23,
+        "net_usd": -8.4885,
+        "balance": 991.5115,
+        "active_days": 46,
+        "profit_factor_usd": 0.814628,
+        "equity_drawdown_pct": 1.658636,
+        "month_usd": {
+          "2026-02": 2.4082,
+          "2026-03": -9.1251,
+          "2026-04": 4.9676,
+          "2026-05": -0.9795,
+          "2026-06": -5.7597
+        },
+        "max_stop_budget_pct": 0.09994643,
+        "exits": {
+          "target": 13,
+          "time": 14,
+          "stop": 46
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 4,
+          "obstacle": 7,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 44,
+        "sells": 29,
+        "per_day": 0.688679,
+        "costs_usd": 6.9679,
+        "mean_win": 1.621883,
+        "mean_loss": -0.915836,
+        "net_per_trade": -0.116281
+      }
+    },
+    "close+body+room_3R": {
+      "base": {
+        "days": 106,
+        "closed": 75,
+        "wins": 23,
+        "net_usd": -6.2846,
+        "balance": 993.7154,
+        "active_days": 47,
+        "profit_factor_usd": 0.868139,
+        "equity_drawdown_pct": 1.587408,
+        "month_usd": {
+          "2026-02": 3.5684,
+          "2026-03": -8.4376,
+          "2026-04": 4.8505,
+          "2026-05": -0.9322,
+          "2026-06": -5.3337
+        },
+        "max_stop_budget_pct": 0.09998668,
+        "exits": {
+          "target": 11,
+          "time": 17,
+          "stop": 47
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 45,
+        "sells": 30,
+        "per_day": 0.707547,
+        "costs_usd": 6.2083,
+        "mean_win": 1.798965,
+        "mean_loss": -0.916554,
+        "net_per_trade": -0.083795
+      },
+      "stress": {
+        "days": 106,
+        "closed": 75,
+        "wins": 23,
+        "net_usd": -9.0491,
+        "balance": 990.9509,
+        "active_days": 47,
+        "profit_factor_usd": 0.80994,
+        "equity_drawdown_pct": 1.7789,
+        "month_usd": {
+          "2026-02": 3.0771,
+          "2026-03": -8.6936,
+          "2026-04": 4.0575,
+          "2026-05": -1.8446,
+          "2026-06": -5.6455
+        },
+        "max_stop_budget_pct": 0.09992114,
+        "exits": {
+          "target": 11,
+          "time": 17,
+          "stop": 47
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 1,
+          "obstacle": 8,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 45,
+        "sells": 30,
+        "per_day": 0.707547,
+        "costs_usd": 9.1048,
+        "mean_win": 1.676635,
+        "mean_loss": -0.91561,
+        "net_per_trade": -0.120655
+      },
+      "wide": {
+        "days": 106,
+        "closed": 73,
+        "wins": 22,
+        "net_usd": -10.8575,
+        "balance": 989.1425,
+        "active_days": 46,
+        "profit_factor_usd": 0.767675,
+        "equity_drawdown_pct": 2.005673,
+        "month_usd": {
+          "2026-02": 3.2573,
+          "2026-03": -10.6491,
+          "2026-04": 5.4979,
+          "2026-05": -3.6966,
+          "2026-06": -5.267
+        },
+        "max_stop_budget_pct": 0.09997388,
+        "exits": {
+          "target": 8,
+          "time": 18,
+          "stop": 47
+        },
+        "skipped": {
+          "daily": 7,
+          "distance": 7,
+          "no_add": 1,
+          "spread": 4,
+          "obstacle": 7,
+          "spacing": 1,
+          "room": 7
+        },
+        "signals": 107,
+        "buys": 44,
+        "sells": 29,
+        "per_day": 0.688679,
+        "costs_usd": 6.962,
+        "mean_win": 1.630755,
+        "mean_loss": -0.916355,
+        "net_per_trade": -0.148733
+      }
+    }
+  }
+}

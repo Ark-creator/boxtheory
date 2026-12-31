@@ -1,0 +1,30 @@
+code,parent,description,changed,eligible,score,typical,peak_dd,selected
+S06,S06,Unchanged model,False,False,0.0,0.0,10.856753,False
+P12,P12,Unchanged model,False,False,0.0,0.0,12.770004,False
+U04,U04,Unchanged model,False,False,0.0,0.0,16.178851,False
+T01A,T01A,Unchanged model,False,False,0.0,0.0,10.428017,False
+U01B,U01B,Unchanged model,False,False,0.0,0.0,9.807539,False
+J01,T01A,No EMA pullbacks,True,True,-4.3775455,-2.0554795,11.261072,False
+J02,T01A,Strong EMA pullbacks only,True,True,-4.481937,-1.963303,9.767055,False
+J03,T01A,Minimum 1.5 net reward/risk,True,False,-4.9365225,-1.810356,10.324907,False
+J04,T01A,Minimum 2 net reward/risk,True,False,-9.042065,-1.820389,10.324907,False
+J05,T01A,Cost under 20% of ATR,True,False,-15.1142,-3.5259155,13.823615,False
+J06,T01A,Full M5 pause after a loss,True,True,-4.5021425,-2.432567,9.862978,False
+J07,T01A,Strong only after two daily losses,True,True,-5.5165855,0.4517545,9.524053,False
+J08,T01A,Avoid extended moves,True,False,-14.5847405,-7.5755465,12.311911,False
+J09,T01A,Directional breakout confirmation,True,True,-4.0077175,-0.649757,12.022377,False
+J10,T01A,Cost under 12.5% of stop distance,True,False,-11.2314745,-1.255897,11.579437,False
+J11,T01A,Minimum 1.5 net reward/risk after loss,True,True,-4.03699,0.061084,11.013392,False
+J12,T01A,Half size above 20% of ATR,True,True,-3.771386,0.274838,8.525169,True
+K01,U01B,No EMA pullbacks,True,True,-4.829268,-2.129344,7.251711,False
+K02,U01B,Strong EMA pullbacks only,True,True,-4.958908,-2.255262,8.31654,False
+K03,U01B,Minimum 1.5 net reward/risk,True,True,-5.064201,-1.5817255,10.49774,False
+K04,U01B,Minimum 2 net reward/risk,True,False,-7.6561905,-2.607583,8.974751,False
+K05,U01B,Cost under 20% of ATR,True,False,-14.48441,-7.0704785,13.823615,False
+K06,U01B,Full M5 pause after a loss,True,True,-4.767637,0.0495215,9.837449,False
+K07,U01B,Strong only after two daily losses,True,True,-6.461437,0.419806,8.077393,False
+K08,U01B,Avoid extended moves,True,False,-14.8112315,-10.2000895,16.35452,False
+K09,U01B,Directional breakout confirmation,True,True,-2.727887,-0.491414,11.418148,False
+K10,U01B,Cost under 12.5% of stop distance,True,False,-12.0012925,-4.745623,11.579437,False
+K11,U01B,Minimum 1.5 net reward/risk after loss,True,True,-2.585339,0.6399265,8.767117,True
+K12,U01B,Half size above 20% of ATR,True,True,-5.273297,-1.327338,9.079503,False

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold M1 · Entry and exit comparisons</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f4ef;color:#17373c;font:16px/1.45 system-ui,sans-serif;margin:0}
+main{width:min(1030px,94%);margin:28px auto}h1,h2,p{margin:7px 0}h1{font-size:clamp(26px,4vw,36px);letter-spacing:-.03em}
+small{font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:#366763}
+aside{padding:13px 17px;color:#812e20;background:#ffe7da;border-left:4px solid #a54324;margin:15px 0}
+section{background:#fff;border:1px solid #dae2de;border-radius:14px;margin:16px 0;padding:clamp(12px,2vw,22px)}
+h2{font-size:21px;margin-top:0}button{font:inherit;font-size:14px;padding:8px 11px;cursor:pointer;border-radius:7px;background:#fff;color:inherit;border:1px solid #97b4b1;margin:0 4px 5px 0}
+button[aria-pressed=true]{background:#174e50;color:#fff}button:hover{border-color:#103c40}
+.scroll{overflow:auto;margin:8px 0}table{width:100%;border-spacing:3px;text-align:right;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{background:#f0f3f3;white-space:nowrap;padding:8px 10px;border-radius:4px}th:first-child{text-align:left;position:sticky;left:0}
+thead th{background:#1d3d43;color:white;font-size:13px}td.yes{background:#d6f0e7;color:#0d5048}td.no,tbody.checks tr:last-child>*{background:#fce2d9;color:#832b21}
+td[aria-label]{box-shadow:inset 0 0 0 3px #17373c;font-weight:800}
+.note{font-size:14px;color:#445d61}code{font-size:.95em}footer{padding-bottom:18px}
+@media(max-width:700px){th,td{font-size:13px;padding:7px}th:first-child{white-space:normal;min-width:114px}}
+</style>
+<main><small>Gold M1 · Offline simulation · 2026</small>
+<h1>Six entry sets and six ways to exit</h1>
+<p>Hypothetical $1,000 balance · 0.10% risk per ticket · 500× leverage · Up to two tickets</p>
+<aside><b>Failed validation.</b> The only configuration that passed development lost money under both cost settings on the separate feed. Its equity drawdown there exceeded 2%.</aside>
+<section><h2>Development · Sep 7 – Nov 30</h2>
+<div role="group" aria-label="Development metric"><button aria-pressed="true">Base net USD</button><button aria-pressed="false">Stressed net USD</button><button aria-pressed="false">Worst equity drawdown</button><button aria-pressed="false">Base trades per day</button></div>
+<div class="scroll" tabindex="0" aria-label="Development matrix"><table>
+<thead><tr><th scope="col">Entry set</th><th scope="col">Fixed 2R</th><th scope="col">Trail 2R</th><th scope="col">Half 2R</th><th scope="col">Both 2R</th><th scope="col">Fixed 3R</th><th scope="col">Both 3R</th></tr></thead>
+<tbody><tr><th scope="row">Round 19</th><td data-values="+$37.89|+$29.57|0.47%|1.46" data-pass="1110" class="yes">+$37.89</td><td data-values="+$34.12|+$26.78|0.50%|1.49" data-pass="1110" class="yes">+$34.12</td><td data-values="+$33.13|+$25.66|0.48%|1.48" data-pass="1110" class="yes">+$33.13</td><td data-values="+$31.16|+$23.62|0.48%|1.49" data-pass="1110" class="yes">+$31.16</td><td data-values="+$39.62|+$31.43|0.66%|1.43" data-pass="1110" class="yes">+$39.62</td><td data-values="+$34.65|+$26.53|0.54%|1.49" data-pass="1110" class="yes">+$34.65</td></tr><tr><th scope="row">+ M15 reversal</th><td data-values="+$32.56|+$15.54|2.03%|3.62" data-pass="1101" class="yes">+$32.56</td><td data-values="+$30.80|+$7.85|1.97%|3.74" data-pass="1111" class="yes" aria-label="Selected configuration">+$30.80</td><td data-values="+$27.55|+$7.94|2.14%|3.70" data-pass="1101" class="yes">+$27.55</td><td data-values="+$27.47|+$6.88|2.07%|3.77" data-pass="1101" class="yes">+$27.47</td><td data-values="+$35.76|+$18.15|2.09%|3.59" data-pass="1101" class="yes">+$35.76</td><td data-values="+$34.84|+$13.01|2.11%|3.77" data-pass="1101" class="yes">+$34.84</td></tr><tr><th scope="row">+ Breakout</th><td data-values="+$39.74|+$30.88|0.47%|1.56" data-pass="1110" class="yes">+$39.74</td><td data-values="+$37.74|+$29.33|0.47%|1.59" data-pass="1110" class="yes">+$37.74</td><td data-values="+$37.68|+$28.12|0.48%|1.57" data-pass="1110" class="yes">+$37.68</td><td data-values="+$35.20|+$26.46|0.48%|1.59" data-pass="1110" class="yes">+$35.20</td><td data-values="+$40.20|+$31.62|0.66%|1.52" data-pass="1110" class="yes">+$40.20</td><td data-values="+$38.22|+$28.76|0.54%|1.59" data-pass="1110" class="yes">+$38.22</td></tr><tr><th scope="row">+ Momentum</th><td data-values="+$13.53|+$4.54|1.28%|2.49" data-pass="1111" class="yes">+$13.53</td><td data-values="+$13.80|+$1.18|1.68%|2.52" data-pass="1111" class="yes">+$13.80</td><td data-values="+$7.67|−$2.98|1.48%|2.49" data-pass="1011" class="yes">+$7.67</td><td data-values="+$9.97|−$4.50|1.75%|2.56" data-pass="1011" class="yes">+$9.97</td><td data-values="+$17.35|+$8.44|1.33%|2.39" data-pass="1111" class="yes">+$17.35</td><td data-values="+$14.36|−$0.85|1.60%|2.54" data-pass="1011" class="yes">+$14.36</td></tr><tr><th scope="row">+ Breakout and momentum</th><td data-values="+$15.91|+$6.64|1.20%|2.51" data-pass="1111" class="yes">+$15.91</td><td data-values="+$15.76|+$2.26|1.62%|2.57" data-pass="1111" class="yes">+$15.76</td><td data-values="+$9.73|−$1.91|1.40%|2.54" data-pass="1011" class="yes">+$9.73</td><td data-values="+$12.57|−$3.04|1.60%|2.61" data-pass="1011" class="yes">+$12.57</td><td data-values="+$19.88|+$10.60|1.32%|2.41" data-pass="1111" class="yes">+$19.88</td><td data-values="+$17.24|+$0.56|1.51%|2.59" data-pass="1111" class="yes">+$17.24</td></tr><tr><th scope="row">+ All three</th><td data-values="+$17.61|+$0.77|2.04%|3.92" data-pass="1101" class="yes">+$17.61</td><td data-values="+$18.58|−$8.00|2.45%|4.11" data-pass="1001" class="yes">+$18.58</td><td data-values="+$16.71|−$7.03|2.50%|4.07" data-pass="1001" class="yes">+$16.71</td><td data-values="+$17.04|−$8.64|2.62%|4.20" data-pass="1001" class="yes">+$17.04</td><td data-values="+$20.30|+$3.17|2.31%|3.82" data-pass="1101" class="yes">+$20.30</td><td data-values="+$23.94|−$2.81|2.54%|4.20" data-pass="1001" class="yes">+$23.94</td></tr></tbody></table></div>
+<p class="note">Green meets the displayed threshold. Coral misses it. The outline marks the only overall qualifier. Each row adds signals to Round 19.</p>
+<p><b>M15 reversal and trailing stop</b> (<code>local15-trail2</code>) averaged 3.74 trades across 61 weekdays, above the two per day minimum. Every base month was profitable. Net results were +$30.80 at base costs and +$7.85 under stress. Peak equity drawdown across both runs was 1.97%, within the 2% limit.</p>
+<p class="note">R measures entry risk to the initial stop. Columns show target caps. At a gain of 1R, Trail starts following price at a distance of 1R, Half closes up to half once, and Both combines them. Management checks the first quote of each later minute.</p></section>
+<section><h2>Frozen selection · Historical checks</h2>
+<div class="scroll" tabindex="0" aria-label="Selected configuration checks"><table><thead><tr><th>Sample</th><th>Base trades</th><th>Base net</th><th>Stressed net</th><th>Worst drawdown</th></tr></thead>
+<tbody class="checks"><tr><th scope="row">Broker · Sep 7 – Dec 16</th><td>265</td><td>+$31.08</td><td>+$7.94</td><td>1.97%</td></tr><tr><th scope="row">Broker · Dec 1 – 16</th><td>37</td><td>+$0.27</td><td>+$0.06</td><td>0.51%</td></tr><tr><th scope="row">Broker ticks · Dec 4 – 15</th><td>26</td><td>+$3.08</td><td>+$1.02</td><td>0.54%</td></tr><tr><th scope="row">Twelve Data · Jul – Aug</th><td>122</td><td>−$16.42</td><td>−$17.66</td><td>2.45%</td></tr></tbody></table></div>
+<p class="note">The full broker period includes development and December. Tick dates overlap December. The earlier provider uses a $0.37 spread proxy. These results did not determine the selection.</p></section>
+<footer class="note">Stress doubles slippage and fees. Worst drawdown includes open trades and uses the larger figure across base and stress. Historical simulations cannot establish future profitability.</footer></main>
+<script>
+const buttons = document.querySelectorAll('button')
+const cells = document.querySelectorAll('[data-values]')
+buttons.forEach((button,index) => button.onclick = () => {
+  buttons.forEach(b => b.setAttribute('aria-pressed',String(b===button)))
+  cells.forEach(c => {
+    c.textContent = c.dataset.values.split('|')[index]
+    c.className = c.dataset.pass[index] === '1' ? 'yes' : 'no'
+  })
+})
+</script></html>

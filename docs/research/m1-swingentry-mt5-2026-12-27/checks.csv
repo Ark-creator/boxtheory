@@ -1,0 +1,4 @@
+code,eligible,july_profitable,quote_tape_profitable,base_both_above_swing,base_profitable_median,base_dd_le_swing,stress_both_above_swing,stress_profitable_median,stress_dd_le_swing,main_quote_median_positive,jitter_quote_median_positive,passed
+W02-P20,True,True,False,False,False,True,False,False,True,True,True,False
+W02-P35,True,True,False,False,False,True,False,False,True,True,True,False
+W02-P40,True,True,False,False,False,True,False,False,True,True,True,False

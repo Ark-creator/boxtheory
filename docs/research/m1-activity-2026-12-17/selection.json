@@ -1,0 +1,2035 @@
+{
+  "plan_sha256": "76f5fbad0a4e7b43e0052885cf8db7e4838eb60435edebdc14e6fbc2a8ae99c7",
+  "selected": "reject5",
+  "busiest": "local15",
+  "development": {
+    "round19": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 158,
+        "closed": 89,
+        "wins": 49,
+        "net_r": 39.578269,
+        "closed_drawdown_r": 4.327325,
+        "profit_factor": 1.95986,
+        "buy": {
+          "n": 59,
+          "net_r": 23.193729
+        },
+        "sell": {
+          "n": 30,
+          "net_r": 16.384539
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.977387
+        },
+        "skipped": {
+          "obstacle": 35,
+          "spacing": 4,
+          "distance": 20,
+          "daily": 7,
+          "spread": 3
+        },
+        "losses": 40,
+        "exits": {
+          "stop": 39,
+          "target": 43,
+          "time": 7
+        },
+        "month_n": {
+          "2026-09": 23,
+          "2026-10": 28,
+          "2026-11": 38
+        },
+        "month_r": {
+          "2026-09": 11.102321,
+          "2026-10": 7.144897,
+          "2026-11": 21.331051
+        },
+        "month_usd": {
+          "2026-09": 10.628,
+          "2026-10": 6.6603,
+          "2026-11": 20.6034
+        },
+        "days": 61,
+        "active_days": 36,
+        "best_day_usd": 4.7913,
+        "worst_day_usd": -1.3651,
+        "ex_best_day_usd": 33.1004,
+        "max_stop_budget_pct": 0.09998632,
+        "profit_factor_usd": 1.969707,
+        "lot_min": 0.05,
+        "lot_median": 0.24,
+        "lot_max": 0.47,
+        "balance": 1037.8917,
+        "net_usd": 37.8917,
+        "return_pct": 3.78917,
+        "equity_drawdown_pct": 0.470901,
+        "closed_drawdown_pct": 0.397614,
+        "trades_per_day": 1.459016,
+        "day_histogram": {
+          "0": 25,
+          "1": 11,
+          "2": 8,
+          "3": 8,
+          "4": 7,
+          "5": 2
+        },
+        "sl_median": 3.85,
+        "tp_median": 7.68,
+        "minutes_median": 9.0,
+        "full_targets": 73,
+        "fees_and_slippage_usd": 6.0183,
+        "spread_usd": 4.9038
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 158,
+        "closed": 89,
+        "wins": 49,
+        "net_r": 32.321032,
+        "closed_drawdown_r": 4.750547,
+        "profit_factor": 1.75367,
+        "buy": {
+          "n": 59,
+          "net_r": 18.88807
+        },
+        "sell": {
+          "n": 30,
+          "net_r": 13.432962
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.887255
+        },
+        "skipped": {
+          "obstacle": 35,
+          "spacing": 4,
+          "distance": 20,
+          "daily": 7,
+          "spread": 3
+        },
+        "losses": 40,
+        "exits": {
+          "stop": 39,
+          "target": 43,
+          "time": 7
+        },
+        "month_n": {
+          "2026-09": 23,
+          "2026-10": 28,
+          "2026-11": 38
+        },
+        "month_r": {
+          "2026-09": 9.41727,
+          "2026-10": 4.972114,
+          "2026-11": 17.931648
+        },
+        "month_usd": {
+          "2026-09": 8.6382,
+          "2026-10": 4.4681,
+          "2026-11": 16.4644
+        },
+        "days": 61,
+        "active_days": 36,
+        "best_day_usd": 4.4172,
+        "worst_day_usd": -1.4514,
+        "ex_best_day_usd": 25.1535,
+        "max_stop_budget_pct": 0.09986432,
+        "profit_factor_usd": 1.756708,
+        "lot_min": 0.05,
+        "lot_median": 0.23,
+        "lot_max": 0.42,
+        "balance": 1029.5707,
+        "net_usd": 29.5707,
+        "return_pct": 2.95707,
+        "equity_drawdown_pct": 0.472426,
+        "closed_drawdown_pct": 0.419013,
+        "trades_per_day": 1.459016,
+        "day_histogram": {
+          "0": 25,
+          "1": 11,
+          "2": 8,
+          "3": 8,
+          "4": 7,
+          "5": 2
+        },
+        "sl_median": 3.85,
+        "tp_median": 7.68,
+        "minutes_median": 9.0,
+        "full_targets": 73,
+        "fees_and_slippage_usd": 11.1618,
+        "spread_usd": 4.5474
+      },
+      "worst_net_usd": 29.5707,
+      "worst_dd": 0.472426,
+      "eligible": false
+    },
+    "morning": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 185,
+        "closed": 102,
+        "wins": 51,
+        "net_r": 33.462286,
+        "closed_drawdown_r": 6.211157,
+        "profit_factor": 1.63799,
+        "buy": {
+          "n": 68,
+          "net_r": 15.058224
+        },
+        "sell": {
+          "n": 34,
+          "net_r": 18.404062
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.977387
+        },
+        "skipped": {
+          "obstacle": 33,
+          "spacing": 4,
+          "distance": 20,
+          "no_add": 2,
+          "daily": 21,
+          "spread": 3
+        },
+        "losses": 51,
+        "exits": {
+          "stop": 49,
+          "target": 46,
+          "time": 7
+        },
+        "month_n": {
+          "2026-09": 29,
+          "2026-10": 31,
+          "2026-11": 42
+        },
+        "month_r": {
+          "2026-09": 4.017107,
+          "2026-10": 7.309416,
+          "2026-11": 22.135763
+        },
+        "month_usd": {
+          "2026-09": 3.8489,
+          "2026-10": 6.915,
+          "2026-11": 21.0803
+        },
+        "days": 61,
+        "active_days": 38,
+        "best_day_usd": 5.6321,
+        "worst_day_usd": -2.9734,
+        "ex_best_day_usd": 26.2121,
+        "max_stop_budget_pct": 0.09994258,
+        "profit_factor_usd": 1.643758,
+        "lot_min": 0.05,
+        "lot_median": 0.255,
+        "lot_max": 0.47,
+        "balance": 1031.8442,
+        "net_usd": 31.8442,
+        "return_pct": 3.18442,
+        "equity_drawdown_pct": 0.66222,
+        "closed_drawdown_pct": 0.584248,
+        "trades_per_day": 1.672131,
+        "day_histogram": {
+          "0": 23,
+          "1": 9,
+          "2": 8,
+          "3": 10,
+          "4": 8,
+          "5": 3
+        },
+        "sl_median": 3.605,
+        "tp_median": 7.07,
+        "minutes_median": 9.5,
+        "full_targets": 85,
+        "fees_and_slippage_usd": 6.9768,
+        "spread_usd": 5.6848
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 185,
+        "closed": 102,
+        "wins": 51,
+        "net_r": 25.360875,
+        "closed_drawdown_r": 6.567193,
+        "profit_factor": 1.46413,
+        "buy": {
+          "n": 68,
+          "net_r": 10.245041
+        },
+        "sell": {
+          "n": 34,
+          "net_r": 15.115834
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.887255
+        },
+        "skipped": {
+          "obstacle": 33,
+          "spacing": 4,
+          "distance": 20,
+          "no_add": 2,
+          "daily": 21,
+          "spread": 3
+        },
+        "losses": 51,
+        "exits": {
+          "stop": 49,
+          "target": 46,
+          "time": 7
+        },
+        "month_n": {
+          "2026-09": 29,
+          "2026-10": 31,
+          "2026-11": 42
+        },
+        "month_r": {
+          "2026-09": 1.980808,
+          "2026-10": 4.954329,
+          "2026-11": 18.425738
+        },
+        "month_usd": {
+          "2026-09": 1.8777,
+          "2026-10": 4.6158,
+          "2026-11": 16.673
+        },
+        "days": 61,
+        "active_days": 38,
+        "best_day_usd": 4.9492,
+        "worst_day_usd": -2.9589,
+        "ex_best_day_usd": 18.2173,
+        "max_stop_budget_pct": 0.09997845,
+        "profit_factor_usd": 1.47058,
+        "lot_min": 0.05,
+        "lot_median": 0.24,
+        "lot_max": 0.42,
+        "balance": 1023.1665,
+        "net_usd": 23.1665,
+        "return_pct": 2.31665,
+        "equity_drawdown_pct": 0.667147,
+        "closed_drawdown_pct": 0.592883,
+        "trades_per_day": 1.672131,
+        "day_histogram": {
+          "0": 23,
+          "1": 9,
+          "2": 8,
+          "3": 10,
+          "4": 8,
+          "5": 3
+        },
+        "sl_median": 3.605,
+        "tp_median": 7.07,
+        "minutes_median": 9.5,
+        "full_targets": 85,
+        "fees_and_slippage_usd": 12.9222,
+        "spread_usd": 5.2646
+      },
+      "worst_net_usd": 23.1665,
+      "worst_dd": 0.667147,
+      "eligible": false
+    },
+    "range15": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 166,
+        "closed": 92,
+        "wins": 48,
+        "net_r": 34.464363,
+        "closed_drawdown_r": 5.399979,
+        "profit_factor": 1.77506,
+        "buy": {
+          "n": 62,
+          "net_r": 18.079824
+        },
+        "sell": {
+          "n": 30,
+          "net_r": 16.384539
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.977387
+        },
+        "skipped": {
+          "obstacle": 36,
+          "spacing": 4,
+          "distance": 20,
+          "daily": 11,
+          "spread": 3
+        },
+        "losses": 44,
+        "exits": {
+          "stop": 42,
+          "time": 8,
+          "target": 42
+        },
+        "month_n": {
+          "2026-09": 24,
+          "2026-10": 27,
+          "2026-11": 41
+        },
+        "month_r": {
+          "2026-09": 10.994515,
+          "2026-10": 5.245938,
+          "2026-11": 18.22391
+        },
+        "month_usd": {
+          "2026-09": 10.5294,
+          "2026-10": 4.8916,
+          "2026-11": 17.5177
+        },
+        "days": 61,
+        "active_days": 36,
+        "best_day_usd": 3.8566,
+        "worst_day_usd": -2.991,
+        "ex_best_day_usd": 29.0821,
+        "max_stop_budget_pct": 0.09999606,
+        "profit_factor_usd": 1.782312,
+        "lot_min": 0.05,
+        "lot_median": 0.24,
+        "lot_max": 0.47,
+        "balance": 1032.9387,
+        "net_usd": 32.9387,
+        "return_pct": 3.29387,
+        "equity_drawdown_pct": 0.61418,
+        "closed_drawdown_pct": 0.496037,
+        "trades_per_day": 1.508197,
+        "day_histogram": {
+          "0": 25,
+          "1": 11,
+          "2": 7,
+          "3": 8,
+          "4": 7,
+          "5": 3
+        },
+        "sl_median": 3.86,
+        "tp_median": 7.69,
+        "minutes_median": 9.0,
+        "full_targets": 75,
+        "fees_and_slippage_usd": 6.1776,
+        "spread_usd": 5.0336
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 166,
+        "closed": 92,
+        "wins": 48,
+        "net_r": 27.154109,
+        "closed_drawdown_r": 5.985259,
+        "profit_factor": 1.58666,
+        "buy": {
+          "n": 62,
+          "net_r": 13.721147
+        },
+        "sell": {
+          "n": 30,
+          "net_r": 13.432962
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.887255
+        },
+        "skipped": {
+          "obstacle": 36,
+          "spacing": 4,
+          "distance": 20,
+          "daily": 11,
+          "spread": 3
+        },
+        "losses": 44,
+        "exits": {
+          "stop": 42,
+          "time": 8,
+          "target": 42
+        },
+        "month_n": {
+          "2026-09": 24,
+          "2026-10": 27,
+          "2026-11": 41
+        },
+        "month_r": {
+          "2026-09": 9.262161,
+          "2026-10": 3.170215,
+          "2026-11": 14.721733
+        },
+        "month_usd": {
+          "2026-09": 8.4937,
+          "2026-10": 2.8283,
+          "2026-11": 13.2346
+        },
+        "days": 61,
+        "active_days": 36,
+        "best_day_usd": 3.5333,
+        "worst_day_usd": -3.009,
+        "ex_best_day_usd": 21.0233,
+        "max_stop_budget_pct": 0.09997719,
+        "profit_factor_usd": 1.583101,
+        "lot_min": 0.05,
+        "lot_median": 0.22,
+        "lot_max": 0.42,
+        "balance": 1024.5566,
+        "net_usd": 24.5566,
+        "return_pct": 2.45566,
+        "equity_drawdown_pct": 0.615844,
+        "closed_drawdown_pct": 0.527261,
+        "trades_per_day": 1.508197,
+        "day_histogram": {
+          "0": 25,
+          "1": 11,
+          "2": 7,
+          "3": 8,
+          "4": 7,
+          "5": 3
+        },
+        "sl_median": 3.86,
+        "tp_median": 7.69,
+        "minutes_median": 9.0,
+        "full_targets": 75,
+        "fees_and_slippage_usd": 11.4534,
+        "spread_usd": 4.6662
+      },
+      "worst_net_usd": 24.5566,
+      "worst_dd": 0.615844,
+      "eligible": false
+    },
+    "either": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 195,
+        "closed": 110,
+        "wins": 55,
+        "net_r": 33.912075,
+        "closed_drawdown_r": 4.40483,
+        "profit_factor": 1.59629,
+        "buy": {
+          "n": 75,
+          "net_r": 19.87956
+        },
+        "sell": {
+          "n": 35,
+          "net_r": 14.032516
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.977387
+        },
+        "skipped": {
+          "obstacle": 33,
+          "spacing": 4,
+          "distance": 19,
+          "daily": 26,
+          "spread": 3
+        },
+        "losses": 55,
+        "exits": {
+          "stop": 54,
+          "target": 48,
+          "time": 8
+        },
+        "month_n": {
+          "2026-09": 29,
+          "2026-10": 34,
+          "2026-11": 47
+        },
+        "month_r": {
+          "2026-09": 13.738136,
+          "2026-10": 3.992907,
+          "2026-11": 16.181032
+        },
+        "month_usd": {
+          "2026-09": 13.0748,
+          "2026-10": 3.6509,
+          "2026-11": 15.5872
+        },
+        "days": 61,
+        "active_days": 37,
+        "best_day_usd": 5.6133,
+        "worst_day_usd": -1.5699,
+        "ex_best_day_usd": 26.6996,
+        "max_stop_budget_pct": 0.09986218,
+        "profit_factor_usd": 1.598675,
+        "lot_min": 0.05,
+        "lot_median": 0.24,
+        "lot_max": 0.47,
+        "balance": 1032.3129,
+        "net_usd": 32.3129,
+        "return_pct": 3.23129,
+        "equity_drawdown_pct": 0.570384,
+        "closed_drawdown_pct": 0.413814,
+        "trades_per_day": 1.803279,
+        "day_histogram": {
+          "0": 24,
+          "1": 7,
+          "2": 9,
+          "3": 7,
+          "4": 7,
+          "5": 6,
+          "6": 1
+        },
+        "sl_median": 3.855,
+        "tp_median": 7.66,
+        "minutes_median": 8.0,
+        "full_targets": 94,
+        "fees_and_slippage_usd": 7.3656,
+        "spread_usd": 6.0016
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 195,
+        "closed": 110,
+        "wins": 55,
+        "net_r": 25.394524,
+        "closed_drawdown_r": 5.472075,
+        "profit_factor": 1.42949,
+        "buy": {
+          "n": 75,
+          "net_r": 14.644051
+        },
+        "sell": {
+          "n": 35,
+          "net_r": 10.750473
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.887255
+        },
+        "skipped": {
+          "obstacle": 33,
+          "spacing": 4,
+          "distance": 19,
+          "daily": 26,
+          "spread": 3
+        },
+        "losses": 55,
+        "exits": {
+          "stop": 54,
+          "target": 48,
+          "time": 8
+        },
+        "month_n": {
+          "2026-09": 29,
+          "2026-10": 34,
+          "2026-11": 47
+        },
+        "month_r": {
+          "2026-09": 11.488441,
+          "2026-10": 1.457461,
+          "2026-11": 12.448621
+        },
+        "month_usd": {
+          "2026-09": 10.4614,
+          "2026-10": 1.2343,
+          "2026-11": 11.2989
+        },
+        "days": 61,
+        "active_days": 37,
+        "best_day_usd": 5.0624,
+        "worst_day_usd": -1.7568,
+        "ex_best_day_usd": 17.9322,
+        "max_stop_budget_pct": 0.09998757,
+        "profit_factor_usd": 1.428042,
+        "lot_min": 0.05,
+        "lot_median": 0.22,
+        "lot_max": 0.42,
+        "balance": 1022.9946,
+        "net_usd": 22.9946,
+        "return_pct": 2.29946,
+        "equity_drawdown_pct": 0.642964,
+        "closed_drawdown_pct": 0.493016,
+        "trades_per_day": 1.803279,
+        "day_histogram": {
+          "0": 24,
+          "1": 7,
+          "2": 9,
+          "3": 7,
+          "4": 7,
+          "5": 6,
+          "6": 1
+        },
+        "sl_median": 3.855,
+        "tp_median": 7.66,
+        "minutes_median": 8.0,
+        "full_targets": 94,
+        "fees_and_slippage_usd": 13.6296,
+        "spread_usd": 5.5528
+      },
+      "worst_net_usd": 22.9946,
+      "worst_dd": 0.642964,
+      "eligible": false
+    },
+    "slow": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 250,
+        "closed": 116,
+        "wins": 57,
+        "net_r": 26.067519,
+        "closed_drawdown_r": 7.197635,
+        "profit_factor": 1.4278,
+        "buy": {
+          "n": 60,
+          "net_r": 21.848327
+        },
+        "sell": {
+          "n": 56,
+          "net_r": 4.219192
+        },
+        "adds": {
+          "n": 3,
+          "net_r": 4.683181
+        },
+        "skipped": {
+          "obstacle": 67,
+          "daily": 19,
+          "distance": 30,
+          "spacing": 9,
+          "no_add": 6,
+          "spread": 3
+        },
+        "losses": 59,
+        "exits": {
+          "stop": 58,
+          "target": 47,
+          "time": 11
+        },
+        "month_n": {
+          "2026-09": 34,
+          "2026-10": 34,
+          "2026-11": 48
+        },
+        "month_r": {
+          "2026-09": 7.777766,
+          "2026-10": -0.89627,
+          "2026-11": 19.186022
+        },
+        "month_usd": {
+          "2026-09": 7.4385,
+          "2026-10": -0.9557,
+          "2026-11": 18.3317
+        },
+        "days": 61,
+        "active_days": 39,
+        "best_day_usd": 7.311,
+        "worst_day_usd": -2.9621,
+        "ex_best_day_usd": 17.5035,
+        "max_stop_budget_pct": 0.09977655,
+        "profit_factor_usd": 1.432838,
+        "lot_min": 0.05,
+        "lot_median": 0.23,
+        "lot_max": 0.47,
+        "balance": 1024.8145,
+        "net_usd": 24.8145,
+        "return_pct": 2.48145,
+        "equity_drawdown_pct": 0.852016,
+        "closed_drawdown_pct": 0.681333,
+        "trades_per_day": 1.901639,
+        "day_histogram": {
+          "0": 22,
+          "1": 11,
+          "2": 6,
+          "3": 8,
+          "4": 7,
+          "5": 4,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        },
+        "sl_median": 3.985,
+        "tp_median": 7.555,
+        "minutes_median": 8.5,
+        "full_targets": 78,
+        "fees_and_slippage_usd": 7.3224,
+        "spread_usd": 5.9664
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 250,
+        "closed": 116,
+        "wins": 56,
+        "net_r": 17.767482,
+        "closed_drawdown_r": 8.668556,
+        "profit_factor": 1.28077,
+        "buy": {
+          "n": 60,
+          "net_r": 17.441344
+        },
+        "sell": {
+          "n": 56,
+          "net_r": 0.326138
+        },
+        "adds": {
+          "n": 3,
+          "net_r": 4.32286
+        },
+        "skipped": {
+          "obstacle": 67,
+          "daily": 19,
+          "distance": 30,
+          "spacing": 9,
+          "no_add": 6,
+          "spread": 3
+        },
+        "losses": 60,
+        "exits": {
+          "stop": 58,
+          "target": 47,
+          "time": 11
+        },
+        "month_n": {
+          "2026-09": 34,
+          "2026-10": 34,
+          "2026-11": 48
+        },
+        "month_r": {
+          "2026-09": 5.538644,
+          "2026-10": -3.257356,
+          "2026-11": 15.486195
+        },
+        "month_usd": {
+          "2026-09": 5.2203,
+          "2026-10": -2.9775,
+          "2026-11": 13.6943
+        },
+        "days": 61,
+        "active_days": 39,
+        "best_day_usd": 6.4229,
+        "worst_day_usd": -2.9513,
+        "ex_best_day_usd": 9.5142,
+        "max_stop_budget_pct": 0.09996798,
+        "profit_factor_usd": 1.278709,
+        "lot_min": 0.05,
+        "lot_median": 0.22,
+        "lot_max": 0.41,
+        "balance": 1015.9371,
+        "net_usd": 15.9371,
+        "return_pct": 1.59371,
+        "equity_drawdown_pct": 0.924327,
+        "closed_drawdown_pct": 0.768205,
+        "trades_per_day": 1.901639,
+        "day_histogram": {
+          "0": 22,
+          "1": 11,
+          "2": 6,
+          "3": 8,
+          "4": 7,
+          "5": 4,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        },
+        "sl_median": 3.985,
+        "tp_median": 7.555,
+        "minutes_median": 8.5,
+        "full_targets": 78,
+        "fees_and_slippage_usd": 13.581,
+        "spread_usd": 5.533
+      },
+      "worst_net_usd": 15.9371,
+      "worst_dd": 0.924327,
+      "eligible": false
+    },
+    "fast": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 491,
+        "closed": 155,
+        "wins": 72,
+        "net_r": 20.720515,
+        "closed_drawdown_r": 8.341389,
+        "profit_factor": 1.24974,
+        "buy": {
+          "n": 62,
+          "net_r": 14.905176
+        },
+        "sell": {
+          "n": 93,
+          "net_r": 5.815339
+        },
+        "adds": {
+          "n": 10,
+          "net_r": -2.376829
+        },
+        "skipped": {
+          "obstacle": 130,
+          "distance": 79,
+          "no_add": 35,
+          "full": 2,
+          "daily": 76,
+          "spacing": 9,
+          "spread": 5
+        },
+        "losses": 83,
+        "exits": {
+          "stop": 77,
+          "time": 19,
+          "target": 59
+        },
+        "month_n": {
+          "2026-09": 46,
+          "2026-10": 46,
+          "2026-11": 63
+        },
+        "month_r": {
+          "2026-09": 7.045499,
+          "2026-10": 4.155628,
+          "2026-11": 9.519388
+        },
+        "month_usd": {
+          "2026-09": 6.7054,
+          "2026-10": 4.0059,
+          "2026-11": 9.0085
+        },
+        "days": 61,
+        "active_days": 42,
+        "best_day_usd": 4.8657,
+        "worst_day_usd": -2.9987,
+        "ex_best_day_usd": 14.8541,
+        "max_stop_budget_pct": 0.099985,
+        "profit_factor_usd": 1.252497,
+        "lot_min": 0.05,
+        "lot_median": 0.24,
+        "lot_max": 0.47,
+        "balance": 1019.7198,
+        "net_usd": 19.7198,
+        "return_pct": 1.97198,
+        "equity_drawdown_pct": 0.899966,
+        "closed_drawdown_pct": 0.78018,
+        "trades_per_day": 2.540984,
+        "day_histogram": {
+          "0": 19,
+          "1": 9,
+          "2": 2,
+          "3": 11,
+          "4": 7,
+          "5": 4,
+          "6": 4,
+          "7": 3,
+          "8": 2
+        },
+        "sl_median": 3.87,
+        "tp_median": 6.77,
+        "minutes_median": 11.0,
+        "full_targets": 95,
+        "fees_and_slippage_usd": 10.1871,
+        "spread_usd": 8.3006
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 491,
+        "closed": 155,
+        "wins": 71,
+        "net_r": 9.631583,
+        "closed_drawdown_r": 9.195515,
+        "profit_factor": 1.11136,
+        "buy": {
+          "n": 62,
+          "net_r": 10.574161
+        },
+        "sell": {
+          "n": 93,
+          "net_r": -0.942578
+        },
+        "adds": {
+          "n": 10,
+          "net_r": -2.981892
+        },
+        "skipped": {
+          "obstacle": 130,
+          "distance": 79,
+          "no_add": 35,
+          "full": 2,
+          "daily": 76,
+          "spacing": 9,
+          "spread": 5
+        },
+        "losses": 84,
+        "exits": {
+          "stop": 77,
+          "time": 19,
+          "target": 59
+        },
+        "month_n": {
+          "2026-09": 46,
+          "2026-10": 46,
+          "2026-11": 63
+        },
+        "month_r": {
+          "2026-09": 3.660678,
+          "2026-10": 0.910783,
+          "2026-11": 5.060122
+        },
+        "month_usd": {
+          "2026-09": 3.5147,
+          "2026-10": 0.9089,
+          "2026-11": 4.421
+        },
+        "days": 61,
+        "active_days": 42,
+        "best_day_usd": 3.9983,
+        "worst_day_usd": -2.9734,
+        "ex_best_day_usd": 4.8463,
+        "max_stop_budget_pct": 0.09998814,
+        "profit_factor_usd": 1.113769,
+        "lot_min": 0.05,
+        "lot_median": 0.22,
+        "lot_max": 0.41,
+        "balance": 1008.8446,
+        "net_usd": 8.8446,
+        "return_pct": 0.88446,
+        "equity_drawdown_pct": 0.952693,
+        "closed_drawdown_pct": 0.830109,
+        "trades_per_day": 2.540984,
+        "day_histogram": {
+          "0": 19,
+          "1": 9,
+          "2": 2,
+          "3": 11,
+          "4": 7,
+          "5": 4,
+          "6": 4,
+          "7": 3,
+          "8": 2
+        },
+        "sl_median": 3.87,
+        "tp_median": 6.77,
+        "minutes_median": 11.0,
+        "full_targets": 95,
+        "fees_and_slippage_usd": 18.8244,
+        "spread_usd": 7.6692
+      },
+      "worst_net_usd": 8.8446,
+      "worst_dd": 0.952693,
+      "eligible": true
+    },
+    "sweep20": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 480,
+        "closed": 186,
+        "wins": 75,
+        "net_r": -4.836637,
+        "closed_drawdown_r": 17.5807,
+        "profit_factor": 0.95755,
+        "buy": {
+          "n": 67,
+          "net_r": -1.60938
+        },
+        "sell": {
+          "n": 119,
+          "net_r": -3.227256
+        },
+        "adds": {
+          "n": 5,
+          "net_r": 2.645507
+        },
+        "skipped": {
+          "daily": 175,
+          "obstacle": 63,
+          "spread": 18,
+          "no_add": 12,
+          "distance": 17,
+          "spacing": 9
+        },
+        "losses": 111,
+        "exits": {
+          "stop": 105,
+          "time": 23,
+          "target": 58
+        },
+        "month_n": {
+          "2026-09": 59,
+          "2026-10": 60,
+          "2026-11": 67
+        },
+        "month_r": {
+          "2026-09": 7.285475,
+          "2026-10": -2.530789,
+          "2026-11": -9.591323
+        },
+        "month_usd": {
+          "2026-09": 6.7457,
+          "2026-10": -2.2391,
+          "2026-11": -9.0344
+        },
+        "days": 61,
+        "active_days": 47,
+        "best_day_usd": 4.2671,
+        "worst_day_usd": -2.9965,
+        "ex_best_day_usd": -8.7949,
+        "max_stop_budget_pct": 0.09998196,
+        "profit_factor_usd": 0.957471,
+        "lot_min": 0.05,
+        "lot_median": 0.28,
+        "lot_max": 0.47,
+        "balance": 995.4722,
+        "net_usd": -4.5278,
+        "return_pct": -0.45278,
+        "equity_drawdown_pct": 1.688682,
+        "closed_drawdown_pct": 1.613921,
+        "trades_per_day": 3.04918,
+        "day_histogram": {
+          "0": 14,
+          "1": 5,
+          "2": 3,
+          "3": 10,
+          "4": 13,
+          "5": 7,
+          "6": 6,
+          "7": 2,
+          "8": 1
+        },
+        "sl_median": 3.27,
+        "tp_median": 6.07,
+        "minutes_median": 9.0,
+        "full_targets": 126,
+        "fees_and_slippage_usd": 14.1291,
+        "spread_usd": 11.5126
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 480,
+        "closed": 183,
+        "wins": 72,
+        "net_r": -20.61586,
+        "closed_drawdown_r": 27.634408,
+        "profit_factor": 0.82579,
+        "buy": {
+          "n": 65,
+          "net_r": -7.377652
+        },
+        "sell": {
+          "n": 118,
+          "net_r": -13.238208
+        },
+        "adds": {
+          "n": 5,
+          "net_r": 2.040888
+        },
+        "skipped": {
+          "daily": 179,
+          "obstacle": 62,
+          "spread": 18,
+          "no_add": 12,
+          "distance": 17,
+          "spacing": 9
+        },
+        "losses": 111,
+        "exits": {
+          "stop": 104,
+          "time": 22,
+          "target": 57
+        },
+        "month_n": {
+          "2026-09": 59,
+          "2026-10": 60,
+          "2026-11": 64
+        },
+        "month_r": {
+          "2026-09": 2.919892,
+          "2026-10": -7.360002,
+          "2026-11": -16.17575
+        },
+        "month_usd": {
+          "2026-09": 2.495,
+          "2026-10": -6.1681,
+          "2026-11": -14.3911
+        },
+        "days": 61,
+        "active_days": 47,
+        "best_day_usd": 3.4721,
+        "worst_day_usd": -2.9642,
+        "ex_best_day_usd": -21.5363,
+        "max_stop_budget_pct": 0.09996898,
+        "profit_factor_usd": 0.827788,
+        "lot_min": 0.05,
+        "lot_median": 0.26,
+        "lot_max": 0.41,
+        "balance": 981.9358,
+        "net_usd": -18.0642,
+        "return_pct": -1.80642,
+        "equity_drawdown_pct": 2.409772,
+        "closed_drawdown_pct": 2.409772,
+        "trades_per_day": 3.0,
+        "day_histogram": {
+          "0": 14,
+          "1": 5,
+          "2": 3,
+          "3": 10,
+          "4": 13,
+          "5": 8,
+          "6": 6,
+          "7": 2
+        },
+        "sl_median": 3.2,
+        "tp_median": 6.02,
+        "minutes_median": 9.0,
+        "full_targets": 124,
+        "fees_and_slippage_usd": 25.5744,
+        "spread_usd": 10.4192
+      },
+      "worst_net_usd": -18.0642,
+      "worst_dd": 2.409772,
+      "eligible": false
+    },
+    "retest": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 424,
+        "closed": 119,
+        "wins": 57,
+        "net_r": 20.080829,
+        "closed_drawdown_r": 7.339762,
+        "profit_factor": 1.3235,
+        "buy": {
+          "n": 53,
+          "net_r": 15.649502
+        },
+        "sell": {
+          "n": 66,
+          "net_r": 4.431327
+        },
+        "adds": {
+          "n": 4,
+          "net_r": -0.133492
+        },
+        "skipped": {
+          "distance": 130,
+          "no_add": 9,
+          "obstacle": 87,
+          "spacing": 22,
+          "daily": 54,
+          "spread": 3
+        },
+        "losses": 62,
+        "exits": {
+          "stop": 58,
+          "time": 20,
+          "target": 41
+        },
+        "month_n": {
+          "2026-09": 36,
+          "2026-10": 33,
+          "2026-11": 50
+        },
+        "month_r": {
+          "2026-09": -1.646876,
+          "2026-10": 4.66963,
+          "2026-11": 17.058075
+        },
+        "month_usd": {
+          "2026-09": -1.4143,
+          "2026-10": 4.2249,
+          "2026-11": 15.9709
+        },
+        "days": 61,
+        "active_days": 37,
+        "best_day_usd": 4.0001,
+        "worst_day_usd": -2.9647,
+        "ex_best_day_usd": 14.7814,
+        "max_stop_budget_pct": 0.09991345,
+        "profit_factor_usd": 1.321048,
+        "lot_min": 0.03,
+        "lot_median": 0.23,
+        "lot_max": 0.47,
+        "balance": 1018.7815,
+        "net_usd": 18.7815,
+        "return_pct": 1.87815,
+        "equity_drawdown_pct": 0.724948,
+        "closed_drawdown_pct": 0.685189,
+        "trades_per_day": 1.95082,
+        "day_histogram": {
+          "0": 24,
+          "1": 5,
+          "2": 8,
+          "3": 9,
+          "4": 8,
+          "5": 4,
+          "6": 2,
+          "7": 1
+        },
+        "sl_median": 4.09,
+        "tp_median": 7.75,
+        "minutes_median": 11.0,
+        "full_targets": 92,
+        "fees_and_slippage_usd": 7.3116,
+        "spread_usd": 5.9576
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 424,
+        "closed": 119,
+        "wins": 57,
+        "net_r": 11.791217,
+        "closed_drawdown_r": 8.376887,
+        "profit_factor": 1.18305,
+        "buy": {
+          "n": 53,
+          "net_r": 11.89125
+        },
+        "sell": {
+          "n": 66,
+          "net_r": -0.100033
+        },
+        "adds": {
+          "n": 4,
+          "net_r": -0.367946
+        },
+        "skipped": {
+          "distance": 130,
+          "no_add": 9,
+          "obstacle": 87,
+          "spacing": 22,
+          "daily": 54,
+          "spread": 3
+        },
+        "losses": 62,
+        "exits": {
+          "stop": 58,
+          "time": 20,
+          "target": 41
+        },
+        "month_n": {
+          "2026-09": 36,
+          "2026-10": 33,
+          "2026-11": 50
+        },
+        "month_r": {
+          "2026-09": -3.744165,
+          "2026-10": 2.277527,
+          "2026-11": 13.257855
+        },
+        "month_usd": {
+          "2026-09": -3.3986,
+          "2026-10": 1.8621,
+          "2026-11": 11.7332
+        },
+        "days": 61,
+        "active_days": 37,
+        "best_day_usd": 3.5363,
+        "worst_day_usd": -2.9466,
+        "ex_best_day_usd": 6.6604,
+        "max_stop_budget_pct": 0.09997865,
+        "profit_factor_usd": 1.175991,
+        "lot_min": 0.03,
+        "lot_median": 0.21,
+        "lot_max": 0.41,
+        "balance": 1010.1967,
+        "net_usd": 10.1967,
+        "return_pct": 1.01967,
+        "equity_drawdown_pct": 0.818828,
+        "closed_drawdown_pct": 0.76111,
+        "trades_per_day": 1.95082,
+        "day_histogram": {
+          "0": 24,
+          "1": 5,
+          "2": 8,
+          "3": 9,
+          "4": 8,
+          "5": 4,
+          "6": 2,
+          "7": 1
+        },
+        "sl_median": 4.09,
+        "tp_median": 7.75,
+        "minutes_median": 11.0,
+        "full_targets": 92,
+        "fees_and_slippage_usd": 13.5432,
+        "spread_usd": 5.5176
+      },
+      "worst_net_usd": 10.1967,
+      "worst_dd": 0.818828,
+      "eligible": false
+    },
+    "reject5": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 423,
+        "closed": 175,
+        "wins": 85,
+        "net_r": 35.678614,
+        "closed_drawdown_r": 8.42295,
+        "profit_factor": 1.39721,
+        "buy": {
+          "n": 71,
+          "net_r": 15.389631
+        },
+        "sell": {
+          "n": 104,
+          "net_r": 20.288983
+        },
+        "adds": {
+          "n": 5,
+          "net_r": -0.255678
+        },
+        "skipped": {
+          "distance": 41,
+          "obstacle": 85,
+          "daily": 90,
+          "spacing": 14,
+          "no_add": 15,
+          "spread": 3
+        },
+        "losses": 90,
+        "exits": {
+          "stop": 84,
+          "time": 22,
+          "target": 69
+        },
+        "month_n": {
+          "2026-09": 58,
+          "2026-10": 49,
+          "2026-11": 68
+        },
+        "month_r": {
+          "2026-09": 8.356804,
+          "2026-10": 7.652969,
+          "2026-11": 19.668841
+        },
+        "month_usd": {
+          "2026-09": 7.9817,
+          "2026-10": 7.2621,
+          "2026-11": 18.9516
+        },
+        "days": 61,
+        "active_days": 44,
+        "best_day_usd": 8.7364,
+        "worst_day_usd": -3.083,
+        "ex_best_day_usd": 25.459,
+        "max_stop_budget_pct": 0.09996515,
+        "profit_factor_usd": 1.402771,
+        "lot_min": 0.05,
+        "lot_median": 0.22,
+        "lot_max": 0.47,
+        "balance": 1034.1954,
+        "net_usd": 34.1954,
+        "return_pct": 3.41954,
+        "equity_drawdown_pct": 0.89609,
+        "closed_drawdown_pct": 0.790019,
+        "trades_per_day": 2.868852,
+        "day_histogram": {
+          "0": 17,
+          "1": 7,
+          "2": 4,
+          "3": 7,
+          "4": 11,
+          "5": 4,
+          "6": 5,
+          "7": 3,
+          "8": 3
+        },
+        "sl_median": 4.14,
+        "tp_median": 7.84,
+        "minutes_median": 9.0,
+        "full_targets": 111,
+        "fees_and_slippage_usd": 10.7001,
+        "spread_usd": 8.7186
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 423,
+        "closed": 175,
+        "wins": 85,
+        "net_r": 23.761236,
+        "closed_drawdown_r": 8.788078,
+        "profit_factor": 1.25461,
+        "buy": {
+          "n": 71,
+          "net_r": 10.846677
+        },
+        "sell": {
+          "n": 104,
+          "net_r": 12.914559
+        },
+        "adds": {
+          "n": 5,
+          "net_r": -0.568047
+        },
+        "skipped": {
+          "distance": 41,
+          "obstacle": 85,
+          "daily": 90,
+          "spacing": 14,
+          "no_add": 15,
+          "spread": 3
+        },
+        "losses": 90,
+        "exits": {
+          "stop": 84,
+          "time": 22,
+          "target": 69
+        },
+        "month_n": {
+          "2026-09": 58,
+          "2026-10": 49,
+          "2026-11": 68
+        },
+        "month_r": {
+          "2026-09": 4.619832,
+          "2026-10": 4.246712,
+          "2026-11": 14.894692
+        },
+        "month_usd": {
+          "2026-09": 4.254,
+          "2026-10": 3.7298,
+          "2026-11": 13.7114
+        },
+        "days": 61,
+        "active_days": 44,
+        "best_day_usd": 7.5673,
+        "worst_day_usd": -3.1108,
+        "ex_best_day_usd": 14.1279,
+        "max_stop_budget_pct": 0.09998889,
+        "profit_factor_usd": 1.256019,
+        "lot_min": 0.05,
+        "lot_median": 0.21,
+        "lot_max": 0.42,
+        "balance": 1021.6952,
+        "net_usd": 21.6952,
+        "return_pct": 2.16952,
+        "equity_drawdown_pct": 0.887418,
+        "closed_drawdown_pct": 0.791572,
+        "trades_per_day": 2.868852,
+        "day_histogram": {
+          "0": 17,
+          "1": 7,
+          "2": 4,
+          "3": 7,
+          "4": 11,
+          "5": 4,
+          "6": 5,
+          "7": 3,
+          "8": 3
+        },
+        "sl_median": 4.14,
+        "tp_median": 7.84,
+        "minutes_median": 9.0,
+        "full_targets": 111,
+        "fees_and_slippage_usd": 19.9314,
+        "spread_usd": 8.1202
+      },
+      "worst_net_usd": 21.6952,
+      "worst_dd": 0.89609,
+      "eligible": true
+    },
+    "local15": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 396,
+        "closed": 221,
+        "wins": 98,
+        "net_r": 34.370393,
+        "closed_drawdown_r": 17.230546,
+        "profit_factor": 1.26932,
+        "buy": {
+          "n": 120,
+          "net_r": 3.663968
+        },
+        "sell": {
+          "n": 101,
+          "net_r": 30.706426
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.977387
+        },
+        "skipped": {
+          "daily": 92,
+          "no_add": 7,
+          "obstacle": 41,
+          "spacing": 10,
+          "distance": 22,
+          "spread": 3
+        },
+        "losses": 123,
+        "exits": {
+          "stop": 120,
+          "target": 84,
+          "time": 17
+        },
+        "month_n": {
+          "2026-09": 73,
+          "2026-10": 67,
+          "2026-11": 81
+        },
+        "month_r": {
+          "2026-09": 15.401229,
+          "2026-10": 8.24264,
+          "2026-11": 10.726524
+        },
+        "month_usd": {
+          "2026-09": 14.6012,
+          "2026-10": 7.7813,
+          "2026-11": 10.1775
+        },
+        "days": 61,
+        "active_days": 59,
+        "best_day_usd": 7.2902,
+        "worst_day_usd": -3.0279,
+        "ex_best_day_usd": 25.2698,
+        "max_stop_budget_pct": 0.09999881,
+        "profit_factor_usd": 1.268455,
+        "lot_min": 0.05,
+        "lot_median": 0.26,
+        "lot_max": 0.47,
+        "balance": 1032.56,
+        "net_usd": 32.56,
+        "return_pct": 3.256,
+        "equity_drawdown_pct": 1.722494,
+        "closed_drawdown_pct": 1.597556,
+        "trades_per_day": 3.622951,
+        "day_histogram": {
+          "0": 2,
+          "1": 1,
+          "2": 10,
+          "3": 18,
+          "4": 16,
+          "5": 7,
+          "6": 4,
+          "7": 1,
+          "8": 2
+        },
+        "sl_median": 3.57,
+        "tp_median": 7.06,
+        "minutes_median": 8.0,
+        "full_targets": 195,
+        "fees_and_slippage_usd": 15.0714,
+        "spread_usd": 12.2804
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 396,
+        "closed": 221,
+        "wins": 98,
+        "net_r": 17.919553,
+        "closed_drawdown_r": 21.48181,
+        "profit_factor": 1.13489,
+        "buy": {
+          "n": 120,
+          "net_r": -4.43127
+        },
+        "sell": {
+          "n": 101,
+          "net_r": 22.350823
+        },
+        "adds": {
+          "n": 1,
+          "net_r": 0.887255
+        },
+        "skipped": {
+          "daily": 92,
+          "no_add": 7,
+          "obstacle": 41,
+          "spacing": 10,
+          "distance": 22,
+          "spread": 3
+        },
+        "losses": 123,
+        "exits": {
+          "stop": 120,
+          "target": 84,
+          "time": 17
+        },
+        "month_n": {
+          "2026-09": 73,
+          "2026-10": 67,
+          "2026-11": 81
+        },
+        "month_r": {
+          "2026-09": 10.037475,
+          "2026-10": 3.288745,
+          "2026-11": 4.593333
+        },
+        "month_usd": {
+          "2026-09": 8.5839,
+          "2026-10": 2.9842,
+          "2026-11": 3.9727
+        },
+        "days": 61,
+        "active_days": 59,
+        "best_day_usd": 6.2537,
+        "worst_day_usd": -3.009,
+        "ex_best_day_usd": 9.2871,
+        "max_stop_budget_pct": 0.09998479,
+        "profit_factor_usd": 1.12906,
+        "lot_min": 0.05,
+        "lot_median": 0.24,
+        "lot_max": 0.42,
+        "balance": 1015.5408,
+        "net_usd": 15.5408,
+        "return_pct": 1.55408,
+        "equity_drawdown_pct": 2.031427,
+        "closed_drawdown_pct": 1.91477,
+        "trades_per_day": 3.622951,
+        "day_histogram": {
+          "0": 2,
+          "1": 1,
+          "2": 10,
+          "3": 18,
+          "4": 16,
+          "5": 7,
+          "6": 4,
+          "7": 1,
+          "8": 2
+        },
+        "sl_median": 3.57,
+        "tp_median": 7.06,
+        "minutes_median": 8.0,
+        "full_targets": 195,
+        "fees_and_slippage_usd": 27.8262,
+        "spread_usd": 11.3366
+      },
+      "worst_net_usd": 15.5408,
+      "worst_dd": 2.031427,
+      "eligible": false
+    },
+    "combined": {
+      "base": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 1,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 532,
+        "closed": 169,
+        "wins": 73,
+        "net_r": 7.383048,
+        "closed_drawdown_r": 17.320695,
+        "profit_factor": 1.07592,
+        "buy": {
+          "n": 76,
+          "net_r": 0.756236
+        },
+        "sell": {
+          "n": 93,
+          "net_r": 6.626812
+        },
+        "adds": {
+          "n": 9,
+          "net_r": 3.07179
+        },
+        "skipped": {
+          "daily": 194,
+          "distance": 41,
+          "no_add": 24,
+          "obstacle": 86,
+          "spacing": 15,
+          "spread": 3
+        },
+        "losses": 96,
+        "exits": {
+          "stop": 91,
+          "target": 57,
+          "time": 21
+        },
+        "month_n": {
+          "2026-09": 51,
+          "2026-10": 48,
+          "2026-11": 70
+        },
+        "month_r": {
+          "2026-09": -13.378861,
+          "2026-10": 3.851738,
+          "2026-11": 16.910171
+        },
+        "month_usd": {
+          "2026-09": -12.5694,
+          "2026-10": 3.567,
+          "2026-11": 15.7526
+        },
+        "days": 61,
+        "active_days": 44,
+        "best_day_usd": 5.5453,
+        "worst_day_usd": -2.9532,
+        "ex_best_day_usd": 1.2049,
+        "max_stop_budget_pct": 0.09994972,
+        "profit_factor_usd": 1.074584,
+        "lot_min": 0.1,
+        "lot_median": 0.22,
+        "lot_max": 0.46,
+        "balance": 1006.7502,
+        "net_usd": 6.7502,
+        "return_pct": 0.67502,
+        "equity_drawdown_pct": 1.698673,
+        "closed_drawdown_pct": 1.61768,
+        "trades_per_day": 2.770492,
+        "day_histogram": {
+          "0": 17,
+          "1": 6,
+          "2": 4,
+          "3": 9,
+          "4": 14,
+          "5": 1,
+          "6": 6,
+          "7": 1,
+          "8": 3
+        },
+        "sl_median": 4.09,
+        "tp_median": 7.47,
+        "minutes_median": 9.0,
+        "full_targets": 113,
+        "fees_and_slippage_usd": 10.3842,
+        "spread_usd": 8.4612
+      },
+      "stress": {
+        "slow": false,
+        "reward": 2,
+        "minutes": 30,
+        "slots": 2,
+        "cost": 2,
+        "delay": 0,
+        "spread": 0.22,
+        "initial": 1000,
+        "risk_pct": 0.1,
+        "signals": 532,
+        "closed": 168,
+        "wins": 72,
+        "net_r": -2.668411,
+        "closed_drawdown_r": 20.211615,
+        "profit_factor": 0.97334,
+        "buy": {
+          "n": 75,
+          "net_r": -3.040231
+        },
+        "sell": {
+          "n": 93,
+          "net_r": 0.37182
+        },
+        "adds": {
+          "n": 9,
+          "net_r": 2.423886
+        },
+        "skipped": {
+          "daily": 195,
+          "distance": 41,
+          "no_add": 24,
+          "obstacle": 86,
+          "spacing": 15,
+          "spread": 3
+        },
+        "losses": 96,
+        "exits": {
+          "stop": 90,
+          "target": 57,
+          "time": 21
+        },
+        "month_n": {
+          "2026-09": 50,
+          "2026-10": 48,
+          "2026-11": 70
+        },
+        "month_r": {
+          "2026-09": -15.230207,
+          "2026-10": 0.602851,
+          "2026-11": 11.958945
+        },
+        "month_usd": {
+          "2026-09": -13.6913,
+          "2026-10": 0.6196,
+          "2026-11": 10.6194
+        },
+        "days": 61,
+        "active_days": 44,
+        "best_day_usd": 4.8097,
+        "worst_day_usd": -3.0236,
+        "ex_best_day_usd": -7.262,
+        "max_stop_budget_pct": 0.09996917,
+        "profit_factor_usd": 0.972528,
+        "lot_min": 0.09,
+        "lot_median": 0.21,
+        "lot_max": 0.41,
+        "balance": 997.5477,
+        "net_usd": -2.4523,
+        "return_pct": -0.24523,
+        "equity_drawdown_pct": 1.905058,
+        "closed_drawdown_pct": 1.79275,
+        "trades_per_day": 2.754098,
+        "day_histogram": {
+          "0": 17,
+          "1": 6,
+          "2": 4,
+          "3": 9,
+          "4": 14,
+          "5": 2,
+          "6": 5,
+          "7": 1,
+          "8": 3
+        },
+        "sl_median": 4.085,
+        "tp_median": 7.455,
+        "minutes_median": 9.0,
+        "full_targets": 112,
+        "fees_and_slippage_usd": 19.2564,
+        "spread_usd": 7.8452
+      },
+      "worst_net_usd": -2.4523,
+      "worst_dd": 1.905058,
+      "eligible": false
+    }
+  }
+}

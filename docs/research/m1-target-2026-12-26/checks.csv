@@ -1,0 +1,13 @@
+test,mask,minutes,target,early,later,wide,stress,twelve22,twelve37,higher_net,drawdown_ok,sample,passed
+Covered,0,30,3,False,True,True,True,False,False,False,True,True,False
+LossHedge,0,30,3,False,True,False,True,False,False,False,True,True,False
+01,1,30,3,False,False,False,False,False,False,False,True,True,False
+02,2,30,3,False,False,False,False,False,False,False,True,True,False
+03,4,30,3,True,True,True,True,False,False,False,True,False,False
+04,8,30,3,False,True,False,False,False,False,False,False,True,False
+05,16,30,3,False,True,True,True,False,False,False,False,True,False
+06,0,60,3,False,True,True,True,False,False,True,False,True,False
+07,0,60,4,False,True,True,True,False,False,True,False,True,False
+08,8,60,4,False,True,False,False,False,False,False,False,True,False
+09,16,60,4,False,True,True,True,False,False,True,False,True,False
+10,10,60,4,False,True,False,False,False,False,False,True,False,False

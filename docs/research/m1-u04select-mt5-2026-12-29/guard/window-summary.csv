@@ -1,0 +1,5 @@
+model,runs,positive,high_positive,both_costs,halves_both_costs,median,high_median,worst_dd,max_flat
+E03Q,84,83,53,53,37,25.0963,8.5243,3.469479,1059.6558
+ESwitch,84,77,68,68,33,32.8261,17.2361,3.891129,1091.5303
+EGuard,84,77,45,45,21,27.6551,5.8962,3.897922,1087.7864
+EHalf,84,74,45,45,24,22.8279,6.2102,3.77587,1080.2475

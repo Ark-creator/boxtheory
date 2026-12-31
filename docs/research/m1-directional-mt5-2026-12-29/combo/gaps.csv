@@ -1,0 +1,4 @@
+code,jump_pct,trades,held_minutes,held_days,peak_exposure,max_loss_pct,max_loss_usd,lowest_uncapped_mark,at_least_20_pct,crossed_any,crossed_all,margin_warning,margin_days,margin_only,nonpositive,nonpositive_days,buy_max_loss_pct,sell_max_loss_pct,trail_updates,eligible_tickets,trailed_tickets,buy_updates,sell_updates,peak_gross,cap_reductions,buys,sells,new_buys,scaled
+BearRisk-P35,0.5,215,4352,104,4.047314,2.023929,27.0137,979.6148,0,4142,4037,0,0,0,0,0,0.99978,2.023929,192,215,58,96,96,3.99989732,203,103,112,0,103
+BearRisk-P35,1.0,215,4352,104,4.047314,4.047857,54.0274,969.9716,0,4309,4308,0,0,0,0,0,1.999083,4.047857,192,215,58,96,96,3.99989732,203,103,112,0,103
+BearRisk-P35,2.0,215,4352,104,4.047314,8.094838,108.0548,941.4914,0,4350,4350,0,0,0,0,0,3.997688,8.094838,192,215,58,96,96,3.99989732,203,103,112,0,103

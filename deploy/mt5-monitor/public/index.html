@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>GoldLogic · Account monitor</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true"><path fill="#eab766" d="M18 1 34 10 27 14 18 9 9 14 9 23 18 28 26 24 26 20 18 24 12 20 33 9 33 28 18 36 2 27 2 10Z"/></svg>GoldLogic</div>
+      <span class="muted sub">Account monitor</span>
+      <span class="readonly">Read only</span>
+    </header>
+    <section id="notice">
+      <div><b id="state" role="status">Waiting for a demo snapshot</b><p id="detail">Order entry is unavailable here.</p></div>
+      <select id="examples" aria-label="Choose a historical example" hidden></select>
+    </section>
+    <div class="metrics">
+      <article><span>Balance</span><strong id="balance">—</strong></article>
+      <article><span>Equity</span><strong id="equity">—</strong></article>
+      <article><span>Open gold P&amp;L</span><strong id="pnl">—</strong></article>
+      <article><span>Gold positions</span><strong id="count">—</strong></article>
+    </div>
+    <div class="columns">
+      <section class="card market">
+        <div class="row">
+          <div><h1>XAUUSD-STDc <span class="tf">M1</span></h1><span id="time">Broker time unavailable</span></div>
+          <div class="prices"><div>Bid<b id="bid">—</b></div><div>Ask<b id="ask">—</b></div></div>
+        </div>
+        <div class="row tools">
+          <span id="spread">Spread —</span>
+          <div id="ranges" role="group" aria-label="Number of closed candles to display">
+            <button aria-pressed="false" data-n="30">30</button>
+            <button aria-pressed="true" data-n="60">60</button>
+            <button aria-pressed="false" data-n="90">90</button>
+          </div>
+        </div>
+        <div class="plot">
+          <svg id="chart" role="img" aria-label="One-minute candlesticks for gold with levels for the selected position"></svg>
+          <p id="empty">No prices received</p>
+        </div>
+        <div id="ohlc" class="mono">Move over or tap a candle to inspect it.</div>
+        <div id="legend" class="row"><span>Closed M1 candles</span><span>Broker time</span></div>
+      </section>
+      <section class="card book">
+        <div class="row"><h2>Open positions</h2><small id="currency">Gold only</small></div>
+        <div id="positions"><p>Waiting for the terminal.</p></div>
+        <p class="muted" id="hint">Select a position to see its levels on the chart.</p>
+      </section>
+    </div>
+    <footer><span id="source">MT5 demo monitor</span><span id="foot">Confirm balances and orders directly in MT5. This page cannot open, change or close trades.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>

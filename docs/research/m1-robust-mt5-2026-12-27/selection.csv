@@ -1,0 +1,34 @@
+code,mask,eligible,score,worst_dd,min_trades,rules,selected
+S06,0,True,1.02918375,10.333484,105,,False
+P12,0,True,1.48522375,12.102517,100,Carry one loss,False
+W6,31,False,-0.80247125,16.187797,88,Skip extremes | EMA pullbacks | Volatility sizing | Partial exits | Execution filter,False
+B01,1,True,0.22538875,12.156125,102,Skip extremes,False
+B02,2,True,0.24881375,13.127184,108,EMA pullbacks,False
+B03,3,False,-0.50913125,15.526656,105,Skip extremes | EMA pullbacks,False
+B04,4,True,0.60257125,11.135987,106,Volatility sizing,False
+B05,5,False,-0.14303,12.003592,102,Skip extremes | Volatility sizing,False
+B06,6,False,-0.05840875,12.260632,109,EMA pullbacks | Volatility sizing,False
+B07,7,False,-0.77089875,15.750911,105,Skip extremes | EMA pullbacks | Volatility sizing,False
+B08,8,True,0.334825,9.812975,106,Partial exits,False
+B09,9,False,-0.548255,13.238412,102,Skip extremes | Partial exits,False
+B10,10,False,-0.3339975,12.605974,109,EMA pullbacks | Partial exits,False
+B11,11,False,-1.1806325,18.161846,105,Skip extremes | EMA pullbacks | Partial exits,False
+B12,12,False,-0.1370725,9.474849,107,Volatility sizing | Partial exits,False
+B13,13,False,-0.7221375,14.071119,103,Skip extremes | Volatility sizing | Partial exits,False
+B14,14,False,-0.70882625,13.520765,110,EMA pullbacks | Volatility sizing | Partial exits,False
+B15,15,False,-1.26421375,17.905549,106,Skip extremes | EMA pullbacks | Volatility sizing | Partial exits,False
+B16,16,True,0.64771125,10.140615,85,Execution filter,True
+B17,17,True,0.1495875,12.537636,82,Skip extremes | Execution filter,False
+B18,18,False,-0.052695,12.939101,89,EMA pullbacks | Execution filter,False
+B19,19,False,-0.52648375,15.38607,86,Skip extremes | EMA pullbacks | Execution filter,False
+B20,20,True,0.59579875,12.382108,88,Volatility sizing | Execution filter,False
+B21,21,True,0.0383675,13.255126,84,Skip extremes | Volatility sizing | Execution filter,False
+B22,22,True,0.07462375,11.419516,92,EMA pullbacks | Volatility sizing | Execution filter,False
+B23,23,False,-0.46132875,14.921803,88,Skip extremes | EMA pullbacks | Volatility sizing | Execution filter,False
+B24,24,True,0.40033625,10.551606,87,Partial exits | Execution filter,False
+B25,25,False,-0.2531625,12.681198,83,Skip extremes | Partial exits | Execution filter,False
+B26,26,False,-0.29767875,11.427965,90,EMA pullbacks | Partial exits | Execution filter,False
+B27,27,False,-0.90946625,16.499113,86,Skip extremes | EMA pullbacks | Partial exits | Execution filter,False
+B28,28,True,0.15069875,10.244808,89,Volatility sizing | Partial exits | Execution filter,False
+B29,29,False,-0.28494375,13.41014,85,Skip extremes | Volatility sizing | Partial exits | Execution filter,False
+B30,30,False,-0.38760625,12.625107,92,EMA pullbacks | Volatility sizing | Partial exits | Execution filter,False

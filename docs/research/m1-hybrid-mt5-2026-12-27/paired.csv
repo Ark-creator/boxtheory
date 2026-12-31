@@ -1,0 +1,157 @@
+against,regime,cost,profile,runs,higher_net,lower_dd,joint,median_net_change,median_dd_change,new_both_only,old_both_only
+U04,All,base,P20,768,453,717,449,17.73725,-4.840206,102,72
+V04,All,base,P20,768,306,113,94,-9.64595,1.515079,73,106
+U04,All,base,P35,768,440,755,440,27.346,-9.207365,104,87
+V04,All,base,P35,768,291,125,104,-15.4264,1.97517,72,132
+U04,All,base,P40,768,443,759,443,32.10045,-10.456409,107,89
+V04,All,base,P40,768,283,115,94,-16.58695,2.050709,75,135
+U04,All,stress,P20,768,535,747,534,37.80295,-5.683304,141,54
+V04,All,stress,P20,768,389,191,145,0.58235,0.540973,88,55
+U04,All,stress,P35,768,515,766,515,58.478,-10.190112,164,51
+V04,All,stress,P35,768,368,187,152,0.0,0.781736,99,70
+U04,All,stress,P40,768,514,765,514,60.6873,-11.453197,157,58
+V04,All,stress,P40,768,372,178,146,0.0,0.804048,94,71
+U04,Mixed blocks,base,P20,64,26,56,25,-23.8349,-3.597217,5,7
+V04,Mixed blocks,base,P20,64,15,6,4,-27.8605,1.525968,4,14
+U04,Mixed blocks,base,P35,64,25,60,25,-53.16825,-7.822493,6,13
+V04,Mixed blocks,base,P35,64,16,6,5,-37.00465,2.674147,2,16
+U04,Mixed blocks,base,P40,64,23,61,23,-77.90895,-8.830966,8,15
+V04,Mixed blocks,base,P40,64,9,4,3,-41.13975,2.546481,3,19
+U04,Mixed blocks,stress,P20,64,38,60,38,11.0037,-5.230388,14,9
+V04,Mixed blocks,stress,P20,64,27,16,8,-5.26145,0.505071,4,4
+U04,Mixed blocks,stress,P35,64,35,63,35,17.3145,-8.950037,15,8
+V04,Mixed blocks,stress,P35,64,28,15,11,-8.24405,0.974849,7,6
+U04,Mixed blocks,stress,P40,64,33,63,33,4.49505,-9.917942,14,9
+V04,Mixed blocks,stress,P40,64,22,16,12,-16.8205,1.383017,6,6
+U04,Upward pressure,base,P20,64,57,64,57,57.36955,-6.416158,12,3
+V04,Upward pressure,base,P20,64,30,7,6,-4.4705,1.495996,5,9
+U04,Upward pressure,base,P35,64,51,64,51,77.8376,-12.434534,13,2
+V04,Upward pressure,base,P35,64,24,13,12,-11.2302,1.615489,4,13
+U04,Upward pressure,base,P40,64,49,64,49,93.3519,-14.441709,10,4
+V04,Upward pressure,base,P40,64,26,12,11,-12.11235,1.513776,6,13
+U04,Upward pressure,stress,P20,64,60,64,60,89.9655,-9.041372,16,1
+V04,Upward pressure,stress,P20,64,40,20,19,8.6579,0.470949,10,6
+U04,Upward pressure,stress,P35,64,60,64,60,152.70955,-15.045939,20,0
+V04,Upward pressure,stress,P35,64,41,15,15,12.13645,0.50282,10,5
+U04,Upward pressure,stress,P40,64,59,64,59,162.80105,-16.954057,22,0
+V04,Upward pressure,stress,P40,64,43,19,18,17.5027,0.401595,12,4
+U04,Downward pressure,base,P20,64,26,61,26,-35.21105,-4.917644,8,14
+V04,Downward pressure,base,P20,64,9,1,1,-50.30295,2.553912,1,15
+U04,Downward pressure,base,P35,64,33,63,33,2.7553,-9.334172,6,7
+V04,Downward pressure,base,P35,64,8,2,2,-67.07405,3.129899,0,20
+U04,Downward pressure,base,P40,64,30,64,30,-13.5084,-11.161767,4,6
+V04,Downward pressure,base,P40,64,8,1,1,-70.9388,2.995273,0,22
+U04,Downward pressure,stress,P20,64,40,63,40,27.5944,-6.945443,13,7
+V04,Downward pressure,stress,P20,64,37,14,11,2.65335,0.339483,7,3
+U04,Downward pressure,stress,P35,64,48,64,48,78.2611,-12.957224,18,3
+V04,Downward pressure,stress,P35,64,32,23,18,0.8639,0.19821,8,5
+U04,Downward pressure,stress,P40,64,45,64,45,62.8482,-13.232269,17,5
+V04,Downward pressure,stress,P40,64,32,23,17,-0.44535,0.222989,6,5
+U04,Rally then decline,base,P20,64,42,64,42,36.90985,-6.994722,13,0
+V04,Rally then decline,base,P20,64,16,6,5,-24.8222,1.794209,5,10
+U04,Rally then decline,base,P35,64,43,63,43,56.90465,-12.453856,11,1
+V04,Rally then decline,base,P35,64,17,11,9,-29.85515,2.474264,3,10
+U04,Rally then decline,base,P40,64,42,64,42,81.3393,-13.638488,12,2
+V04,Rally then decline,base,P40,64,17,9,8,-33.03275,2.505915,3,9
+U04,Rally then decline,stress,P20,64,51,64,51,82.44705,-9.783124,11,0
+V04,Rally then decline,stress,P20,64,27,19,14,-3.1929,0.543993,5,6
+U04,Rally then decline,stress,P35,64,50,64,50,132.02075,-16.314172,15,3
+V04,Rally then decline,stress,P35,64,36,22,19,4.4759,0.431416,8,6
+U04,Rally then decline,stress,P40,64,49,64,49,150.4413,-18.545096,15,4
+V04,Rally then decline,stress,P40,64,36,24,21,5.2792,0.431363,7,6
+U04,Decline then rally,base,P20,64,44,61,44,28.4726,-7.210392,14,1
+V04,Decline then rally,base,P20,64,19,7,4,-20.13225,1.374203,7,10
+U04,Decline then rally,base,P35,64,47,64,47,85.7482,-13.013805,14,2
+V04,Decline then rally,base,P35,64,12,8,3,-24.2206,1.654956,5,12
+U04,Decline then rally,base,P40,64,48,64,48,135.0708,-15.585086,17,2
+V04,Decline then rally,base,P40,64,11,8,3,-26.9726,1.773091,5,11
+U04,Decline then rally,stress,P20,64,55,64,55,77.7792,-8.762364,22,4
+V04,Decline then rally,stress,P20,64,44,21,16,13.3473,0.269664,11,3
+U04,Decline then rally,stress,P35,64,58,64,58,131.3372,-14.834017,26,4
+V04,Decline then rally,stress,P35,64,41,23,19,19.13155,0.412636,12,4
+U04,Decline then rally,stress,P40,64,59,64,59,162.55385,-16.471713,26,1
+V04,Decline then rally,stress,P40,64,41,20,16,18.87805,0.255915,12,4
+U04,Quiet range,base,P20,64,52,64,52,50.92385,-5.583106,6,4
+V04,Quiet range,base,P20,64,34,17,14,1.0754,0.246462,8,0
+U04,Quiet range,base,P35,64,52,64,52,91.10405,-10.594995,4,4
+V04,Quiet range,base,P35,64,35,14,13,4.36795,0.438393,6,0
+U04,Quiet range,base,P40,64,53,64,53,94.2211,-11.858938,5,2
+V04,Quiet range,base,P40,64,35,15,14,6.2727,0.426137,7,0
+U04,Quiet range,stress,P20,64,45,64,45,25.3393,-3.64052,1,3
+V04,Quiet range,stress,P20,64,24,17,11,0.0,0.0,2,0
+U04,Quiet range,stress,P35,64,41,64,41,33.12605,-6.396955,2,4
+V04,Quiet range,stress,P35,64,20,13,8,0.0,0.0,2,0
+U04,Quiet range,stress,P40,64,42,64,42,39.41,-7.438625,1,4
+V04,Quiet range,stress,P40,64,20,11,7,0.0,0.0,1,0
+U04,Fast whipsaw,base,P20,64,30,57,28,-2.83185,-2.183951,7,11
+V04,Fast whipsaw,base,P20,64,47,5,5,26.18835,2.023203,18,4
+U04,Fast whipsaw,base,P35,64,29,64,29,-7.1904,-4.718617,10,12
+V04,Fast whipsaw,base,P35,64,49,5,5,44.5791,2.938721,20,3
+U04,Fast whipsaw,base,P40,64,30,64,30,-7.6326,-5.489815,10,10
+V04,Fast whipsaw,base,P40,64,50,3,3,45.58205,3.219504,21,3
+U04,Fast whipsaw,stress,P20,64,33,60,33,6.39015,-2.27434,11,9
+V04,Fast whipsaw,stress,P20,64,55,3,3,34.10885,1.863946,22,0
+U04,Fast whipsaw,stress,P35,64,32,64,32,-0.11115,-4.821342,10,7
+V04,Fast whipsaw,stress,P35,64,54,2,2,54.8241,2.833432,21,0
+U04,Fast whipsaw,stress,P40,64,33,64,33,13.5468,-5.972071,10,6
+V04,Fast whipsaw,stress,P40,64,54,1,1,54.1591,3.200726,20,0
+U04,Alternating volatility,base,P20,64,37,61,37,20.7201,-3.831567,8,6
+V04,Alternating volatility,base,P20,64,38,16,15,4.7283,1.097633,5,8
+U04,Alternating volatility,base,P35,64,29,63,29,-11.3761,-7.312483,11,9
+V04,Alternating volatility,base,P35,64,36,16,15,9.2824,1.203517,8,12
+U04,Alternating volatility,base,P40,64,33,63,33,11.09985,-8.2177,14,10
+V04,Alternating volatility,base,P40,64,33,13,12,5.59125,1.430451,8,11
+U04,Alternating volatility,stress,P20,64,33,62,33,4.83355,-3.204924,10,6
+V04,Alternating volatility,stress,P20,64,31,16,11,-4.4075,0.88015,5,9
+U04,Alternating volatility,stress,P35,64,26,64,26,-21.3417,-6.582299,10,9
+V04,Alternating volatility,stress,P35,64,25,9,8,-8.1057,1.545801,5,11
+U04,Alternating volatility,stress,P40,64,30,64,30,-16.842,-8.37143,9,8
+V04,Alternating volatility,stress,P40,64,30,10,9,-10.3115,1.685266,5,11
+U04,Jump and recoil,base,P20,64,26,55,25,-19.3466,-3.151945,2,7
+V04,Jump and recoil,base,P20,64,16,10,8,-35.56615,1.827173,1,11
+U04,Jump and recoil,base,P35,64,22,62,22,-54.48245,-6.706609,3,13
+V04,Jump and recoil,base,P35,64,13,9,7,-45.8196,2.564311,1,14
+U04,Jump and recoil,base,P40,64,21,62,21,-68.34905,-8.360687,1,13
+V04,Jump and recoil,base,P40,64,13,8,6,-52.17085,3.148445,1,15
+U04,Jump and recoil,stress,P20,64,40,60,40,30.1674,-5.194972,14,5
+V04,Jump and recoil,stress,P20,64,21,15,10,-10.2926,0.657836,6,7
+U04,Jump and recoil,stress,P35,64,38,64,38,36.93465,-9.59094,13,6
+V04,Jump and recoil,stress,P35,64,22,22,18,-17.0161,1.005127,8,9
+U04,Jump and recoil,stress,P40,64,36,64,36,22.24725,-11.315714,11,9
+V04,Jump and recoil,stress,P40,64,22,16,14,-17.4787,1.101737,7,10
+U04,Jump and continuation,base,P20,64,30,54,30,-16.82665,-4.52478,2,13
+V04,Jump and continuation,base,P20,64,17,9,5,-24.51125,2.041582,1,14
+U04,Jump and continuation,base,P35,64,32,62,32,-12.65075,-7.815262,3,12
+V04,Jump and continuation,base,P35,64,19,7,3,-34.17855,3.117144,3,18
+U04,Jump and continuation,base,P40,64,30,62,30,-13.01605,-10.973377,3,13
+V04,Jump and continuation,base,P40,64,18,10,4,-37.49245,3.169301,2,17
+U04,Jump and continuation,stress,P20,64,47,62,47,37.8199,-6.053306,10,4
+V04,Jump and continuation,stress,P20,64,27,16,12,-6.3755,0.739481,4,6
+U04,Jump and continuation,stress,P35,64,43,64,43,70.87075,-11.418038,12,2
+V04,Jump and continuation,stress,P35,64,25,17,11,-10.5328,1.073672,7,12
+U04,Jump and continuation,stress,P40,64,42,64,42,45.0056,-12.667815,12,6
+V04,Jump and continuation,stress,P40,64,25,14,10,-18.4245,0.999923,8,11
+U04,Quiet then breakout,base,P20,64,37,59,37,17.5547,-4.865611,18,4
+V04,Quiet then breakout,base,P20,64,37,16,16,9.73455,1.163499,12,5
+U04,Quiet then breakout,base,P35,64,29,64,29,-9.4622,-9.112926,19,7
+V04,Quiet then breakout,base,P35,64,36,21,19,9.8164,1.135816,14,8
+U04,Quiet then breakout,base,P40,64,37,64,37,31.42765,-10.053506,18,6
+V04,Quiet then breakout,base,P40,64,37,19,18,9.8997,1.205705,13,8
+U04,Quiet then breakout,stress,P20,64,43,61,42,32.8376,-4.935169,12,4
+V04,Quiet then breakout,stress,P20,64,28,15,13,-5.2784,0.894173,7,9
+U04,Quiet then breakout,stress,P35,64,37,63,37,16.6542,-8.717062,16,3
+V04,Quiet then breakout,stress,P35,64,25,14,13,-8.59105,1.231859,5,10
+U04,Quiet then breakout,stress,P40,64,37,62,37,41.8843,-9.728671,13,4
+V04,Quiet then breakout,stress,P40,64,26,12,11,-9.4483,1.31949,4,11
+U04,Random direction,base,P20,64,46,61,46,37.57745,-5.910285,7,2
+V04,Random direction,base,P20,64,28,13,11,-3.96375,1.70725,6,6
+U04,Random direction,base,P35,64,48,62,48,63.36255,-10.816931,4,5
+V04,Random direction,base,P35,64,26,13,11,-7.60085,2.54165,6,6
+U04,Random direction,base,P40,64,47,63,47,70.6979,-12.538679,5,6
+V04,Random direction,base,P40,64,26,13,11,-7.89915,2.422729,6,7
+U04,Random direction,stress,P20,64,50,63,50,41.25115,-6.734723,7,2
+V04,Random direction,stress,P20,64,28,19,17,-5.2519,0.951308,5,2
+U04,Random direction,stress,P35,64,47,64,47,105.223,-13.167602,7,2
+V04,Random direction,stress,P35,64,19,12,10,-11.258,1.701346,6,2
+U04,Random direction,stress,P40,64,49,64,49,108.1727,-15.248193,7,2
+V04,Random direction,stress,P40,64,21,12,10,-13.3653,1.606518,6,3

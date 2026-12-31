@@ -1,0 +1,4 @@
+model,full_profit,july_profit,older_nonnegative,historical_dd,both_costs,both_medians,simulated_dd,recorded_quotes,adverse_gap,passed,total,passed_all
+UEdef,True,True,False,True,False,False,True,False,True,5,9,False
+UE48,True,False,False,True,False,False,False,False,True,3,9,False
+UE80,True,False,False,False,False,False,False,False,False,1,9,False

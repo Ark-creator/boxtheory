@@ -1,0 +1,34 @@
+code,parent,eligible,score,average,worst_dd,min_trades,description,selected
+S06,S06,False,0.0,0.0,10.333484,105,Unchanged control,False
+P12,P12,False,0.0,0.0,12.102517,100,Unchanged control,False
+W6,W6,False,0.0,0.0,16.187797,88,Unchanged control,False
+B02,B02,False,0.0,0.0,13.127184,108,Unchanged control,False
+B18,B18,False,0.0,0.0,12.939101,89,Unchanged control,False
+U01,B02,True,-14.515036,-4.90507575,6.403534,112,6x gross exposure limit,False
+U02,B02,False,-2.619551,-1.782331,10.696391,112,10x gross exposure limit,False
+U03,B02,True,-22.538106,-9.7484365,10.493547,115,Risk reduction at 3% and 6% drawdown,False
+U04,B02,True,0.524929,0.6693965,12.505175,110,Half size on low ATR pullbacks,True
+U05,B02,True,-39.04048,-18.8067525,11.942123,96,Pause after two daily losses,False
+U06,B02,True,-15.978785,-8.471378,11.874908,116,Half size against M30,False
+U07,B02,True,-9.174891,-4.572773,12.709576,100,Ten-minute pause after a loss,False
+U08,B02,True,-3.935216,-0.9902585,13.129035,108,5R ceiling on strong signals,False
+U09,B02,True,-8.410452,-0.9143955,12.981622,109,5R ceiling,False
+U10,B02,True,-13.284557,-5.6162235,11.805984,107,M30 confirmation on pullbacks,False
+U11,B02,True,-13.541085,-6.4769125,13.127184,108,Two tickets maximum,False
+U12,B02,True,0.0,0.53122,13.127184,108,Half size on high-cost trades,False
+U13,B02,True,-13.887838,-5.08770275,9.084454,113,"10x limit, drawdown sizing and 5R",False
+U14,B02,True,-16.551409,-5.649643,6.449231,112,"6x limit, low ATR sizing and strong 5R",False
+T01,B18,True,-15.524882,-3.5126225,7.148485,97,6x gross exposure limit,False
+T02,B18,False,-5.078948,-0.6938235,11.008359,96,10x gross exposure limit,False
+T03,B18,True,-21.280661,-8.41083575,10.458851,95,Risk reduction at 3% and 6% drawdown,False
+T04,B18,False,-0.546552,-0.2599765,12.794915,91,Half size on low ATR pullbacks,False
+T05,B18,True,-38.686604,-16.599533,11.416318,81,Pause after two daily losses,False
+T06,B18,False,-12.436327,-7.10438625,11.937692,97,Half size against M30,False
+T07,B18,False,-11.127723,-5.573732,12.663733,83,Ten-minute pause after a loss,False
+T08,B18,False,-3.870066,-1.645847,12.921501,89,5R ceiling on strong signals,False
+T09,B18,True,-9.257996,-0.80230625,10.747585,90,5R ceiling,False
+T10,B18,False,-15.05635,-7.254925,11.633381,88,M30 confirmation on pullbacks,False
+T11,B18,False,-13.407045,-6.43456,12.939101,89,Two tickets maximum,False
+T12,B18,False,0.0,0.0,12.939101,89,Half size on high-cost trades,False
+T13,B18,True,-20.105109,-6.43362975,10.607297,97,"10x limit, drawdown sizing and 5R",False
+T14,B18,True,-15.139809,-3.2061325,6.75433,97,"6x limit, low ATR sizing and strong 5R",False

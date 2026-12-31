@@ -1,0 +1,17 @@
+model,design,positive_both,worst_median
+F120,short,2,-124.75595
+F120,long,5,-122.57075
+A120,short,1,-56.5236
+A120,long,1,-57.6949
+J18,short,3,-63.245
+J18,long,5,-72.36805
+M12,short,0,-58.32805
+M12,long,0,-66.15255
+M48,short,0,-47.88585
+M48,long,0,-57.6805
+D1,short,1,-47.2079
+D1,long,2,-54.8896
+D2,short,0,-48.85195
+D2,long,0,-57.7737
+D3,short,0,-63.23215
+D3,long,0,-58.12955

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold M1 · Ten rounds under review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f1;color:#153536;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#123538;color:white;padding:29px 0}main,header>div{width:min(1110px,94%);margin:auto}
+h1,h2,p{margin:0}h1{font-size:clamp(27px,3.4vw,40px);line-height:1.17;letter-spacing:-.033em;margin:9px 0}
+header p{color:#dceceb}small{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+header small{color:#f8d89b}.gain{color:#00695e}.loss{color:#a23620}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+.cards>div,section{background:white;border:1px solid #d5dfda;padding:18px;border-radius:14px}
+.cards>div:last-child{background:#ffece1;border-color:#ebc3ad}
+strong{display:block;font-size:31px;letter-spacing:-.03em}section{margin-bottom:16px;padding:clamp(11px,2vw,22px)}
+h2{font-size:22px;letter-spacing:-.02em}p,.cards span,footer{font-size:14px;color:#465f60}
+section p{margin-top:6px}nav,#readout{display:flex;gap:8px 20px;align-items:center;flex-wrap:wrap}
+nav{margin-top:13px}label{display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--line);font-weight:650}
+input{accent-color:var(--line,#006e69);margin:0}input[type=checkbox]{width:17px;height:17px}
+.shade{display:inline-block;background:#fff0cd;padding:3px 8px;color:#75500c;font-size:13px;border-radius:4px}
+svg{display:block;width:100%;font:12px system-ui;fill:#455f60;touch-action:pan-y;cursor:crosshair}
+input[type=range]{display:block;width:calc(100% - 64px);margin:0 12px 10px 52px;cursor:pointer}
+#readout{background:#f0f5f3;border-radius:8px;padding:10px 14px;min-height:43px}
+.scroll{overflow:auto;margin:13px 0 8px}table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}
+td,th{text-align:right;padding:9px;border-bottom:1px solid #dde5e2;white-space:nowrap}
+th:first-child{text-align:left}thead th{background:#1d4143;color:white;font-size:13px}
+tbody th{background:white;font-weight:600;position:sticky;left:0}.selected>*{background:#fff0cd;font-weight:700}
+footer{padding:0 4px 32px}
+@media(max-width:960px){.cards{grid-template-columns:repeat(2,1fr)}.cards>div{padding:12px}}
+@media(max-width:640px){.cards{gap:7px}.cards span{font-size:12px;display:block}small{font-size:10px}strong{font-size:25px}
+table{font-size:13px}th:first-child{min-width:123px;max-width:155px;white-space:normal}nav{gap:10px}label{font-size:13px}}
+</style>
+<header><div><small>Gold · XAUUSD-STDc · 1 minute · 2026 · Simulated</small>
+<h1>Round 9 gained in development and lost on every other sample</h1>
+<p>Ten rounds · $1,000 starting balance · 0.10% risk per ticket · 500× leverage · No live trades</p></div></header>
+<main><div class="cards"><div><small>Development</small><strong class="gain">+$53.13</strong>
+  <span>158 trades · 0.65% drawdown</span></div><div><small>Earlier broker data</small><strong class="loss">−$72.61</strong>
+  <span>431 trades · 7.92% drawdown</span></div><div><small>Newest four days</small><strong class="loss">−$5.92</strong>
+  <span>12 trades · 0.68% drawdown</span></div><div><small>Full broker history</small><strong class="loss">−$34.98</strong>
+  <span>624 trades · 7.92% drawdown</span></div></div>
+<section><h2>End-of-day balances · 231 broker sessions</h2>
+<p>Feb 2 – Dec 22 · One continuous simulation per line at base costs. Move over the plot or use the slider to inspect a date.</p>
+<nav aria-label="Balance lines"><label style="--line:#a43c23"><input type="checkbox" checked>Round 9</label><label style="--line:#006e69"><input type="checkbox" checked>Round 19</label><label style="--line:#7751aa"><input type="checkbox" >Local 15</label><label style="--line:#3969bd"><input type="checkbox" >Local 15 trailing</label><span class="shade">Development · Sep 7 – Nov 30</span></nav>
+<svg id="plot" role="img" aria-label="Simulated USD balances with development shaded amber"></svg>
+<input type="range" id="cursor" min="0" max="230" value="230" aria-label="Trading date">
+<div id="readout" aria-live="polite"></div>
+<p>Round 19 is the original control. Local 15 adds 15-minute range reversals. Trailing adds a moving stop. The chart shows closing balances. Reported drawdowns include open positions and conservative intraminute extremes.</p></section>
+<section><h2>Round 9 failed validation</h2>
+<p>Each row restarts at $1,000. The tick dates overlap December and the second provider covers part of the earlier broker period. Do not sum these rows.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Sample</th><th>Days</th><th>Trades</th><th>Base net</th><th>Stress net</th><th>Wider net</th><th>Base drawdown</th></tr></thead>
+<tbody><tr class=""><th scope="row">Feb 2 – Sep 4</th><td>154</td>
+    <td>431</td><td class="loss">−$72.61</td><td class="loss">−$92.76</td><td class="loss">−$93.24</td>
+    <td>7.92%</td></tr><tr class="selected"><th scope="row">Sep 7 – Nov 30 · development</th><td>61</td>
+    <td>158</td><td class="gain">+$53.13</td><td class="gain">+$39.69</td><td class="gain">+$32.84</td>
+    <td>0.65%</td></tr><tr class=""><th scope="row">Dec 1 – 16</th><td>12</td>
+    <td>23</td><td class="loss">−$6.06</td><td class="loss">−$7.22</td><td class="loss">−$5.33</td>
+    <td>0.88%</td></tr><tr class=""><th scope="row">Dec 17 – 22 · newest</th><td>4</td>
+    <td>12</td><td class="loss">−$5.92</td><td class="loss">−$6.24</td><td class="loss">−$3.13</td>
+    <td>0.68%</td></tr><tr class=""><th scope="row">Dec 4 – 15 · broker ticks</th><td>8</td>
+    <td>16</td><td class="loss">−$2.86</td><td class="loss">−$3.67</td><td>—</td>
+    <td>0.68%</td></tr><tr class=""><th scope="row">Jul – Aug · Twelve Data</th><td>44</td>
+    <td>56</td><td class="loss">−$23.91</td><td class="loss">−$25.32</td><td>—</td>
+    <td>2.53%</td></tr><tr class=""><th scope="row">Feb 2 – Dec 22 · entire broker history</th><td>231</td>
+    <td>624</td><td class="loss">−$34.98</td><td class="loss">−$68.95</td><td class="loss">−$71.33</td>
+    <td>7.92%</td></tr></tbody></table></div>
+<p>Delaying tick entry by one second produced −$5.80 across 13 trades. All four newer days together produced −$5.92. Four days alone cannot establish a lasting result.</p></section>
+<section><h2>Ten development rounds · 61 broker sessions</h2>
+<p>Round 9 combined morning range failures and afternoon reversals after sharp moves. It had the highest minimum net profit across three cost models among eligible rounds.</p>
+<div class="scroll" tabindex="0"><table><thead><tr><th>Technique</th><th>Trades/day</th><th>Base net</th><th>Stress net</th><th>Wider net</th><th>Worst drawdown</th><th>Eligible</th></tr></thead>
+<tbody><tr class=""><th scope="row">1. Bollinger continuation</th>
+    <td>2.10</td><td class="gain">+$27.43</td><td class="gain">+$17.64</td><td class="gain">+$19.62</td>
+    <td>0.87%</td><td>Yes</td></tr><tr class=""><th scope="row">2. Require a squeeze first</th>
+    <td>1.82</td><td class="gain">+$35.57</td><td class="gain">+$26.65</td><td class="gain">+$25.95</td>
+    <td>0.73%</td><td>No</td></tr><tr class=""><th scope="row">3. Return inside the band</th>
+    <td>4.61</td><td class="loss">−$35.40</td><td class="loss">−$54.75</td><td class="loss">−$28.15</td>
+    <td>6.09%</td><td>No</td></tr><tr class=""><th scope="row">4. Five-minute shock reversal</th>
+    <td>4.56</td><td class="gain">+$5.80</td><td class="loss">−$12.67</td><td class="gain">+$23.23</td>
+    <td>3.57%</td><td>No</td></tr><tr class=""><th scope="row">5. Add slow-average alignment</th>
+    <td>3.46</td><td class="gain">+$20.34</td><td class="gain">+$4.71</td><td class="gain">+$37.71</td>
+    <td>1.85%</td><td>Yes</td></tr><tr class=""><th scope="row">6. Volatile afternoons only</th>
+    <td>2.33</td><td class="gain">+$46.89</td><td class="gain">+$35.29</td><td class="gain">+$28.75</td>
+    <td>1.13%</td><td>Yes</td></tr><tr class=""><th scope="row">7. Scale volatility to price</th>
+    <td>2.30</td><td class="gain">+$48.01</td><td class="gain">+$36.48</td><td class="gain">+$30.13</td>
+    <td>1.13%</td><td>Yes</td></tr><tr class=""><th scope="row">8. Add aligned range failures</th>
+    <td>3.23</td><td class="gain">+$46.21</td><td class="gain">+$31.09</td><td class="gain">+$31.76</td>
+    <td>1.32%</td><td>Yes</td></tr><tr class="selected"><th scope="row">9. Separate morning and afternoon signals</th>
+    <td>2.59</td><td class="gain">+$53.13</td><td class="gain">+$39.69</td><td class="gain">+$32.84</td>
+    <td>0.95%</td><td>Yes</td></tr><tr class=""><th scope="row">10. Stricter afternoon confirmation</th>
+    <td>2.54</td><td class="gain">+$50.89</td><td class="gain">+$37.72</td><td class="gain">+$30.56</td>
+    <td>0.95%</td><td>Yes</td></tr></tbody></table></div>
+<p>Eligibility required at least two trades per day on average, 30 active days, both directions, a gain in each base month, a gain under each cost setting and no more than 2% equity drawdown under any setting.</p></section>
+<footer><b>Costs and limits.</b> Broker bars assume $0.22 spread per ounce, recorded ticks use bid and ask, and Twelve Data assumes $0.37. Base costs include $0.10 slippage per fill and a $0.07 round-trip fee per ounce. Stress doubles slippage and fees. Wider uses a $0.32 spread on broker bars with base costs. These historical simulations offer no guarantee of future profits.</footer></main>
+<script>(function dashboard({dates,values,colors,labels,start,end}) {
+  const get = id => document.getElementById(id)
+  const svg = get('plot'), slider = get('cursor')
+  const inputs = Array.from(document.querySelectorAll('input[type=checkbox]'))
+  const active = () => inputs.map((el,i) => el.checked ? i : -1).filter(i => i >= 0)
+  const usd = n => '$' + n.toFixed(2)
+  const months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')
+  const month = d => months[+d.slice(5,7)-1]
+  const left = 58, top = 24, bottom = 269
+  let right, x, y
+  function select(index) {
+    const i = Math.max(0,Math.min(dates.length-1,index))
+    slider.value = i
+    const text = month(dates[i]) + ' ' + +dates[i].slice(-2)
+    slider.setAttribute('aria-valuetext',text)
+    get('readout').innerHTML = '<b>' + text + '</b>' + active().map(k =>
+      `<span style="color:${colors[k]}">${labels[k]} <b>${usd(values[i][k])}</b></span>`).join('')
+    get('markers').innerHTML = `<path stroke="#536765" stroke-dasharray="3 3" d="M${x(i)} ${top}V${bottom}"/>` +
+      active().map(k => `<circle cx="${x(i)}" cy="${y(values[i][k])}" r="4" stroke="white" fill="${colors[k]}"/>`).join('')
+  }
+  function draw() {
+    const width = Math.max(svg.clientWidth, 250)
+    right = width - 20
+    x = i => left + i * (right-left) / (dates.length-1)
+    const data = values.flat()
+    const lo = Math.floor((Math.min(...data)-2)/20)*20
+    const hi = Math.ceil((Math.max(...data)+2)/20)*20
+    y = n => bottom - (bottom-top)*(n-lo)/(hi-lo)
+    svg.setAttribute('viewBox','0 0 '+width+' 304')
+    const markup = [`<rect x="${x(start-.5)}" y="${top}" width="${x(end+.5)-x(start-.5)}" height="${bottom-top}" fill="#fff0cd"/>`]
+    let lastTick = -100
+    dates.forEach((date,i) => {
+      if ((!i || month(date) !== month(dates[i-1])) && x(i)-lastTick >= 38 && x(i) <= width-19) {
+        markup.push(`<text x="${x(i)}" y="290" text-anchor="middle">${month(date)}</text>`)
+        lastTick = x(i)
+      }
+    })
+    for (let n=lo; n<=hi; n+=20) {
+      markup.push(`<path d="M${left} ${y(n)}H${right}" stroke="${n===1000?'#718386':'#d9e1df'}"/><text x="${left-9}" y="${y(n)+4}" text-anchor="end">$${n}</text>`)
+    }
+    for (const k of active().reverse()) {
+      const points = values.map((row,i) => x(i).toFixed(2)+','+y(row[k]).toFixed(2)).join(' ')
+      markup.push(`<polyline points="${points}" fill="none" stroke="${colors[k]}" stroke-width="${k===0?2.7:1.95}" stroke-linejoin="round"/>`)
+    }
+    svg.innerHTML = markup.join('') + '<g id="markers"></g>'
+    select(+slider.value)
+  }
+  const point = event => {
+    const box = svg.getBoundingClientRect()
+    const px = (event.clientX-box.left) * (right+20)/box.width
+    select(Math.round((px-left)/(right-left)*(dates.length-1)))
+  }
+  svg.addEventListener('pointermove',point)
+  svg.addEventListener('pointerdown',point)
+  slider.addEventListener('input',() => select(+slider.value))
+  inputs.forEach(el => el.addEventListener('change',() => {
+    if (!active().length) el.checked = true
+    draw()
+  }))
+  window.addEventListener('resize',draw)
+  draw()
+})({"dates":["2026-02-02","2026-02-03","2026-02-04","2026-02-05","2026-02-06","2026-02-09","2026-02-10","2026-02-11","2026-02-12","2026-02-13","2026-02-16","2026-02-17","2026-02-18","2026-02-19","2026-02-20","2026-02-23","2026-02-24","2026-02-25","2026-02-26","2026-02-27","2026-03-02","2026-03-03","2026-03-04","2026-03-05","2026-03-06","2026-03-09","2026-03-10","2026-03-11","2026-03-12","2026-03-13","2026-03-16","2026-03-17","2026-03-18","2026-03-19","2026-03-20","2026-03-23","2026-03-24","2026-03-25","2026-03-26","2026-03-27","2026-03-30","2026-03-31","2026-04-01","2026-04-02","2026-04-06","2026-04-07","2026-04-08","2026-04-09","2026-04-10","2026-04-13","2026-04-14","2026-04-15","2026-04-16","2026-04-17","2026-04-20","2026-04-21","2026-04-22","2026-04-23","2026-04-24","2026-04-27","2026-04-28","2026-04-29","2026-04-30","2026-05-01","2026-05-04","2026-05-05","2026-05-06","2026-05-07","2026-05-08","2026-05-11","2026-05-12","2026-05-13","2026-05-14","2026-05-15","2026-05-18","2026-05-19","2026-05-20","2026-05-21","2026-05-22","2026-05-25","2026-05-26","2026-05-27","2026-05-28","2026-05-29","2026-06-01","2026-06-02","2026-06-03","2026-06-04","2026-06-05","2026-06-08","2026-06-09","2026-06-10","2026-06-11","2026-06-12","2026-06-15","2026-06-16","2026-06-17","2026-06-18","2026-06-19","2026-06-22","2026-06-23","2026-06-24","2026-06-25","2026-06-26","2026-06-29","2026-06-30","2026-07-01","2026-07-02","2026-07-03","2026-07-06","2026-07-07","2026-07-08","2026-07-09","2026-07-10","2026-07-13","2026-07-14","2026-07-15","2026-07-16","2026-07-17","2026-07-20","2026-07-21","2026-07-22","2026-07-23","2026-07-24","2026-07-27","2026-07-28","2026-07-29","2026-07-30","2026-07-31","2026-08-03","2026-08-04","2026-08-05","2026-08-06","2026-08-07","2026-08-10","2026-08-11","2026-08-12","2026-08-13","2026-08-14","2026-08-17","2026-08-18","2026-08-19","2026-08-20","2026-08-21","2026-08-24","2026-08-25","2026-08-26","2026-08-27","2026-08-28","2026-08-31","2026-09-01","2026-09-02","2026-09-03","2026-09-04","2026-09-07","2026-09-08","2026-09-09","2026-09-10","2026-09-11","2026-09-14","2026-09-15","2026-09-16","2026-09-17","2026-09-18","2026-09-21","2026-09-22","2026-09-23","2026-09-24","2026-09-25","2026-09-28","2026-09-29","2026-09-30","2026-10-01","2026-10-02","2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22"],"values":[[997.2403,1001.4781,997.2403,997.6101],[995.4551,1001.4781,998.1729,998.5427],[995.6734,1001.4781,996.4339,996.9462],[992.8446,1005.296,993.6212,995.1554],[992.8446,1005.296,990.7469,995.2856],[989.9246,1002.3695,987.8269,992.3656],[988.0047,1002.3695,986.6966,991.2353],[987.7083,1002.0575,983.8048,989.291],[987.4957,1002.0575,985.4396,990.3004],[990.0749,1002.0575,984.3764,989.2372],[990.0749,1002.0575,984.1879,989.0487],[986.9181,998.8865,981.0723,985.852],[986.9181,998.8865,979.2687,984.3014],[986.8014,1000.663,979.9285,984.9612],[987.7872,1002.6559,978.7815,983.8142],[984.8794,1002.4233,975.9574,980.9901],[986.653,1002.4233,979.2175,981.7244],[985.67,1002.4233,976.433,978.9399],[982.783,1002.4233,977.0268,979.5337],[981.977,1002.4233,976.2208,978.7277],[982.8323,1002.4233,978.1633,980.6702],[981.9071,1002.4233,975.3265,978.791],[980.9588,1002.4233,973.411,976.8636],[978.0838,1002.4233,971.9437,975.4162],[975.3532,1000.4496,969.2577,972.7302],[974.2921,1000.4496,969.9871,971.7651],[971.4106,1000.9122,968.8354,970.8791],[973.1259,1000.9122,968.725,971.8887],[973.4535,1000.9122,966.205,969.3687],[973.2678,999.957,965.1189,968.2826],[970.4274,999.3751,965.7014,968.8558],[968.0857,1000.2482,963.3815,966.9446],[965.2626,997.2799,960.5584,964.1215],[963.4013,995.4186,957.8589,963.2275],[960.5968,995.3123,956.8556,962.2242],[960.6058,996.014,958.0142,963.5553],[964.6522,996.014,960.298,965.9442],[965.2377,994.8384,957.4834,964.9088],[965.9163,992.9297,956.461,963.8864],[963.1264,993.6867,953.6711,961.0965],[965.5016,995.3974,954.5577,962.0009],[962.6737,996.3498,952.6013,960.001],[961.4973,993.4347,953.1189,960.5186],[960.4585,993.4347,952.0801,959.4798],[958.8335,993.4347,949.26,956.8417],[957.0768,993.4347,949.0679,958.7287],[958.6268,993.2513,946.3084,955.9165],[960.4545,993.2513,946.2189,955.827],[963.8075,996.7387,948.5748,956.9264],[963.2233,997.102,952.6048,961.0214],[962.0516,994.1601,951.4621,958.3799],[959.2387,994.1601,948.6657,955.5359],[963.229,995.814,952.5747,958.2584],[963.0781,995.814,951.4533,957.108],[962.882,995.814,948.656,956.9911],[964.587,997.6895,955.3732,962.3738],[965.2999,998.4272,957.7313,963.4223],[964.3477,998.4272,955.2111,961.8656],[964.4558,997.6048,955.2252,961.8997],[964.4558,997.6048,957.9438,962.2237],[965.5356,996.9077,956.8255,962.1763],[962.6671,997.4662,953.9914,959.3422],[962.4567,997.4662,951.1865,956.5373],[961.2353,997.4662,948.3889,953.9952],[962.4338,997.7945,945.5817,951.188],[964.1473,997.7945,946.3316,950.3713],[962.0553,995.8311,944.0771,949.2833],[965.2755,997.3336,949.735,954.5649],[962.4267,995.4284,946.9509,951.7481],[962.3166,996.8764,950.298,955.0952],[961.3837,996.8764,950.8746,955.6082],[961.9889,997.1132,951.41,956.1436],[961.1048,997.1132,949.4764,954.2325],[960.6229,994.2218,948.9602,953.3202],[962.4897,994.2218,950.091,953.126],[961.3596,994.2218,948.941,951.976],[961.2425,994.2218,950.0675,951.5297],[959.4285,994.2938,947.3627,950.0887],[957.5405,994.2938,944.6223,947.3483],[958.5211,995.2943,945.5456,948.2888],[956.7148,995.2943,944.6238,947.3673],[954.9133,992.365,943.5036,946.2471],[953.0201,992.365,942.0831,944.8266],[953.4609,992.8279,944.2206,947.1071],[952.5259,992.8279,943.0893,946.0377],[951.6011,992.8279,943.2649,946.1577],[952.3035,991.8514,944.6113,947.9342],[952.3035,991.8514,946.7977,950.1206],[950.6856,990.8599,946.7641,949.18],[949.7954,990.8599,947.8247,950.6696],[949.6125,988.9314,946.7097,951.0918],[946.8007,986.0341,943.9226,948.2741],[944.0131,984.1232,942.7753,948.0628],[945.5569,984.1232,944.9119,952.2886],[942.7832,981.2231,943.7401,951.1168],[940.9407,981.2231,943.2637,950.0771],[939.1285,979.2881,940.5114,947.2953],[943.8259,981.6145,939.3755,946.1097],[941.8005,978.7082,937.3581,944.0923],[941.8005,978.7082,934.5902,942.62],[939.5376,977.7794,933.5026,941.5921],[944.6655,981.0728,936.9189,946.4414],[946.1086,982.8189,939.0918,949.0131],[945.1811,982.8189,941.5173,951.4177],[943.4824,983.9412,941.4683,951.3359],[942.6229,985.0522,940.3158,950.1834],[944.0005,986.4954,940.6293,950.4556],[945.7955,989.4048,946.1726,954.3499],[946.0905,987.9627,946.436,954.5868],[948.5176,987.9627,946.2433,954.1462],[947.5942,987.9627,944.6336,952.5047],[951.168,988.4069,944.9888,953.4332],[951.168,988.4069,943.8531,952.3241],[950.2248,988.4069,945.582,952.4312],[948.294,985.5517,945.7147,952.5639],[948.3766,986.5412,946.5271,953.352],[948.3766,986.5412,949.7699,955.4013],[949.1206,986.3885,948.6706,954.4207],[948.9092,986.3885,947.5254,953.2755],[947.8459,986.3885,945.885,950.8086],[946.9855,983.4791,944.4801,949.4037],[947.8204,982.5177,943.5605,948.4841],[947.8204,982.5177,941.6302,946.5538],[946.6083,982.5177,943.0533,947.2159],[945.5355,981.5409,941.9391,946.1017],[944.8901,981.5409,941.0265,946.6174],[944.5572,981.2227,942.1104,947.6635],[943.2809,982.6199,941.7577,947.63],[943.2809,982.6199,940.5554,946.4277],[942.8031,981.6722,942.6571,947.6821],[941.8969,981.6722,943.4791,948.5041],[939.1517,978.8036,940.7339,945.7211],[936.3919,978.8036,938.9002,943.8874],[936.8612,981.1892,940.9818,946.0258],[936.8612,981.1892,940.9818,946.0258],[936.9917,981.2827,942.0357,947.0797],[934.3271,978.4001,941.9989,946.9933],[934.3271,978.4001,940.8264,945.8208],[934.3271,978.4001,943.1504,946.7569],[932.5125,978.4001,946.4813,950.0878],[931.605,978.4001,944.6579,949.699],[931.605,978.4001,943.6333,948.6744],[928.8904,975.5149,940.8444,945.854],[930.5392,977.2324,938.0703,945.8321],[927.8243,976.1133,935.3203,943.2907],[926.0161,976.1133,935.1316,943.102],[926.0161,976.1133,937.5127,943.9966],[925.7646,976.8784,939.6703,946.1542],[924.0075,974.9806,937.5744,944.0278],[922.3829,976.2444,938.741,945.3011],[927.8183,980.5729,936.7365,946.7083],[925.9967,979.6129,933.9913,943.9631],[926.7316,979.4679,932.2396,942.1829],[927.3896,978.5049,931.1358,939.832],[925.5647,977.5363,928.3959,938.9124],[926.2999,978.274,927.2972,936.2938],[926.2999,978.274,932.1688,939.6914],[927.63,978.274,935.863,943.3856],[928.3834,979.0335,934.7779,940.8147],[930.6978,979.8096,937.96,945.5523],[931.1458,979.8096,936.8392,944.3865],[933.5096,982.3474,938.3021,944.5463],[932.6222,982.3474,941.4024,947.7059],[932.4105,981.3758,938.6479,948.435],[932.4105,981.3758,942.4613,950.7987],[937.8962,984.8923,943.6851,952.0225],[941.2655,986.6463,946.8004,955.1378],[940.1567,985.4979,945.6097,953.9679],[942.7697,986.5491,948.0407,955.497],[943.9369,988.7604,945.2502,954.7601],[944.7971,988.7604,947.2259,956.3227],[943.5582,988.7604,944.6495,954.3915],[942.4096,988.7604,946.9624,956.7044],[941.4896,987.8036,944.2016,953.904],[941.4896,987.8036,946.1218,954.2555],[940.5836,987.8036,945.9541,954.0599],[940.5836,987.8036,945.0161,953.1219],[939.6728,987.8036,945.7197,953.8255],[939.6196,987.2163,945.1694,953.2752],[939.6196,987.2163,945.9466,954.0524],[939.6196,987.2163,946.6668,954.7726],[942.3099,991.0835,952.8612,959.4455],[943.9569,991.0835,955.8033,962.2484],[944.6729,991.8123,954.5914,961.0365],[945.1332,992.9098,955.0517,961.4968],[948.3961,995.4952,954.7378,959.9834],[950.0172,995.4952,955.4714,960.717],[950.5573,994.1301,954.4064,959.652],[949.4485,992.8916,953.2562,959.8565],[950.1954,994.6862,954.0121,960.6124],[950.1954,994.6862,954.0121,960.6124],[950.1954,994.6862,954.0121,960.6124],[951.8987,996.415,954.7758,961.3442],[950.7754,995.2555,951.974,958.5115],[948.8136,994.2193,950.0096,956.5731],[949.8708,994.2193,949.8033,957.5559],[950.4227,993.9385,954.6119,961.3377],[951.6179,995.1835,953.1997,960.2659],[954.419,995.1835,950.4003,957.4384],[957.4819,996.9622,951.1703,958.2084],[955.605,996.9622,948.3545,955.3926],[955.1378,996.4658,947.8873,954.9254],[959.9775,999.7598,947.5463,954.7003],[961.5173,1001.3457,944.7696,951.9236],[961.9868,1003.7873,942.0114,949.1654],[959.1646,1004.5363,943.9412,951.0952],[964.6048,1005.0079,949.2735,954.9502],[965.6662,1006.1386,951.1082,957.3342],[971.6339,1010.9299,957.7681,965.0816],[973.3934,1010.9299,960.2866,966.0665],[973.3934,1010.9299,959.7634,965.5433],[974.0703,1013.7225,962.0916,967.7375],[974.0703,1013.7225,962.8082,968.4541],[975.9093,1015.3371,961.4814,968.6367],[976.7078,1015.3371,961.2696,968.389],[976.7078,1015.3371,960.1189,965.6223],[978.3728,1015.3371,965.177,968.9764],[975.4661,1015.1557,962.3403,966.1397],[975.4661,1015.1557,962.3403,966.1397],[974.5061,1015.1557,962.762,966.0497],[973.4345,1014.9827,963.2906,966.1774],[973.4345,1014.9827,964.9987,967.8855],[972.4428,1014.9827,969.2251,972.1119],[971.4964,1014.9827,966.3894,969.2427],[972.2903,1014.9827,965.2316,968.0849],[972.7823,1015.7939,965.7884,969.6881],[970.6588,1015.7939,964.8248,968.7245],[971.2066,1015.7939,966.7326,969.3017],[969.35,1015.7939,967.3809,970.5251],[966.4636,1012.7895,964.4945,968.7483],[965.0205,1012.9594,962.7816,967.0354]],"colors":["#a43c23","#006e69","#7751aa","#3969bd"],"labels":["Round 9","Round 19","Local 15","Local 15 trailing"],"start":154,"end":214})</script></html>

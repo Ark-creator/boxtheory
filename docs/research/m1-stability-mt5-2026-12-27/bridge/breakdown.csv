@@ -1,0 +1,499 @@
+code,stage,field,value,trades,wins,net
+U04,candle,side,BUY,7,3,1.6691
+U04,candle,side,SELL,11,2,-62.8556
+U04,fixed,side,BUY,7,3,1.4904
+U04,fixed,side,SELL,11,2,-64.2867
+U04,instant,side,BUY,7,3,1.4263
+U04,instant,side,SELL,11,2,-64.5062
+U04,check,side,BUY,8,2,-8.9996
+U04,check,side,SELL,9,3,-38.9988
+U04,main,side,BUY,8,2,-8.5296
+U04,main,side,SELL,9,3,-38.2927
+U04,zero,side,BUY,8,2,-3.9729
+U04,zero,side,SELL,9,3,-35.4017
+U01B,candle,side,BUY,7,3,6.9222
+U01B,candle,side,SELL,10,2,-27.5164
+U01B,fixed,side,BUY,7,3,6.7451
+U01B,fixed,side,SELL,10,2,-28.3884
+U01B,instant,side,BUY,7,3,6.7534
+U01B,instant,side,SELL,10,2,-28.5699
+U01B,check,side,BUY,8,2,-4.2425
+U01B,check,side,SELL,9,3,-15.912
+U01B,main,side,BUY,8,2,-3.9114
+U01B,main,side,SELL,9,3,-15.5634
+U01B,zero,side,BUY,8,2,-0.4081
+U01B,zero,side,SELL,9,3,-10.9317
+T01A,candle,side,BUY,7,3,7.6503
+T01A,candle,side,SELL,7,2,-8.4974
+T01A,fixed,side,BUY,7,3,7.2398
+T01A,fixed,side,SELL,7,2,-9.1575
+T01A,instant,side,BUY,7,3,7.0551
+T01A,instant,side,SELL,7,2,-9.3679
+T01A,check,side,BUY,8,2,-8.0355
+T01A,check,side,SELL,5,2,3.6956
+T01A,main,side,BUY,8,2,-7.6779
+T01A,main,side,SELL,5,2,3.6869
+T01A,zero,side,BUY,8,2,-4.933
+T01A,zero,side,SELL,5,2,6.9021
+U04,candle,period,1,8,1,-58.5969
+U04,candle,period,100,5,1,-20.0391
+U04,candle,period,200,3,2,10.4748
+U04,candle,period,21,1,0,-10.056
+U04,candle,period,0,1,1,17.0307
+U04,fixed,period,1,8,1,-59.5262
+U04,fixed,period,100,5,1,-20.7196
+U04,fixed,period,200,3,2,10.4748
+U04,fixed,period,21,1,0,-10.056
+U04,fixed,period,0,1,1,17.0307
+U04,instant,period,1,8,1,-59.4878
+U04,instant,period,100,5,1,-20.6772
+U04,instant,period,200,3,2,10.3292
+U04,instant,period,21,1,0,-10.224
+U04,instant,period,0,1,1,16.9799
+U04,check,period,1,7,2,-44.29
+U04,check,period,100,6,1,-28.361
+U04,check,period,200,3,1,-9.4722
+U04,check,period,0,1,1,34.1248
+U04,main,period,1,7,2,-43.7381
+U04,main,period,100,6,1,-28.5408
+U04,main,period,200,3,1,-9.3594
+U04,main,period,0,1,1,34.816
+U04,zero,period,1,7,2,-41.8848
+U04,zero,period,100,6,1,-27.6317
+U04,zero,period,200,3,1,-8.278
+U04,zero,period,0,1,1,38.4199
+U01B,candle,period,1,7,1,-23.7078
+U01B,candle,period,100,5,1,-15.2764
+U01B,candle,period,200,3,2,7.4347
+U01B,candle,period,21,1,0,-6.7459
+U01B,candle,period,0,1,1,17.7012
+U01B,fixed,period,1,7,1,-24.1534
+U01B,fixed,period,100,5,1,-15.8799
+U01B,fixed,period,200,3,2,7.4347
+U01B,fixed,period,21,1,0,-6.7459
+U01B,fixed,period,0,1,1,17.7012
+U01B,instant,period,1,7,1,-24.1087
+U01B,instant,period,100,5,1,-15.8182
+U01B,instant,period,200,3,2,7.3206
+U01B,instant,period,21,1,0,-6.8586
+U01B,instant,period,0,1,1,17.6484
+U01B,check,period,1,7,2,-18.3504
+U01B,check,period,100,6,1,-19.9516
+U01B,check,period,200,3,1,-3.5804
+U01B,check,period,0,1,1,21.7279
+U01B,main,period,1,7,2,-18.1143
+U01B,main,period,100,6,1,-20.012
+U01B,main,period,200,3,1,-3.5165
+U01B,main,period,0,1,1,22.168
+U01B,zero,period,1,7,2,-14.3562
+U01B,zero,period,100,6,1,-17.5282
+U01B,zero,period,200,3,1,-2.2022
+U01B,zero,period,0,1,1,22.7468
+T01A,candle,period,1,5,1,-9.6424
+T01A,candle,period,100,4,1,-14.2882
+T01A,candle,period,200,3,2,7.4347
+T01A,candle,period,21,1,0,-6.7459
+T01A,candle,period,0,1,1,22.3947
+T01A,fixed,period,1,5,1,-9.9337
+T01A,fixed,period,100,4,1,-15.0675
+T01A,fixed,period,200,3,2,7.4347
+T01A,fixed,period,21,1,0,-6.7459
+T01A,fixed,period,0,1,1,22.3947
+T01A,instant,period,1,5,1,-9.9179
+T01A,instant,period,100,4,1,-15.0511
+T01A,instant,period,200,3,2,7.3206
+T01A,instant,period,21,1,0,-6.8586
+T01A,instant,period,0,1,1,22.1942
+T01A,check,period,1,4,1,-3.7031
+T01A,check,period,100,5,1,-19.1675
+T01A,check,period,200,3,1,-3.5971
+T01A,check,period,0,1,1,22.1278
+T01A,main,period,1,4,1,-3.8813
+T01A,main,period,100,5,1,-19.1525
+T01A,main,period,200,3,1,-3.5332
+T01A,main,period,0,1,1,22.576
+T01A,zero,period,1,4,1,-1.5804
+T01A,zero,period,100,5,1,-17.4241
+T01A,zero,period,200,3,1,-2.1893
+T01A,zero,period,0,1,1,23.1629
+U04,candle,side_period,BUY 1,1,0,-9.9912
+U04,candle,side_period,BUY 100,4,1,-15.1369
+U04,candle,side_period,BUY 200,1,1,9.7665
+U04,candle,side_period,SELL 21,1,0,-10.056
+U04,candle,side_period,SELL 1,7,1,-48.6057
+U04,candle,side_period,SELL 100,1,0,-4.9022
+U04,candle,side_period,SELL 200,2,1,0.7083
+U04,candle,side_period,BUY 0,1,1,17.0307
+U04,fixed,side_period,BUY 1,1,0,-9.9912
+U04,fixed,side_period,BUY 100,4,1,-15.3156
+U04,fixed,side_period,BUY 200,1,1,9.7665
+U04,fixed,side_period,SELL 21,1,0,-10.056
+U04,fixed,side_period,SELL 1,7,1,-49.535
+U04,fixed,side_period,SELL 100,1,0,-5.404
+U04,fixed,side_period,SELL 200,2,1,0.7083
+U04,fixed,side_period,BUY 0,1,1,17.0307
+U04,instant,side_period,BUY 1,1,0,-9.9997
+U04,instant,side_period,BUY 100,4,1,-15.3204
+U04,instant,side_period,BUY 200,1,1,9.7665
+U04,instant,side_period,SELL 21,1,0,-10.224
+U04,instant,side_period,SELL 1,7,1,-49.4881
+U04,instant,side_period,SELL 100,1,0,-5.3568
+U04,instant,side_period,SELL 200,2,1,0.5627
+U04,instant,side_period,BUY 0,1,1,16.9799
+U04,check,side_period,BUY 1,1,0,-9.9997
+U04,check,side_period,BUY 100,5,1,-23.0879
+U04,check,side_period,BUY 200,1,0,-10.0368
+U04,check,side_period,SELL 1,6,2,-34.2903
+U04,check,side_period,SELL 100,1,0,-5.2731
+U04,check,side_period,SELL 200,2,1,0.5646
+U04,check,side_period,BUY 0,1,1,34.1248
+U04,main,side_period,BUY 1,1,0,-10.0828
+U04,main,side_period,BUY 100,5,1,-23.3244
+U04,main,side_period,BUY 200,1,0,-9.9384
+U04,main,side_period,SELL 1,6,2,-33.6553
+U04,main,side_period,SELL 100,1,0,-5.2164
+U04,main,side_period,SELL 200,2,1,0.579
+U04,main,side_period,BUY 0,1,1,34.816
+U04,zero,side_period,BUY 1,1,0,-10.0763
+U04,zero,side_period,BUY 100,5,1,-22.3529
+U04,zero,side_period,BUY 200,1,0,-9.9636
+U04,zero,side_period,SELL 1,6,2,-31.8085
+U04,zero,side_period,SELL 100,1,0,-5.2788
+U04,zero,side_period,SELL 200,2,1,1.6856
+U04,zero,side_period,BUY 0,1,1,38.4199
+U01B,candle,side_period,BUY 1,1,0,-5.7196
+U01B,candle,side_period,BUY 100,4,1,-11.1108
+U01B,candle,side_period,BUY 200,1,1,6.0514
+U01B,candle,side_period,SELL 21,1,0,-6.7459
+U01B,candle,side_period,SELL 1,6,1,-17.9882
+U01B,candle,side_period,SELL 100,1,0,-4.1656
+U01B,candle,side_period,SELL 200,2,1,1.3833
+U01B,candle,side_period,BUY 0,1,1,17.7012
+U01B,fixed,side_period,BUY 1,1,0,-5.7196
+U01B,fixed,side_period,BUY 100,4,1,-11.2879
+U01B,fixed,side_period,BUY 200,1,1,6.0514
+U01B,fixed,side_period,SELL 21,1,0,-6.7459
+U01B,fixed,side_period,SELL 1,6,1,-18.4338
+U01B,fixed,side_period,SELL 100,1,0,-4.592
+U01B,fixed,side_period,SELL 200,2,1,1.3833
+U01B,fixed,side_period,BUY 0,1,1,17.7012
+U01B,instant,side_period,BUY 1,1,0,-5.7038
+U01B,instant,side_period,BUY 100,4,1,-11.2426
+U01B,instant,side_period,BUY 200,1,1,6.0514
+U01B,instant,side_period,SELL 21,1,0,-6.8586
+U01B,instant,side_period,SELL 1,6,1,-18.4049
+U01B,instant,side_period,SELL 100,1,0,-4.5756
+U01B,instant,side_period,SELL 200,2,1,1.2692
+U01B,instant,side_period,BUY 0,1,1,17.6484
+U01B,check,side_period,BUY 1,1,0,-5.7038
+U01B,check,side_period,BUY 100,5,1,-15.4318
+U01B,check,side_period,BUY 200,1,0,-4.8348
+U01B,check,side_period,SELL 1,6,2,-12.6466
+U01B,check,side_period,SELL 100,1,0,-4.5198
+U01B,check,side_period,SELL 200,2,1,1.2544
+U01B,check,side_period,BUY 0,1,1,21.7279
+U01B,main,side_period,BUY 1,1,0,-5.7512
+U01B,main,side_period,BUY 100,5,1,-15.5408
+U01B,main,side_period,BUY 200,1,0,-4.7874
+U01B,main,side_period,SELL 1,6,2,-12.3631
+U01B,main,side_period,SELL 100,1,0,-4.4712
+U01B,main,side_period,SELL 200,2,1,1.2709
+U01B,main,side_period,BUY 0,1,1,22.168
+U01B,zero,side_period,BUY 1,1,0,-5.3246
+U01B,zero,side_period,BUY 100,5,1,-13.4695
+U01B,zero,side_period,BUY 200,1,0,-4.3608
+U01B,zero,side_period,SELL 1,6,2,-9.0316
+U01B,zero,side_period,SELL 100,1,0,-4.0587
+U01B,zero,side_period,SELL 200,2,1,2.1586
+U01B,zero,side_period,BUY 0,1,1,22.7468
+T01A,candle,side_period,BUY 1,2,0,-10.6732
+T01A,candle,side_period,BUY 100,3,1,-10.1226
+T01A,candle,side_period,BUY 200,1,1,6.0514
+T01A,candle,side_period,SELL 21,1,0,-6.7459
+T01A,candle,side_period,SELL 1,3,1,1.0308
+T01A,candle,side_period,SELL 100,1,0,-4.1656
+T01A,candle,side_period,SELL 200,2,1,1.3833
+T01A,candle,side_period,BUY 0,1,1,22.3947
+T01A,fixed,side_period,BUY 1,2,0,-10.7308
+T01A,fixed,side_period,BUY 100,3,1,-10.4755
+T01A,fixed,side_period,BUY 200,1,1,6.0514
+T01A,fixed,side_period,SELL 21,1,0,-6.7459
+T01A,fixed,side_period,SELL 1,3,1,0.7971
+T01A,fixed,side_period,SELL 100,1,0,-4.592
+T01A,fixed,side_period,SELL 200,2,1,1.3833
+T01A,fixed,side_period,BUY 0,1,1,22.3947
+T01A,instant,side_period,BUY 1,2,0,-10.715
+T01A,instant,side_period,BUY 100,3,1,-10.4755
+T01A,instant,side_period,BUY 200,1,1,6.0514
+T01A,instant,side_period,SELL 21,1,0,-6.8586
+T01A,instant,side_period,SELL 1,3,1,0.7971
+T01A,instant,side_period,SELL 100,1,0,-4.5756
+T01A,instant,side_period,SELL 200,2,1,1.2692
+T01A,instant,side_period,BUY 0,1,1,22.1942
+T01A,check,side_period,BUY 1,2,0,-10.7366
+T01A,check,side_period,BUY 100,4,1,-14.5919
+T01A,check,side_period,BUY 200,1,0,-4.8348
+T01A,check,side_period,SELL 1,2,1,7.0335
+T01A,check,side_period,SELL 100,1,0,-4.5756
+T01A,check,side_period,SELL 200,2,1,1.2377
+T01A,check,side_period,BUY 0,1,1,22.1278
+T01A,main,side_period,BUY 1,2,0,-10.8128
+T01A,main,side_period,BUY 100,4,1,-14.6537
+T01A,main,side_period,BUY 200,1,0,-4.7874
+T01A,main,side_period,SELL 1,2,1,6.9315
+T01A,main,side_period,SELL 100,1,0,-4.4988
+T01A,main,side_period,SELL 200,2,1,1.2542
+T01A,main,side_period,BUY 0,1,1,22.576
+T01A,zero,side_period,BUY 1,2,0,-10.3946
+T01A,zero,side_period,BUY 100,4,1,-13.3405
+T01A,zero,side_period,BUY 200,1,0,-4.3608
+T01A,zero,side_period,SELL 1,2,1,8.8142
+T01A,zero,side_period,SELL 100,1,0,-4.0836
+T01A,zero,side_period,SELL 200,2,1,2.1715
+T01A,zero,side_period,BUY 0,1,1,23.1629
+U04,candle,regime,trend,11,3,-45.3522
+U04,candle,regime,range,5,2,-3.8423
+U04,candle,regime,neutral,2,0,-11.992
+U04,fixed,regime,trend,11,3,-46.2815
+U04,fixed,regime,range,5,2,-4.552
+U04,fixed,regime,neutral,2,0,-11.9628
+U04,instant,regime,trend,11,3,-46.4619
+U04,instant,regime,range,5,2,-4.5048
+U04,instant,regime,neutral,2,0,-12.1132
+U04,check,regime,trend,9,4,-3.7205
+U04,check,regime,range,6,1,-32.1447
+U04,check,regime,neutral,2,0,-12.1332
+U04,main,regime,trend,9,4,-2.6335
+U04,main,regime,range,6,1,-32.06
+U04,main,regime,neutral,2,0,-12.1288
+U04,zero,regime,trend,9,4,4.0438
+U04,zero,regime,range,6,1,-31.1716
+U04,zero,regime,neutral,2,0,-12.2468
+U01B,candle,regime,trend,10,3,-8.278
+U01B,candle,regime,range,5,2,-3.7716
+U01B,candle,regime,neutral,2,0,-8.5446
+U01B,fixed,regime,trend,10,3,-8.7236
+U01B,fixed,regime,range,5,2,-4.3751
+U01B,fixed,regime,neutral,2,0,-8.5446
+U01B,instant,regime,trend,10,3,-8.8444
+U01B,instant,regime,range,5,2,-4.3587
+U01B,instant,regime,neutral,2,0,-8.6134
+U01B,check,regime,trend,9,4,7.9148
+U01B,check,regime,range,6,1,-19.475
+U01B,check,regime,neutral,2,0,-8.5943
+U01B,main,regime,trend,9,4,8.4811
+U01B,main,regime,range,6,1,-19.3617
+U01B,main,regime,neutral,2,0,-8.5942
+U01B,zero,regime,trend,9,4,13.2419
+U01B,zero,regime,range,6,1,-16.8118
+U01B,zero,regime,neutral,2,0,-7.7699
+T01A,candle,regime,trend,8,3,10.4809
+T01A,candle,regime,range,5,2,-7.5138
+T01A,candle,regime,neutral,1,0,-3.8142
+T01A,fixed,regime,trend,8,3,10.1896
+T01A,fixed,regime,range,5,2,-8.2931
+T01A,fixed,regime,neutral,1,0,-3.8142
+T01A,instant,regime,trend,8,3,9.8922
+T01A,instant,regime,range,5,2,-8.2767
+T01A,instant,regime,neutral,1,0,-3.9283
+T01A,check,regime,trend,6,3,22.962
+T01A,check,regime,range,6,1,-23.3736
+T01A,check,regime,neutral,1,0,-3.9283
+T01A,main,regime,trend,6,3,23.1221
+T01A,main,regime,range,6,1,-23.1685
+T01A,main,regime,neutral,1,0,-3.9446
+T01A,zero,regime,trend,6,3,26.4338
+T01A,zero,regime,range,6,1,-20.9602
+T01A,zero,regime,neutral,1,0,-3.5045
+U04,candle,date,2026-12-07,1,0,-9.9912
+U04,candle,date,2026-12-08,2,2,16.0365
+U04,candle,date,2026-12-11,1,0,-10.056
+U04,candle,date,2026-12-14,2,1,12.837
+U04,candle,date,2026-12-16,1,0,-20.1609
+U04,candle,date,2026-12-21,3,0,-17.1822
+U04,candle,date,2026-12-22,4,1,-28.2935
+U04,candle,date,2026-12-23,1,1,17.0307
+U04,candle,date,2026-12-24,3,0,-21.4069
+U04,fixed,date,2026-12-07,1,0,-9.9912
+U04,fixed,date,2026-12-08,2,2,16.0365
+U04,fixed,date,2026-12-11,1,0,-10.056
+U04,fixed,date,2026-12-14,2,1,12.4828
+U04,fixed,date,2026-12-16,1,0,-20.5146
+U04,fixed,date,2026-12-21,3,0,-17.7203
+U04,fixed,date,2026-12-22,4,1,-28.4786
+U04,fixed,date,2026-12-23,1,1,17.0307
+U04,fixed,date,2026-12-24,3,0,-21.5856
+U04,instant,date,2026-12-07,1,0,-9.9997
+U04,instant,date,2026-12-08,2,2,16.0365
+U04,instant,date,2026-12-11,1,0,-10.224
+U04,instant,date,2026-12-14,2,1,12.4828
+U04,instant,date,2026-12-16,1,0,-20.5146
+U04,instant,date,2026-12-21,3,0,-17.8187
+U04,instant,date,2026-12-22,4,1,-28.4317
+U04,instant,date,2026-12-23,1,1,16.9799
+U04,instant,date,2026-12-24,3,0,-21.5904
+U04,check,date,2026-12-07,1,0,-9.9997
+U04,check,date,2026-12-08,3,1,-11.2331
+U04,check,date,2026-12-14,1,1,13.3125
+U04,check,date,2026-12-16,1,0,-20.1609
+U04,check,date,2026-12-21,3,0,-17.5571
+U04,check,date,2026-12-22,4,2,-14.5933
+U04,check,date,2026-12-23,1,1,34.1248
+U04,check,date,2026-12-24,3,0,-21.8916
+U04,main,date,2026-12-07,1,0,-10.0828
+U04,main,date,2026-12-08,3,1,-11.3474
+U04,main,date,2026-12-14,1,1,13.375
+U04,main,date,2026-12-16,1,0,-20.043
+U04,main,date,2026-12-21,3,0,-17.5371
+U04,main,date,2026-12-22,4,2,-14.0876
+U04,main,date,2026-12-23,1,1,34.816
+U04,main,date,2026-12-24,3,0,-21.9154
+U04,zero,date,2026-12-07,1,0,-10.0763
+U04,zero,date,2026-12-08,3,1,-10.1969
+U04,zero,date,2026-12-14,1,1,14.6998
+U04,zero,date,2026-12-16,1,0,-20.0928
+U04,zero,date,2026-12-21,3,0,-17.6366
+U04,zero,date,2026-12-22,4,2,-12.3721
+U04,zero,date,2026-12-23,1,1,38.4199
+U04,zero,date,2026-12-24,3,0,-22.1196
+U01B,candle,date,2026-12-07,1,0,-5.7196
+U01B,candle,date,2026-12-08,2,2,10.5259
+U01B,candle,date,2026-12-11,1,0,-6.7459
+U01B,candle,date,2026-12-14,1,1,17.1072
+U01B,candle,date,2026-12-16,1,0,-8.6184
+U01B,candle,date,2026-12-21,3,0,-15.4378
+U01B,candle,date,2026-12-22,4,1,-13.8215
+U01B,candle,date,2026-12-23,1,1,17.7012
+U01B,candle,date,2026-12-24,3,0,-15.5853
+U01B,fixed,date,2026-12-07,1,0,-5.7196
+U01B,fixed,date,2026-12-08,2,2,10.5259
+U01B,fixed,date,2026-12-11,1,0,-6.7459
+U01B,fixed,date,2026-12-14,1,1,17.1072
+U01B,fixed,date,2026-12-16,1,0,-8.7696
+U01B,fixed,date,2026-12-21,3,0,-15.9467
+U01B,fixed,date,2026-12-22,4,1,-14.0334
+U01B,fixed,date,2026-12-23,1,1,17.7012
+U01B,fixed,date,2026-12-24,3,0,-15.7624
+U01B,instant,date,2026-12-07,1,0,-5.7038
+U01B,instant,date,2026-12-08,2,2,10.5259
+U01B,instant,date,2026-12-11,1,0,-6.8586
+U01B,instant,date,2026-12-14,1,1,17.1072
+U01B,instant,date,2026-12-16,1,0,-8.7696
+U01B,instant,date,2026-12-21,3,0,-16.0444
+U01B,instant,date,2026-12-22,4,1,-14.0045
+U01B,instant,date,2026-12-23,1,1,17.6484
+U01B,instant,date,2026-12-24,3,0,-15.7171
+U01B,check,date,2026-12-07,1,0,-5.7038
+U01B,check,date,2026-12-08,3,1,-4.5365
+U01B,check,date,2026-12-14,1,1,13.419
+U01B,check,date,2026-12-16,1,0,-8.5158
+U01B,check,date,2026-12-21,3,0,-15.7675
+U01B,check,date,2026-12-22,4,2,-5.0477
+U01B,check,date,2026-12-23,1,1,21.7279
+U01B,check,date,2026-12-24,3,0,-15.7301
+U01B,main,date,2026-12-07,1,0,-5.7512
+U01B,main,date,2026-12-08,3,1,-4.6304
+U01B,main,date,2026-12-14,1,1,13.482
+U01B,main,date,2026-12-16,1,0,-8.466
+U01B,main,date,2026-12-21,3,0,-15.7513
+U01B,main,date,2026-12-22,4,2,-4.8281
+U01B,main,date,2026-12-23,1,1,22.168
+U01B,main,date,2026-12-24,3,0,-15.6978
+U01B,zero,date,2026-12-07,1,0,-5.3246
+U01B,zero,date,2026-12-08,3,1,-3.356
+U01B,zero,date,2026-12-14,1,1,14.9192
+U01B,zero,date,2026-12-16,1,0,-8.0178
+U01B,zero,date,2026-12-21,3,0,-14.5281
+U01B,zero,date,2026-12-22,4,2,-3.305
+U01B,zero,date,2026-12-23,1,1,22.7468
+U01B,zero,date,2026-12-24,3,0,-14.4743
+T01A,candle,date,2026-12-07,1,0,-5.7196
+T01A,candle,date,2026-12-08,2,2,10.5259
+T01A,candle,date,2026-12-11,1,0,-6.7459
+T01A,candle,date,2026-12-14,1,1,17.1072
+T01A,candle,date,2026-12-16,1,0,-8.6184
+T01A,candle,date,2026-12-21,3,0,-15.4378
+T01A,candle,date,2026-12-22,1,1,5.1975
+T01A,candle,date,2026-12-23,1,1,22.3947
+T01A,candle,date,2026-12-24,3,0,-19.5507
+T01A,fixed,date,2026-12-07,1,0,-5.7196
+T01A,fixed,date,2026-12-08,2,2,10.5259
+T01A,fixed,date,2026-12-11,1,0,-6.7459
+T01A,fixed,date,2026-12-14,1,1,17.1072
+T01A,fixed,date,2026-12-16,1,0,-8.7696
+T01A,fixed,date,2026-12-21,3,0,-15.9467
+T01A,fixed,date,2026-12-22,1,1,5.1975
+T01A,fixed,date,2026-12-23,1,1,22.3947
+T01A,fixed,date,2026-12-24,3,0,-19.9612
+T01A,instant,date,2026-12-07,1,0,-5.7038
+T01A,instant,date,2026-12-08,2,2,10.5259
+T01A,instant,date,2026-12-11,1,0,-6.8586
+T01A,instant,date,2026-12-14,1,1,17.1072
+T01A,instant,date,2026-12-16,1,0,-8.7696
+T01A,instant,date,2026-12-21,3,0,-16.0444
+T01A,instant,date,2026-12-22,1,1,5.1975
+T01A,instant,date,2026-12-23,1,1,22.1942
+T01A,instant,date,2026-12-24,3,0,-19.9612
+T01A,check,date,2026-12-07,1,0,-5.7038
+T01A,check,date,2026-12-08,3,1,-4.5365
+T01A,check,date,2026-12-14,1,1,13.419
+T01A,check,date,2026-12-21,3,0,-14.8894
+T01A,check,date,2026-12-22,1,1,5.166
+T01A,check,date,2026-12-23,1,1,22.1278
+T01A,check,date,2026-12-24,3,0,-19.923
+T01A,main,date,2026-12-07,1,0,-5.7512
+T01A,main,date,2026-12-08,3,1,-4.6304
+T01A,main,date,2026-12-14,1,1,13.482
+T01A,main,date,2026-12-21,3,0,-14.9939
+T01A,main,date,2026-12-22,1,1,5.1988
+T01A,main,date,2026-12-23,1,1,22.576
+T01A,main,date,2026-12-24,3,0,-19.8723
+T01A,zero,date,2026-12-07,1,0,-5.3246
+T01A,zero,date,2026-12-08,3,1,-3.356
+T01A,zero,date,2026-12-14,1,1,14.9192
+T01A,zero,date,2026-12-21,3,0,-13.6931
+T01A,zero,date,2026-12-22,1,1,5.676
+T01A,zero,date,2026-12-23,1,1,23.1629
+T01A,zero,date,2026-12-24,3,0,-19.4153
+U04,candle,reason,stop,13,0,-120.1044
+U04,candle,reason,target,5,5,58.9179
+U04,fixed,reason,stop,13,0,-121.7142
+U04,fixed,reason,target,5,5,58.9179
+U04,instant,reason,stop,13,0,-121.947
+U04,instant,reason,target,5,5,58.8671
+U04,check,reason,stop,12,0,-113.6479
+U04,check,reason,target,4,4,59.363
+U04,check,reason,time,1,1,6.2865
+U04,main,reason,stop,12,0,-113.0547
+U04,main,reason,target,4,4,59.9954
+U04,main,reason,time,1,1,6.237
+U04,zero,reason,stop,12,0,-113.5751
+U04,zero,reason,target,4,4,67.302
+U04,zero,reason,time,1,1,6.8985
+U01B,candle,reason,stop,12,0,-71.126
+U01B,candle,reason,target,5,5,50.5318
+U01B,fixed,reason,stop,12,0,-72.1751
+U01B,fixed,reason,target,5,5,50.5318
+U01B,instant,reason,stop,12,0,-72.2955
+U01B,instant,reason,target,5,5,50.479
+U01B,check,reason,stop,12,0,-71.4502
+U01B,check,reason,target,4,4,44.8187
+U01B,check,reason,time,1,1,6.477
+U01B,main,reason,stop,12,0,-71.1453
+U01B,main,reason,target,4,4,45.2445
+U01B,main,reason,time,1,1,6.426
+U01B,zero,reason,stop,12,0,-66.66
+U01B,zero,reason,target,4,4,48.1589
+U01B,zero,reason,time,1,1,7.1613
+T01A,candle,reason,stop,9,0,-56.0724
+T01A,candle,reason,target,5,5,55.2253
+T01A,fixed,reason,stop,9,0,-57.143
+T01A,fixed,reason,target,5,5,55.2253
+T01A,instant,reason,stop,9,0,-57.3376
+T01A,instant,reason,target,5,5,55.0248
+T01A,check,reason,stop,9,0,-49.59
+T01A,check,reason,target,4,4,45.2501
+T01A,main,reason,stop,9,0,-49.6752
+T01A,main,reason,target,4,4,45.6842
+T01A,zero,reason,stop,9,0,-46.6403
+T01A,zero,reason,target,4,4,48.6094

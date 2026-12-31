@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GoldLogic · 30 gold scalping experiments</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f1;color:#172f32;font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1232px;margin:auto;padding:28px 24px 42px}
+header,nav,.row,.views,.filters,.id{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{font-size:13px;font-weight:650}
+header strong{letter-spacing:.08em;font-size:12px}
+header strong::before{content:"";display:inline-block;background:#ae7416;width:8px;height:13px;transform:skewX(-16deg);vertical-align:-2px;margin-right:8px}
+a{color:#12615e;text-underline-offset:3px}
+h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.04em;margin:23px 0 5px;line-height:1.12}
+p{margin:6px 0;color:#465b5f}
+.scores{display:grid;grid-template-columns:repeat(4,1fr);border-radius:14px;overflow:hidden;background:#163e40;color:white;margin:20px 0;gap:1px}
+.scores>div{padding:16px 20px;border-left:1px solid #ffffff30}
+.scores>div:first-child{border:0}
+.scores span{display:block;font-size:13px;color:#deeae8}
+.scores b{font-size:26px;font-weight:650;letter-spacing:-.025em}
+.scores small{color:#c2d7d5;font-size:14px}
+.scores>div:last-child b{color:#ffda8f}
+button,select{color:inherit;cursor:pointer;font:inherit}
+button{background:transparent;border:0}
+select{background:white;border:1px solid #bbc9c6;border-radius:8px;padding:7px 10px}
+button:focus-visible,select:focus-visible,input:focus-visible,.scroll:focus-visible,a:focus-visible{outline:3px solid #b78125;outline-offset:-2px}
+.views{gap:2px;background:#e2e8e4;border-radius:11px;padding:4px}
+.views button{padding:7px 12px;border-radius:8px;font-size:14px;font-weight:600}
+.views button:hover{background:white}
+.views button[aria-pressed=true]{background:#163e40;color:white}
+.filters{gap:9px;font-size:14px}
+label{display:flex;align-items:center;gap:6px}
+input{accent-color:#12615e;margin:0;width:16px;height:16px}
+.filters label:has(:disabled){opacity:.55}
+section{margin-top:12px;background:white;border:1px solid #d7e0dc;border-radius:15px;overflow:hidden}
+.intro{padding:14px 18px 10px}
+.intro span,.note,footer{font-size:13px;color:#455e60}
+.intro p{font-size:14px;margin-bottom:0}
+.scroll{overflow:auto;max-height:72vh}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;min-width:820px}
+td,th{border-bottom:1px solid #e5ebe8;text-align:right;vertical-align:middle;padding:9px 10px}
+thead th{position:sticky;top:0;z-index:2;background:#eef3f0;padding:0;white-space:nowrap}
+thead button{width:100%;padding:10px;font-size:12px;font-weight:650;text-align:inherit;border-radius:0}
+thead button:hover,thead th[aria-sort]:not([aria-sort=none]){background:#d6e9e3;color:#0a5044}
+th:first-child{position:sticky;left:0;width:32%;min-width:240px;text-align:left;padding-left:18px;background:#fff;z-index:1;box-shadow:1px 0 #e5ebe8}
+thead th:first-child{z-index:3;background:#eef3f0}
+th:first-child button{padding-left:0}
+td:last-child,thead th:last-child button{padding-right:18px}
+tbody tr:hover>*{background-color:#f4f8f6}
+tbody th{font-weight:400;font-size:13px}
+.id{gap:8px;margin-bottom:2px}
+.id b{font-size:13px}
+.id span{font-size:11px;font-weight:600;color:#4c6364}
+.ref .id span{color:#875919}
+.ref th{border-left:3px solid #c5923c;padding-left:15px}
+.pos{color:#006150}.neg{color:#972a2d}
+.money{position:relative;padding:5px 4px;isolation:isolate;min-width:82px;font-weight:620;white-space:nowrap}
+.money::before,.money::after{position:absolute;content:"";inset:0 auto 0 50%;width:1px;background:#d6e0dd;z-index:-1}
+.money::after{width:var(--width);background:#d8f2e9;border-radius:3px}
+.neg .money::after{left:auto;right:50%;background:#fce0d8}
+.notes{text-align:left;font-size:13px;max-width:310px;overflow-wrap:anywhere}
+.note{margin:0;padding:10px 18px;background:#fafbf9}
+footer{margin-top:15px}
+@media(max-width:850px){
+main{padding:16px 10px}.scores{grid-template-columns:1fr 1fr}.scores>div{padding:10px 14px}
+.scores>div:nth-child(n+3){border-top:1px solid #ffffff30}
+.scores>div:nth-child(3){border-left:0}.scores b{font-size:22px}.scores span{font-size:12px}
+.views button{font-size:13px;padding:7px 8px}
+.row{gap:8px}.intro{padding:12px}.intro p{font-size:13px}
+table{min-width:745px}th:first-child{min-width:155px;width:22%;padding-left:9px}.ref th{padding-left:6px}
+tbody th{font-size:12px}.id{gap:4px}td{padding:7px 6px}.note{padding:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><strong>GOLDLOGIC &nbsp; / &nbsp; MT5 &nbsp; / &nbsp; XAUUSD-STDc &nbsp; / &nbsp; M1</strong>
+<nav><a href="REPORT.md">Study report</a><a href="PLAN.md">Test plan</a><a href="summary.csv">Results CSV</a></nav></header>
+<h1>30 gold scalping experiments</h1>
+<p>Each simulation starts with $1,000. The counts below cover the 30 new tests. The table also includes four reference strategies.</p>
+<noscript>Enable JavaScript to sort the results or open the results CSV above.</noscript>
+<div class="scores" id="scores" aria-label="30 new tests"></div>
+<div class="row">
+<div class="views" role="group" aria-label="Results to compare">
+<button data-view="overview">Overview</button><button data-view="periods">Periods</button>
+<button data-view="timing">Tick timing</button><button data-view="windows">Two months</button>
+<button data-view="checks">Costs &amp; checks</button>
+</div>
+<div class="filters">
+<label>Group <select id="family">
+<option value="">All strategies</option><option value="Control">Controls only</option>
+<option>Sweep</option><option>Expansion</option><option>Session</option>
+<option>Management</option><option>Regime</option>
+</select></label>
+<label><input type="checkbox" id="controls" checked>Include controls</label>
+</div>
+</div>
+<section>
+<div class="intro"><div class="row"><strong id="title"></strong><span id="status" aria-live="polite"></span></div>
+<p id="context"></p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable results">
+<table aria-labelledby="title"><thead id="head"></thead><tbody id="body"></tbody></table>
+</div>
+<p class="note" id="tip"></p>
+</section>
+<footer>
+<p>All results are retrospective simulations using MT5 data and broker dates. Entry offsets measure timing sensitivity. They do not measure broker execution latency.</p>
+<p>Native MT5 and forward demo tests remain pending. Historical returns and drawdowns cannot predict future profits or cap losses.</p>
+</footer>
+</main>
+<script>
+const rows=[{"test":"Trial07","family":"Control","description":"Original 4R control","passed":false,"failures":"base_net drawdown median dev ticks","dev_net":-72.2951,"validation_net":164.9889,"final_net":135.7865,"base_net":228.2854,"dd_pct":13.981938,"trades":318.0,"per_day":1.37662,"buys":179.0,"sells":139.0,"peak_open":3.0,"wide_net":99.4256,"stress_net":102.2719,"older_net":10.3788,"tick0":-5.0789,"tick250":-13.0846,"tick500":-27.5143,"tick1000":-13.2458,"prior0":7.4751,"recent0":-12.4398,"median2":992.1279,"best2":1219.1994,"losing2":103.0,"doubled2":0.0},{"test":"Momentum09","family":"Control","description":"Confirmed momentum","passed":false,"failures":"base_net validation older ticks","dev_net":102.8337,"validation_net":-24.0211,"final_net":104.177,"base_net":188.471,"dd_pct":9.581917,"trades":438.0,"per_day":1.8961,"buys":197.0,"sells":241.0,"peak_open":3.0,"wide_net":94.5097,"stress_net":50.8207,"older_net":-72.4662,"tick0":-6.6891,"tick250":-22.7825,"tick500":-37.0532,"tick1000":-44.0606,"prior0":9.3253,"recent0":-15.8323,"median2":1020.1673,"best2":1144.691,"losing2":65.0,"doubled2":0.0},{"test":"E06","family":"Control","description":"Adaptive bracket","passed":false,"failures":"base_net older ticks","dev_net":118.7937,"validation_net":3.3458,"final_net":116.1195,"base_net":251.9997,"dd_pct":9.768708,"trades":423.0,"per_day":1.83117,"buys":191.0,"sells":232.0,"peak_open":3.0,"wide_net":201.5949,"stress_net":115.9615,"older_net":-77.0914,"tick0":-5.4689,"tick250":-0.5223,"tick500":-19.8328,"tick1000":-26.8792,"prior0":10.9577,"recent0":-16.3548,"median2":1015.3248,"best2":1175.9137,"losing2":65.0,"doubled2":0.0},{"test":"E09","family":"Control","description":"Later momentum","passed":false,"failures":"base_net drawdown median validation older ticks","dev_net":95.8124,"validation_net":-20.4448,"final_net":147.2303,"base_net":230.774,"dd_pct":14.573542,"trades":317.0,"per_day":1.37229,"buys":147.0,"sells":170.0,"peak_open":3.0,"wide_net":167.3856,"stress_net":131.3584,"older_net":-61.4228,"tick0":19.4455,"tick250":11.9272,"tick500":-2.8693,"tick1000":-3.3091,"prior0":30.9134,"recent0":-11.3576,"median2":983.8627,"best2":1232.4544,"losing2":111.0,"doubled2":0.0},{"test":"L01","family":"Sweep","description":"15m trend sweep","passed":false,"failures":"base_net drawdown median dev validation wide stress older ticks","dev_net":-95.143,"validation_net":-227.5179,"final_net":8.7383,"base_net":-294.6408,"dd_pct":35.429842,"trades":715.0,"per_day":3.09524,"buys":296.0,"sells":419.0,"peak_open":2.0,"wide_net":-189.9475,"stress_net":-434.4001,"older_net":-284.6796,"tick0":10.9288,"tick250":-4.6186,"tick500":-10.0653,"tick1000":22.2234,"prior0":-14.6331,"recent0":25.9553,"median2":933.0838,"best2":1144.1307,"losing2":159.0,"doubled2":0.0},{"test":"L02","family":"Sweep","description":"60m trend sweep","passed":false,"failures":"base_net drawdown median dev final wide stress older ticks","dev_net":-211.7143,"validation_net":60.7475,"final_net":-21.0691,"base_net":-181.18,"dd_pct":32.396722,"trades":524.0,"per_day":2.2684,"buys":218.0,"sells":306.0,"peak_open":1.0,"wide_net":-181.1027,"stress_net":-321.4856,"older_net":-143.9794,"tick0":2.7109,"tick250":-32.8956,"tick500":-19.7643,"tick1000":-18.9498,"prior0":-5.3803,"recent0":8.0581,"median2":946.6305,"best2":1185.8439,"losing2":136.0,"doubled2":0.0},{"test":"L03","family":"Sweep","description":"15m H4 sweep","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-246.2301,"validation_net":-262.0116,"final_net":-60.8435,"base_net":-477.5013,"dd_pct":51.869591,"trades":922.0,"per_day":3.99134,"buys":378.0,"sells":544.0,"peak_open":2.0,"wide_net":-490.6461,"stress_net":-608.3945,"older_net":-275.2405,"tick0":-31.199,"tick250":-36.0502,"tick500":-40.8312,"tick1000":-7.5152,"prior0":-24.8318,"recent0":-6.4929,"median2":881.9869,"best2":1054.5267,"losing2":170.0,"doubled2":0.0},{"test":"L04","family":"Sweep","description":"30m sweep with M5 body","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-267.2048,"validation_net":-174.9763,"final_net":-49.0152,"base_net":-425.0216,"dd_pct":44.455791,"trades":460.0,"per_day":1.99134,"buys":243.0,"sells":217.0,"peak_open":1.0,"wide_net":-430.0604,"stress_net":-496.6971,"older_net":-197.0195,"tick0":-21.6373,"tick250":-6.1898,"tick500":-6.1875,"tick1000":-13.2686,"prior0":-42.8359,"recent0":22.074,"median2":900.1098,"best2":1022.8445,"losing2":183.0,"doubled2":0.0},{"test":"L05","family":"Sweep","description":"Confirmed 15m sweep","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-77.1095,"validation_net":-149.917,"final_net":-41.0751,"base_net":-247.6978,"dd_pct":27.975428,"trades":479.0,"per_day":2.07359,"buys":192.0,"sells":287.0,"peak_open":2.0,"wide_net":-240.2077,"stress_net":-340.8483,"older_net":-121.9796,"tick0":-13.6473,"tick250":-14.1976,"tick500":-15.649,"tick1000":-16.1515,"prior0":1.03,"recent0":-14.6386,"median2":938.4664,"best2":1143.2802,"losing2":131.0,"doubled2":0.0},{"test":"L06","family":"Sweep","description":"30m sweep near SMA","passed":false,"failures":"base_net drawdown median dev validation final wide stress older","dev_net":-116.7518,"validation_net":-67.111,"final_net":-8.3345,"base_net":-182.7797,"dd_pct":22.575385,"trades":113.0,"per_day":0.48918,"buys":59.0,"sells":54.0,"peak_open":1.0,"wide_net":-124.9785,"stress_net":-204.2788,"older_net":-36.3254,"tick0":27.5549,"tick250":28.6474,"tick500":28.6069,"tick1000":29.9324,"prior0":0.3223,"recent0":27.2326,"median2":961.8144,"best2":1022.5807,"losing2":175.0,"doubled2":0.0},{"test":"L07","family":"Expansion","description":"20m compression break","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-114.4882,"validation_net":-56.4996,"final_net":-61.1833,"base_net":-215.4728,"dd_pct":23.56214,"trades":230.0,"per_day":0.99567,"buys":86.0,"sells":144.0,"peak_open":3.0,"wide_net":-176.4699,"stress_net":-246.7845,"older_net":-66.0032,"tick0":8.0644,"tick250":7.9794,"tick500":7.705,"tick1000":7.0687,"prior0":-3.1836,"recent0":11.2915,"median2":948.3331,"best2":1055.1328,"losing2":146.0,"doubled2":0.0},{"test":"L08","family":"Expansion","description":"10m compression break","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-142.0062,"validation_net":-102.2357,"final_net":-6.6321,"base_net":-234.8924,"dd_pct":28.141303,"trades":382.0,"per_day":1.65368,"buys":136.0,"sells":246.0,"peak_open":3.0,"wide_net":-164.391,"stress_net":-288.873,"older_net":-63.2011,"tick0":-10.7296,"tick250":-11.3641,"tick500":-11.7116,"tick1000":-18.8239,"prior0":-6.0455,"recent0":-4.7509,"median2":947.0227,"best2":1056.0664,"losing2":156.0,"doubled2":0.0},{"test":"L09","family":"Expansion","description":"20m H4 break with M5","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-128.6926,"validation_net":-81.0858,"final_net":-118.1251,"base_net":-293.7209,"dd_pct":31.119232,"trades":370.0,"per_day":1.60173,"buys":149.0,"sells":221.0,"peak_open":3.0,"wide_net":-237.3804,"stress_net":-346.2454,"older_net":-76.5521,"tick0":-14.0298,"tick250":-14.1834,"tick500":-14.3139,"tick1000":-17.7095,"prior0":-18.1232,"recent0":4.1932,"median2":954.5229,"best2":1045.1909,"losing2":159.0,"doubled2":0.0},{"test":"L10","family":"Expansion","description":"Expanding range with M5","passed":false,"failures":"base_net drawdown median dev final wide stress older ticks","dev_net":-97.3582,"validation_net":14.9094,"final_net":-24.255,"base_net":-105.421,"dd_pct":11.318837,"trades":261.0,"per_day":1.12987,"buys":92.0,"sells":169.0,"peak_open":2.0,"wide_net":-137.9954,"stress_net":-156.7686,"older_net":-4.6183,"tick0":-36.7567,"tick250":-49.3049,"tick500":-49.4787,"tick1000":-49.4027,"prior0":-1.6122,"recent0":-35.1135,"median2":983.1151,"best2":1082.4031,"losing2":113.0,"doubled2":0.0},{"test":"L11","family":"Expansion","description":"30m break with M5 and M15","passed":false,"failures":"base_net drawdown median validation final wide stress older ticks","dev_net":86.7978,"validation_net":-167.9687,"final_net":-59.1331,"base_net":-148.7698,"dd_pct":29.272937,"trades":423.0,"per_day":1.83117,"buys":170.0,"sells":253.0,"peak_open":4.0,"wide_net":-130.4192,"stress_net":-228.5913,"older_net":-117.9318,"tick0":-41.0091,"tick250":-53.2419,"tick500":-53.435,"tick1000":-68.9111,"prior0":-8.4608,"recent0":-32.8333,"median2":964.8588,"best2":1145.4336,"losing2":110.0,"doubled2":0.0},{"test":"L12","family":"Expansion","description":"Compression retest","passed":false,"failures":"base_net trades median dev wide stress older ticks","dev_net":-4.2002,"validation_net":1.8813,"final_net":5.0747,"base_net":2.5702,"dd_pct":5.1579,"trades":68.0,"per_day":0.29437,"buys":19.0,"sells":49.0,"peak_open":1.0,"wide_net":-14.2104,"stress_net":-16.53,"older_net":-17.8463,"tick0":-9.4311,"tick250":-9.4283,"tick500":-9.5219,"tick1000":-9.3371,"prior0":-4.9818,"recent0":-4.5012,"median2":999.3032,"best2":1043.5027,"losing2":99.0,"doubled2":0.0},{"test":"L13","family":"Session","description":"Early mix 05–09","passed":false,"failures":"base_net drawdown median dev validation wide stress older ticks","dev_net":-171.5128,"validation_net":-146.936,"final_net":50.3946,"base_net":-257.6239,"dd_pct":33.114639,"trades":420.0,"per_day":1.81818,"buys":176.0,"sells":244.0,"peak_open":2.0,"wide_net":-293.9565,"stress_net":-346.9771,"older_net":-141.8582,"tick0":19.2341,"tick250":0.8199,"tick500":5.3373,"tick1000":12.6075,"prior0":16.6015,"recent0":2.5895,"median2":939.6042,"best2":1024.1833,"losing2":179.0,"doubled2":0.0},{"test":"L14","family":"Session","description":"Middle mix 09–14","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-2.1131,"validation_net":-41.0669,"final_net":-161.8987,"base_net":-198.0009,"dd_pct":24.492409,"trades":437.0,"per_day":1.89177,"buys":182.0,"sells":255.0,"peak_open":2.0,"wide_net":-24.4865,"stress_net":-304.6918,"older_net":-229.5372,"tick0":-40.8871,"tick250":-54.5775,"tick500":-50.7749,"tick1000":-40.8817,"prior0":-50.4457,"recent0":10.1317,"median2":989.6349,"best2":1147.3399,"losing2":111.0,"doubled2":0.0},{"test":"L15","family":"Session","description":"Later mix 14–19","passed":false,"failures":"base_net drawdown dev validation final wide stress older ticks","dev_net":-36.6306,"validation_net":-23.3204,"final_net":-47.6871,"base_net":-103.7344,"dd_pct":15.15465,"trades":492.0,"per_day":2.12987,"buys":207.0,"sells":285.0,"peak_open":2.0,"wide_net":-215.5954,"stress_net":-216.6715,"older_net":-87.6556,"tick0":-51.9282,"tick250":-60.4436,"tick500":-60.7776,"tick1000":-60.6677,"prior0":-51.8529,"recent0":-0.0211,"median2":1004.4667,"best2":1101.6368,"losing2":82.0,"doubled2":0.0},{"test":"L16","family":"Session","description":"Rotate by session","passed":false,"failures":"base_net drawdown validation stress older ticks","dev_net":29.0062,"validation_net":-37.6838,"final_net":49.8982,"base_net":40.3664,"dd_pct":18.826997,"trades":378.0,"per_day":1.63636,"buys":158.0,"sells":220.0,"peak_open":4.0,"wide_net":10.4203,"stress_net":-57.8898,"older_net":-136.9618,"tick0":-30.4601,"tick250":-28.604,"tick500":-28.9295,"tick1000":-35.5906,"prior0":-4.3126,"recent0":-26.3272,"median2":1005.6188,"best2":1099.3804,"losing2":87.0,"doubled2":0.0},{"test":"L17","family":"Session","description":"First half-hour break","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-124.2429,"validation_net":-41.9981,"final_net":-101.6938,"base_net":-245.6212,"dd_pct":25.380982,"trades":704.0,"per_day":3.04762,"buys":271.0,"sells":433.0,"peak_open":3.0,"wide_net":-267.8261,"stress_net":-321.5691,"older_net":-89.2612,"tick0":-70.8462,"tick250":-74.1331,"tick500":-101.6813,"tick1000":-107.4987,"prior0":-22.8014,"recent0":-49.259,"median2":956.4892,"best2":1088.9604,"losing2":144.0,"doubled2":0.0},{"test":"L18","family":"Session","description":"Rotation with adaptive exits","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-246.9835,"validation_net":-196.3367,"final_net":-5.3063,"base_net":-398.1992,"dd_pct":46.612209,"trades":743.0,"per_day":3.21645,"buys":351.0,"sells":392.0,"peak_open":2.0,"wide_net":-414.6415,"stress_net":-531.9783,"older_net":-96.6329,"tick0":-25.6053,"tick250":-35.513,"tick500":-34.9398,"tick1000":-26.202,"prior0":4.3611,"recent0":-29.787,"median2":897.0381,"best2":1059.4011,"losing2":171.0,"doubled2":0.0},{"test":"L19","family":"Management","description":"E06 single position","passed":false,"failures":"base_net older ticks","dev_net":74.8845,"validation_net":6.7911,"final_net":99.8278,"base_net":189.5576,"dd_pct":9.119844,"trades":402.0,"per_day":1.74026,"buys":186.0,"sells":216.0,"peak_open":1.0,"wide_net":137.8151,"stress_net":65.1336,"older_net":-65.6647,"tick0":-4.5618,"tick250":0.5427,"tick500":-13.7184,"tick1000":-10.5538,"prior0":16.1695,"recent0":-20.4553,"median2":1012.6305,"best2":1164.5204,"losing2":58.0,"doubled2":0.0},{"test":"L20","family":"Management","description":"E06 adds at 1R","passed":false,"failures":"base_net older ticks","dev_net":111.6835,"validation_net":2.7122,"final_net":116.8211,"base_net":243.7095,"dd_pct":9.730079,"trades":415.0,"per_day":1.79654,"buys":190.0,"sells":225.0,"peak_open":3.0,"wide_net":189.8727,"stress_net":110.9826,"older_net":-64.9811,"tick0":-4.5618,"tick250":0.5427,"tick500":-18.7955,"tick1000":-10.5538,"prior0":16.1695,"recent0":-20.4553,"median2":1018.4266,"best2":1181.7033,"losing2":67.0,"doubled2":0.0},{"test":"L21","family":"Management","description":"E06 adds at 0.25R","passed":false,"failures":"older ticks","dev_net":180.9606,"validation_net":5.3521,"final_net":114.8679,"base_net":323.8433,"dd_pct":9.702606,"trades":432.0,"per_day":1.87013,"buys":191.0,"sells":241.0,"peak_open":5.0,"wide_net":282.8233,"stress_net":177.2344,"older_net":-60.604,"tick0":-21.2973,"tick250":-16.1396,"tick500":-30.1883,"tick1000":-26.8792,"prior0":10.9577,"recent0":-32.0557,"median2":1014.8157,"best2":1194.567,"losing2":61.0,"doubled2":0.0},{"test":"L22","family":"Management","description":"E06 cover costs at 1.5R","passed":false,"failures":"base_net drawdown validation older ticks","dev_net":72.7775,"validation_net":-27.2173,"final_net":150.6095,"base_net":201.0739,"dd_pct":13.900579,"trades":431.0,"per_day":1.8658,"buys":195.0,"sells":236.0,"peak_open":3.0,"wide_net":135.3363,"stress_net":79.2426,"older_net":-80.3998,"tick0":-5.4689,"tick250":-14.5914,"tick500":-19.8328,"tick1000":-26.8792,"prior0":10.9577,"recent0":-16.3548,"median2":1002.561,"best2":1196.2203,"losing2":91.0,"doubled2":0.0},{"test":"L23","family":"Management","description":"E06 trail from 2R","passed":false,"failures":"base_net validation older ticks","dev_net":55.2635,"validation_net":-3.0341,"final_net":164.8632,"base_net":225.2264,"dd_pct":9.230154,"trades":427.0,"per_day":1.84848,"buys":193.0,"sells":234.0,"peak_open":3.0,"wide_net":121.7148,"stress_net":43.2839,"older_net":-72.6711,"tick0":-5.4689,"tick250":-0.5223,"tick500":-19.8328,"tick1000":-26.8792,"prior0":10.9577,"recent0":-16.3548,"median2":1013.7081,"best2":1227.4529,"losing2":65.0,"doubled2":0.0},{"test":"L24","family":"Management","description":"Breakout adds and trail","passed":false,"failures":"base_net validation older ticks","dev_net":31.2739,"validation_net":-11.9199,"final_net":147.3365,"base_net":168.3519,"dd_pct":9.383973,"trades":424.0,"per_day":1.8355,"buys":189.0,"sells":235.0,"peak_open":3.0,"wide_net":86.2912,"stress_net":17.7249,"older_net":-81.2707,"tick0":-2.9015,"tick250":6.9113,"tick500":-12.6724,"tick1000":-10.562,"prior0":17.9547,"recent0":-20.4553,"median2":1012.0786,"best2":1198.2648,"losing2":69.0,"doubled2":0.0},{"test":"L25","family":"Regime","description":"Directional or range","passed":false,"failures":"base_net drawdown median dev final wide stress older ticks","dev_net":-72.8399,"validation_net":31.4066,"final_net":-47.8641,"base_net":-89.3584,"dd_pct":13.112173,"trades":244.0,"per_day":1.05628,"buys":115.0,"sells":129.0,"peak_open":2.0,"wide_net":-122.9199,"stress_net":-154.9615,"older_net":-15.8212,"tick0":-35.6668,"tick250":-34.1702,"tick500":-34.2361,"tick1000":-35.274,"prior0":-25.5523,"recent0":-10.4053,"median2":980.2754,"best2":1077.9324,"losing2":111.0,"doubled2":0.0},{"test":"L26","family":"Regime","description":"Three market states","passed":false,"failures":"base_net drawdown median dev validation final wide stress older ticks","dev_net":-164.9178,"validation_net":-243.1209,"final_net":-96.4712,"base_net":-428.0028,"dd_pct":45.441467,"trades":911.0,"per_day":3.94372,"buys":372.0,"sells":539.0,"peak_open":4.0,"wide_net":-430.3859,"stress_net":-573.6944,"older_net":-361.1251,"tick0":-87.1779,"tick250":-59.3578,"tick500":-70.1502,"tick1000":3.5321,"prior0":-47.7948,"recent0":-41.3985,"median2":917.6266,"best2":1165.4003,"losing2":167.0,"doubled2":0.0},{"test":"L27","family":"Regime","description":"Volatility switch","passed":false,"failures":"base_net drawdown median dev final wide stress older ticks","dev_net":-168.0687,"validation_net":51.9384,"final_net":-90.6869,"base_net":-204.2107,"dd_pct":29.120614,"trades":448.0,"per_day":1.93939,"buys":175.0,"sells":273.0,"peak_open":2.0,"wide_net":-132.0445,"stress_net":-316.2684,"older_net":-110.8263,"tick0":-22.7664,"tick250":-39.3663,"tick500":-31.2376,"tick1000":-27.4095,"prior0":-14.6926,"recent0":-8.2608,"median2":954.1642,"best2":1164.1682,"losing2":139.0,"doubled2":0.0},{"test":"L28","family":"Regime","description":"Directional E06","passed":false,"failures":"base_net median final older ticks","dev_net":57.0354,"validation_net":8.1532,"final_net":-3.064,"base_net":62.2459,"dd_pct":9.71818,"trades":128.0,"per_day":0.55411,"buys":61.0,"sells":67.0,"peak_open":3.0,"wide_net":69.5354,"stress_net":35.4031,"older_net":-82.0897,"tick0":12.0263,"tick250":20.9703,"tick500":6.6287,"tick1000":1.7061,"prior0":-5.2118,"recent0":17.2766,"median2":995.7836,"best2":1144.2353,"losing2":104.0,"doubled2":0.0},{"test":"L29","family":"Regime","description":"Range sweeps with E06","passed":false,"failures":"base_net drawdown median dev validation wide stress older ticks","dev_net":-5.7772,"validation_net":-19.2255,"final_net":93.6172,"base_net":65.8342,"dd_pct":23.422354,"trades":502.0,"per_day":2.17316,"buys":237.0,"sells":265.0,"peak_open":3.0,"wide_net":-16.034,"stress_net":-85.4955,"older_net":-108.9224,"tick0":-20.8345,"tick250":3.5988,"tick500":-15.6686,"tick1000":-23.5293,"prior0":-8.9557,"recent0":-12.0301,"median2":984.6321,"best2":1157.7532,"losing2":107.0,"doubled2":0.0},{"test":"L30","family":"Regime","description":"Regime mix and trail","passed":false,"failures":"base_net drawdown median dev wide stress older ticks","dev_net":-53.869,"validation_net":15.4531,"final_net":71.6316,"base_net":28.7184,"dd_pct":16.463186,"trades":487.0,"per_day":2.10823,"buys":229.0,"sells":258.0,"peak_open":3.0,"wide_net":-32.5146,"stress_net":-98.8868,"older_net":-117.7421,"tick0":-22.6474,"tick250":-12.3113,"tick500":-18.5036,"tick1000":-33.2889,"prior0":7.1771,"recent0":-29.5946,"median2":999.0283,"best2":1076.102,"losing2":97.0,"doubled2":0.0}];
+const el=id=>document.getElementById(id);
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const labels={
+ test:'Strategy',base_net:'Net',dd_pct:'Max DD',trades:'Trades',per_day:'Per day',buys:'Buys',sells:'Sells',peak_open:'Peak open',
+ dev_net:'Feb–Jun',validation_net:'Jul–Oct',final_net:'Nov–Dec 22',older_net:'2025',
+ tick0:'0 ms',tick250:'250 ms',tick500:'500 ms',tick1000:'1,000 ms',prior0:'Dec 4–15',recent0:'Dec 16–24',
+ median2:'Median end',best2:'Best end',losing2:'Losing',doubled2:'Doubled',
+ wide_net:'Wide spread',stress_net:'Higher costs',passed:'Passed',failures:'Unmet checks'
+};
+const views={
+ overview:['231 sessions · February 2 to December 22, 2026',
+ 'Net profit uses minute candles after modeled costs. Max DD is the largest drop from an equity peak. Per day includes sessions with no trades.',
+ ['base_net','dd_pct','trades','per_day','buys','sells','peak_open']],
+ periods:['Net profit by period · Minute candles',
+ 'The 2026 development, validation and final periods each restart at $1,000. The 2025 comparison covers 80 earlier sessions. Separate runs do not sum to the continuous result.',
+ ['dev_net','validation_net','final_net','older_net','base_net']],
+ timing:['15 MT5 tick sessions · December 4 to 24, 2026',
+ 'The first four columns show continuous net profit at each entry offset from the minute boundary. The last two show separate 0 ms runs over eight and seven sessions.',
+ ['tick0','tick250','tick500','tick1000','prior0','recent0']],
+ windows:['189 two-month restarts · Minute candles',
+ 'Median and best are ending balances. Losing counts finishes below $1,000. Doubled counts runs reaching $2,000 in closed balance. The windows overlap, so the counts cannot estimate independent odds.',
+ ['median2','best2','losing2','doubled2']],
+ checks:['Cost sensitivity and qualification',
+ 'Compare 2026 net profit under three cost assumptions. Qualification also uses the historical checks in the test plan.',
+ ['base_net','wide_net','stress_net','passed','failures']]
+};
+const heads=[
+ ['Positive 2026 net',r=>r.base_net>0],
+ ['Positive in all three 2026 periods',r=>[r.dev_net,r.validation_net,r.final_net].every(v=>v>0)],
+ ['Positive at all four tick offsets',r=>[r.tick0,r.tick250,r.tick500,r.tick1000].every(v=>v>0)],
+ ['Passed all checks',r=>r.passed]
+];
+const trials=rows.filter(r=>r.family!=='Control');
+el('scores').innerHTML=heads.map(([label,filter])=>'<div><b>'+trials.filter(filter).length+'</b><small> / '+trials.length+'</small><span>'+label+'</span></div>').join('');
+const tabs=[...document.querySelectorAll('[data-view]')], family=el('family'), controls=el('controls');
+let view='overview', sort='base_net', ascending=false;
+const isMoney=k=>k.endsWith('_net')||k.startsWith('tick')||['prior0','recent0','median2','best2'].includes(k);
+const delta=(k,v)=>v-(['median2','best2'].includes(k)?1000:0);
+const usd=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+const order=new Map(rows.map((r,i)=>[r.test,i]));
+function cell(r,k,scale){
+ const v=r[k];
+ if(isMoney(k)){
+  const d=delta(k,v),color=d<0?'neg':d>0?'pos':'';
+  return '<td class="'+color+'"><div class="money" style="--width:'+ (50*Math.abs(d)/scale)+'%">'+usd.format(v)+'</div></td>';
+ }
+ if(k==='failures')return '<td class="notes">'+escapeText(v.replaceAll(' ', ', ').replaceAll('_',' ' )||'—')+'</td>';
+ if(k==='passed')return '<td>'+(v?'Yes':'No')+'</td>';
+ const text=k==='dd_pct'?v.toFixed(2)+'%':k==='per_day'?v.toFixed(2):v;
+ return '<td>'+text+'</td>';
+}
+function compare(a,b){
+ if(sort==='test')return order.get(a.test)-order.get(b.test);
+ if(sort==='failures')return a.failures.localeCompare(b.failures);
+ return a[sort]-b[sort];
+}
+function draw(){
+ const [title,context,keys]=views[view];
+ const selected=family.value;
+ controls.disabled=!selected||selected==='Control';
+ const visible=rows.filter(r=>!selected||r.family===selected||controls.checked&&r.family==='Control');
+ visible.sort((a,b)=>(ascending?1:-1)*compare(a,b)||order.get(a.test)-order.get(b.test));
+ const scale=Math.max(1,...rows.flatMap(r=>keys.filter(isMoney).map(k=>Math.abs(delta(k,r[k])))));
+ tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.view===view)));
+ el('title').textContent=title;
+ el('context').textContent=context;
+ el('status').textContent=visible.length+' strategies · '+labels[sort]+(ascending?' ↑':' ↓');
+ el('head').innerHTML='<tr>'+['test',...keys].map(k=>{
+  const active=k===sort, aria=active?(ascending?'ascending':'descending'):'none';
+  return '<th scope="col" aria-sort="'+aria+'"><button data-key="'+k+'">'+labels[k]+(active?(ascending?' ↑':' ↓'):' ↕')+'</button></th>';
+ }).join('')+'</tr>';
+ el('body').innerHTML=visible.map(r=>{
+  const cls=r.family==='Control'?'ref':'';
+  return '<tr class="'+cls+'"><th scope="row"><div class="id"><b>'+r.test+'</b><span>'+r.family+'</span></div>'+escapeText(r.description)+'</th>'+keys.map(k=>cell(r,k,scale)).join('')+'</tr>';
+ }).join('');
+ el('tip').textContent='Select a heading to sort. The dollar bars use a shared scale centered on '+(view==='windows'?'the $1,000 start.':'$0.')+' Gold lines mark the four controls.';
+ el('body').closest('.scroll').scrollTop=0;
+}
+el('head').addEventListener('click',event=>{
+ const button=event.target.closest('button');
+ if(!button)return;
+ const k=button.dataset.key;
+ ascending=sort===k?!ascending:['test','dd_pct','losing2','failures'].includes(k);
+ sort=k;
+ draw();
+ el('head').querySelector('[data-key="'+k+'"]').focus({preventScroll:true});
+});
+tabs.forEach(tab=>tab.addEventListener('click',()=>{
+ view=tab.dataset.view;
+ if(!views[view][2].includes(sort)){sort='test';ascending=true;}
+ draw();
+ el('body').closest('.scroll').scrollLeft=0;
+}));
+family.addEventListener('change',draw);
+controls.addEventListener('change',draw);
+draw();
+</script>
+</body>
+</html>

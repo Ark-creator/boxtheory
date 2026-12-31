@@ -1,0 +1,13 @@
+code,full_net,drawdown,july,rolling,quotes,jump,every_condition,paired,hits,passed
+G15D4QX48-P35,False,True,False,True,False,True,False,False,3,False
+G15D4QX60-P35,False,True,False,True,False,False,False,False,2,False
+G15D4QX80-P35,True,True,False,True,False,False,False,False,3,False
+G15D4QC48-P35,False,True,False,True,False,True,False,False,3,False
+E03QX48-P35,True,True,True,True,False,True,False,False,5,False
+E03QX60-P35,True,True,True,True,False,False,False,False,4,False
+E03QX80-P35,True,True,True,True,False,False,False,False,4,False
+E03QC48-P35,False,True,True,True,False,True,False,False,4,False
+E02X48-P35,False,True,False,False,False,True,False,False,2,False
+E02X60-P35,False,True,False,False,False,False,False,False,1,False
+E02X80-P35,False,True,True,True,False,False,False,False,3,False
+E02C48-P35,True,True,False,True,False,True,False,False,4,False
